@@ -9,76 +9,160 @@
 <div lang-block="ko">
 <h1>DevelUp 개인정보처리방침</h1>
 <p class="muted">시행일: 2026년 11월 27일</p>
-<p>이 방침은 AppBoong(이하 "개발자")이 만드는 개발자 학습 앱 시리즈 DevelUp의 모든 앱(이하 "앱")에 적용됩니다.</p>
+<p>이 방침은 AppBoong(이하 "개발자")이 만드는 개발자 학습 앱 시리즈 DevelUp의 모든 앱(이하 "앱")에 적용됩니다. 앱마다 쓰는 외부 도구가 다르므로 아래 표를 함께 확인해 주세요.</p>
 <table>
-<tr><th>앱</th><th>플랫폼</th></tr>
-<tr><td>DevelUp (Swift·iOS)</td><td>iOS</td></tr>
-<tr><td>DevelUp AI (AI 에이전트)</td><td>iOS (출시 예정)</td></tr>
+<tr><th>앱</th><th>플랫폼</th><th>분석 (Firebase Analytics)</th><th>오류 보고 (Firebase Crashlytics)</th><th>광고 (Google AdMob)</th></tr>
+<tr><td>DevelUp (Swift·iOS)</td><td>iOS</td><td>사용</td><td>사용</td><td>사용 (무료 사용자만)</td></tr>
+<tr><td>DevelUp AI (AI 에이전트)</td><td>iOS (출시 예정)</td><td>사용 안 함</td><td>사용 안 함</td><td>사용 안 함</td></tr>
 </table>
-<h2>1. 수집하지 않는 정보</h2>
-<p>앱은 개인정보를 수집하지 않습니다. 계정과 로그인이 없고, 서버가 없으며, 분석·광고·추적 도구를 쓰지 않습니다. 앱은 학습 콘텐츠를 앱 안에 담고 있어 인터넷에 연결하지 않고 동작합니다.</p>
+<h2>1. 개요</h2>
+<p>모든 앱에는 계정과 로그인이 없고, 개발자가 운영하는 서버도 없습니다. 학습 콘텐츠는 앱 안에 들어 있어 인터넷 없이 학습할 수 있고, 학습 기록은 기기에만 저장됩니다.</p>
+<p>표에서 "사용"으로 표시된 앱은 Google이 제공하는 분석, 오류 보고, 광고 도구를 씁니다. 이 도구들은 인터넷에 연결되어 있을 때 아래 3~5항의 정보를 Google로 보냅니다. 문제의 답, 검색어, 사용자가 입력한 글은 보내지 않습니다.</p>
 <h2>2. 기기에만 저장되는 정보</h2>
-<p>아래 정보는 앱이 동작하는 데 필요해서 기기 안에만 저장되고, 개발자에게 전송되지 않습니다.</p>
+<p>아래 정보는 앱이 동작하는 데 필요해서 기기 안에만 저장되고, 개발자나 Google에 전송되지 않습니다.</p>
 <ul>
 <li><strong>학습 기록</strong>: 푼 문제와 정답 여부, 복습 일정, 연속 학습일, 오답 노트, 북마크, 모의고사 결과, 레벨과 보상</li>
 <li><strong>설정</strong>: 학습 목적, 학습 범위와 깊이, 하루 목표, 알림 시각</li>
 <li><strong>위젯용 요약</strong>: 홈·잠금 화면 위젯이 보여 줄 연속 학습일과 학습 기록 요약(같은 기기의 앱과 위젯 사이에서만 공유)</li>
 </ul>
 <p>기기의 백업 설정(예: iCloud 백업)에 따라 이 정보가 사용자의 백업에 포함될 수 있습니다. 백업은 플랫폼 제공자의 정책을 따르며 개발자는 백업에 접근할 수 없습니다.</p>
-<h2>3. 구매</h2>
-<p>프리미엄(1회 구매)의 결제는 App Store가 처리합니다. 개발자는 이름, 결제 수단 같은 결제 정보를 받지 않습니다. 앱은 구매했는지 여부만 기기에서 확인합니다.</p>
-<h2>4. 권한</h2>
+<h2>3. 분석 (Firebase Analytics)</h2>
+<p>적용 앱: DevelUp (Swift·iOS). 앱을 고치고 구매 흐름을 개선하기 위해 아래 사용 기록만 보냅니다.</p>
+<ul>
+<li><strong>이벤트</strong>: 온보딩 완료, 하루 목표 달성, 학습 세션 완료, 레벨 업, 결제 화면 열람, 결제 시작, 구매, 구매 복원, 모의고사 완료, 앱 안내(코치 투어) 진행</li>
+<li><strong>사용자 속성</strong>: 프리미엄 구매 여부, 하루 목표</li>
+<li><strong>Firebase가 함께 수집하는 정보</strong>: 앱 인스턴스 ID, 기기 모델, OS 버전, 앱 버전, IP 주소로 추정한 대략적인 지역, 세션 정보</li>
+</ul>
+<p>문제의 답, 검색어, 자유 입력 글은 보내지 않습니다.</p>
+<h2>4. 오류 보고 (Firebase Crashlytics)</h2>
+<p>적용 앱: DevelUp (Swift·iOS). 앱이 멈추거나 오류가 나면 원인을 찾기 위해 아래 정보를 보냅니다.</p>
+<ul>
+<li>비정상 종료와 치명적이지 않은 오류의 스택 트레이스</li>
+<li>오류 당시 기기와 OS 상태(기기 모델, OS 버전, 메모리·저장 공간 등)</li>
+<li>Crashlytics 설치 ID</li>
+<li>오류 분석용 값: 프리미엄 구매 여부, 현재 탭, 직전에 기록된 이벤트 이름</li>
+</ul>
+<h2>5. 광고 (Google AdMob)</h2>
+<p>적용 앱: DevelUp (Swift·iOS)의 무료 사용자. 네 개 탭의 아래쪽에 배너 광고가 하나씩 표시됩니다. 문제를 푸는 중, 결제 화면, 온보딩에서는 광고를 표시하지 않습니다. 프리미엄을 구매하면 모든 광고가 사라집니다.</p>
+<ul>
+<li>AdMob은 광고를 보여 주고 측정하기 위해 IP 주소, 기기 정보, 광고 노출과 클릭 기록을 사용할 수 있습니다.</li>
+<li>광고 식별자(IDFA)는 사용자가 Apple의 앱 추적 투명성(ATT) 요청에서 추적을 허용한 경우에만 사용됩니다. 허용하지 않아도 앱의 모든 기능을 쓸 수 있습니다.</li>
+<li>유럽 경제 지역(EEA), 영국 등 동의가 필요한 지역에서는 Google의 동의 메시지(UMP)를 먼저 보여 주고, 사용자가 선택한 뒤에만 광고를 요청합니다.</li>
+</ul>
+<h2>6. 제3자 서비스와 정책</h2>
+<p>3~5항의 정보는 Google이 처리하며, Google이 운영하는 서버(대한민국 밖 포함)에 저장될 수 있습니다. 자세한 내용은 Google의 정책을 따릅니다.</p>
+<ul>
+<li>Google 개인정보처리방침: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+<li>Firebase 개인정보 보호: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
+<li>AdMob의 데이터 사용: <a href="https://support.google.com/admob/answer/6128543">support.google.com/admob/answer/6128543</a></li>
+</ul>
+<h2>7. 선택하고 끄는 방법</h2>
+<ul>
+<li><strong>추적 허용</strong>: iOS 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 앱별로 끄거나 켤 수 있습니다.</li>
+<li><strong>광고 동의</strong>: 동의가 필요한 지역에서는 앱의 나 탭 &gt; 설정 &gt; 정보 &gt; "광고 개인정보 설정"에서 선택을 다시 할 수 있습니다. 이 메뉴는 해당 지역에서만 보입니다.</li>
+<li><strong>광고 제거</strong>: 프리미엄(1회 구매)을 구매하면 모든 광고가 사라집니다.</li>
+</ul>
+<h2>8. 보관 및 삭제</h2>
+<ul>
+<li><strong>기기의 기록</strong>: 모든 학습 기록은 기기에 있으므로 앱을 삭제하면 함께 삭제됩니다. 개발자는 사용자의 학습 기록을 보관하지 않습니다.</li>
+<li><strong>오류 보고</strong>: Firebase Crashlytics는 오류 정보와 관련 식별자를 90일 동안 보관한 뒤 삭제 절차를 시작합니다.</li>
+<li><strong>분석과 광고</strong>: Google의 보존 정책과 개발자의 Google 서비스 설정에 따릅니다.</li>
+</ul>
+<h2>9. 구매</h2>
+<p>프리미엄(1회 구매)의 결제는 App Store가 처리합니다. 개발자는 이름, 결제 수단 같은 결제 정보를 받지 않습니다. 앱은 구매했는지 여부를 기기에서 확인하며, 3~4항에 적은 대로 구매 여부와 구매 관련 이벤트를 분석·오류 보고에 함께 보냅니다.</p>
+<h2>10. 권한</h2>
 <ul>
 <li><strong>알림</strong>: 학습 알림과 오늘의 문제 알림을 기기 안에서 예약합니다. 허용하지 않아도 앱의 모든 기능을 쓸 수 있고, 기기 설정에서 언제든 끌 수 있습니다.</li>
+<li><strong>추적(ATT)</strong>: DevelUp (Swift·iOS)은 온보딩을 마친 뒤 추적 허용 여부를 묻습니다. 5항과 7항을 참고해 주세요.</li>
 </ul>
 <p>앱은 다른 권한(위치, 사진, 카메라, 연락처 등)을 요청하지 않습니다.</p>
-<h2>5. 문의 메일</h2>
+<h2>11. 문의 메일</h2>
 <p>앱의 "문의" 또는 "오류 신고"는 기기의 메일 앱을 엽니다. 사용자가 직접 메일을 보내면 개발자는 메일 주소와 내용을 답변과 콘텐츠 수정에만 쓰고, 처리가 끝나면 필요하지 않은 메일은 삭제합니다.</p>
-<h2>6. 보관 및 삭제</h2>
-<p>모든 기록은 기기에 있으므로 앱을 삭제하면 함께 삭제됩니다. 개발자는 사용자의 기록을 보관하지 않습니다.</p>
-<h2>7. 아동</h2>
-<p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 누구의 개인정보도 수집하지 않습니다.</p>
-<h2>8. 변경</h2>
-<p>앱이 다루는 정보가 바뀌면 이 페이지를 고치고 시행일을 바꿉니다. 시리즈의 한 앱만 다르게 동작하게 되면 그 앱의 내용을 이 페이지에 따로 적습니다.</p>
-<h2>9. 문의</h2>
+<h2>12. 아동</h2>
+<p>앱은 만 14세 미만 아동을 대상으로 하지 않습니다.</p>
+<h2>13. 변경</h2>
+<p>앱이 다루는 정보가 바뀌면 이 페이지를 고치고 시행일을 바꿉니다. 시리즈의 앱마다 다른 내용은 위 표와 각 항에 앱 이름으로 표시합니다.</p>
+<h2>14. 문의</h2>
 <p><a href="mailto:waterload5000@gmail.com">waterload5000@gmail.com</a></p>
 </div>
 
 <div lang-block="en">
 <h1>DevelUp Privacy Policy</h1>
 <p class="muted">Effective: November 27, 2026</p>
-<p>This policy applies to every app in DevelUp, the developer learning app series made by AppBoong ("the developer").</p>
+<p>This policy applies to every app in DevelUp, the developer learning app series made by AppBoong ("the developer"). The apps use different third-party tools, so please check the table below.</p>
 <table>
-<tr><th>App</th><th>Platform</th></tr>
-<tr><td>DevelUp (Swift·iOS)</td><td>iOS</td></tr>
-<tr><td>DevelUp AI (AI agents)</td><td>iOS (coming soon)</td></tr>
+<tr><th>App</th><th>Platform</th><th>Analytics (Firebase Analytics)</th><th>Crash reporting (Firebase Crashlytics)</th><th>Ads (Google AdMob)</th></tr>
+<tr><td>DevelUp (Swift·iOS)</td><td>iOS</td><td>Yes</td><td>Yes</td><td>Yes (free users only)</td></tr>
+<tr><td>DevelUp AI (AI agents)</td><td>iOS (coming soon)</td><td>No</td><td>No</td><td>No</td></tr>
 </table>
-<h2>1. What we do not collect</h2>
-<p>The apps collect no personal information. There are no accounts or sign-in, no servers, and no analytics, advertising or tracking tools. All learning content ships inside the app, which works without an internet connection.</p>
+<h2>1. Overview</h2>
+<p>None of the apps have accounts or sign-in, and the developer runs no servers. All learning content ships inside the app, so you can study without an internet connection, and your learning history is stored only on your device.</p>
+<p>Apps marked "Yes" in the table use analytics, crash reporting and advertising tools provided by Google. When the device is online, these tools send the information described in sections 3 to 5 to Google. Your answers, search terms and any text you type are never sent.</p>
 <h2>2. Information that stays on your device</h2>
-<p>The following is stored only on your device so the app can work, and is never sent to the developer.</p>
+<p>The following is stored only on your device so the app can work, and is never sent to the developer or to Google.</p>
 <ul>
 <li><strong>Learning history</strong>: answered questions and results, review schedule, streak, wrong-answer notes, bookmarks, mock exam results, level and rewards</li>
 <li><strong>Settings</strong>: learning goal, scope and depth, daily target, reminder time</li>
 <li><strong>Widget summary</strong>: the streak and activity summary shown by Home and Lock Screen widgets (shared only between the app and its widgets on the same device)</li>
 </ul>
 <p>Depending on your device backup settings (for example iCloud Backup), this information may be included in your backups, which follow the platform provider's policy. The developer cannot access them.</p>
-<h2>3. Purchases</h2>
-<p>Payment for Premium (a one-time purchase) is handled by the App Store. The developer does not receive payment details such as your name or payment method. The app only checks on the device whether the purchase was made.</p>
-<h2>4. Permissions</h2>
+<h2>3. Analytics (Firebase Analytics)</h2>
+<p>Applies to: DevelUp (Swift·iOS). To improve the app and its purchase flow, only the following usage data is sent.</p>
+<ul>
+<li><strong>Events</strong>: onboarding completed, daily goal reached, study session completed, level up, paywall viewed, checkout started, purchase, restore, mock exam completed, coach tour actions</li>
+<li><strong>User properties</strong>: whether Premium is purchased, daily goal</li>
+<li><strong>Collected by Firebase</strong>: app instance ID, device model, OS version, app version, approximate region derived from the IP address, session information</li>
+</ul>
+<p>Your answers, search terms and free text are never sent.</p>
+<h2>4. Crash reporting (Firebase Crashlytics)</h2>
+<p>Applies to: DevelUp (Swift·iOS). When the app crashes or hits an error, the following is sent so the cause can be found.</p>
+<ul>
+<li>Stack traces of crashes and non-fatal errors</li>
+<li>Device and OS state at the time (device model, OS version, memory and storage and so on)</li>
+<li>A Crashlytics installation ID</li>
+<li>Diagnostic values: whether Premium is purchased, the current tab, and the names of recently logged events</li>
+</ul>
+<h2>5. Advertising (Google AdMob)</h2>
+<p>Applies to: free users of DevelUp (Swift·iOS). One banner ad is shown at the bottom of each of the four tabs. No ads are shown during quizzes, on the purchase screen or during onboarding. Buying Premium removes all ads.</p>
+<ul>
+<li>AdMob may use your IP address, device information and ad impressions and clicks to serve and measure ads.</li>
+<li>The advertising identifier (IDFA) is used only if you allow tracking in Apple's App Tracking Transparency (ATT) prompt. Every feature works if you do not allow it.</li>
+<li>In regions that require consent, such as the European Economic Area (EEA) and the UK, Google's consent message (UMP) is shown first, and ads are requested only after you make a choice.</li>
+</ul>
+<h2>6. Third-party services and policies</h2>
+<p>The information in sections 3 to 5 is processed by Google and may be stored on servers Google operates, including outside Korea. Google's policies apply.</p>
+<ul>
+<li>Google Privacy Policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+<li>Privacy and Security in Firebase: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
+<li>How AdMob uses data: <a href="https://support.google.com/admob/answer/6128543">support.google.com/admob/answer/6128543</a></li>
+</ul>
+<h2>7. Your choices</h2>
+<ul>
+<li><strong>Tracking</strong>: turn tracking on or off per app in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+<li><strong>Ad consent</strong>: in regions that require consent, you can change your choice in the app's Me tab &gt; Settings &gt; Info &gt; "Ad privacy settings". This item appears only in those regions.</li>
+<li><strong>Removing ads</strong>: buying Premium (a one-time purchase) removes all ads.</li>
+</ul>
+<h2>8. Retention and deletion</h2>
+<ul>
+<li><strong>On-device history</strong>: all learning history lives on your device and is deleted with the app. The developer keeps no learning records.</li>
+<li><strong>Crash reports</strong>: Firebase Crashlytics keeps crash data and associated identifiers for 90 days before starting to remove them.</li>
+<li><strong>Analytics and ads</strong>: retained according to Google's retention policies and the developer's Google service settings.</li>
+</ul>
+<h2>9. Purchases</h2>
+<p>Payment for Premium (a one-time purchase) is handled by the App Store. The developer does not receive payment details such as your name or payment method. The app checks on the device whether the purchase was made and, as described in sections 3 and 4, includes the purchase status and purchase events in analytics and crash reports.</p>
+<h2>10. Permissions</h2>
 <ul>
 <li><strong>Notifications</strong>: study reminders and the daily question are scheduled on the device. Every feature works without them, and you can turn them off in device settings at any time.</li>
+<li><strong>Tracking (ATT)</strong>: DevelUp (Swift·iOS) asks whether to allow tracking after onboarding. See sections 5 and 7.</li>
 </ul>
 <p>The apps ask for no other permissions (location, photos, camera, contacts and so on).</p>
-<h2>5. Contact emails</h2>
+<h2>11. Contact emails</h2>
 <p>"Contact" and "Report an error" open your mail app. If you send an email, the developer uses your address and message only to reply and to fix content, and deletes emails that are no longer needed.</p>
-<h2>6. Retention and deletion</h2>
-<p>All history lives on your device and is deleted with the app. The developer keeps no user records.</p>
-<h2>7. Children</h2>
-<p>The apps are not directed to children under 14 and collect no personal information from anyone.</p>
-<h2>8. Changes</h2>
-<p>If the information an app handles changes, this page is updated with a new effective date. If one app in the series starts to behave differently, its details are listed separately on this page.</p>
-<h2>9. Contact</h2>
+<h2>12. Children</h2>
+<p>The apps are not directed to children under 14.</p>
+<h2>13. Changes</h2>
+<p>If the information an app handles changes, this page is updated with a new effective date. Details that differ between apps in the series are marked by app name in the table and in each section.</p>
+<h2>14. Contact</h2>
 <p><a href="mailto:waterload5000@gmail.com">waterload5000@gmail.com</a></p>
 </div>
 
