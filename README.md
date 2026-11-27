@@ -14,3 +14,4 @@ AppBoong 앱들이 함께 쓰는 정적 사이트. 서버 코드는 없다.
 | PenTrip | `/pentrip/c/*` | `MU569YV3Y3.com.appboong.pentrip` | 출시 후 추가 |
 | ParkShot | `/parkshot/` (유니버설 링크 없음 — 앱은 `parkshot://` 스킴만 사용, AASA 항목 없음) | `MU569YV3Y3.com.Appboong.ParkShot` | 없음(iOS 전용) |
 | GreenCheck | `/greencheck/` (유니버설 링크 없음 — 앱은 `greencheck://` 스킴만 사용, AASA 항목 없음). 이용약관은 Apple 표준 EULA. 아이콘은 임시(최종 아트 승인 후 교체) | `MU569YV3Y3.com.appboong.greencheck` | 없음(iOS 전용) |
+| DevelUp (시리즈) | `/develup/` 하나를 시리즈의 모든 앱(iOS·Android, 분야별)이 같이 쓴다. 정책이 앱마다 달라지면 그 앱 내용을 같은 페이지에 따로 적고, 크게 다르면 `/develup/<앱>/`으로 나눈다. 유니버설 링크 없음(앱은 `develup-*://` 스킴만). 이용약관은 자체 페이지 + iOS는 Apple 표준 EULA 우선 | 없음 | 출시 후 추가 |

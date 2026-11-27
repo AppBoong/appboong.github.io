@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>DevelUp app icon (Swift accent). Change the top cell to the app accent (tokens.json appAccents.*.onBlock).</title>
+  <rect width="1024" height="1024" fill="#111418"/>
+  <g transform="translate(225 225) scale(19.1333)">
+    <rect x="1" y="21" width="8" height="8" rx="2" fill="#6CC48B"/>
+    <rect x="11" y="21" width="8" height="8" rx="2" fill="#38A85F"/>
+    <rect x="11" y="11" width="8" height="8" rx="2" fill="#38A85F"/>
+    <rect x="21" y="21" width="8" height="8" rx="2" fill="#6FD493"/>
+    <rect x="21" y="11" width="8" height="8" rx="2" fill="#6FD493"/>
+    <rect x="21" y="1" width="8" height="8" rx="2" fill="#FF7A50"/>
+  </g>
+</svg>
