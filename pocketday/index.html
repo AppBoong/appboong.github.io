@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pocketday 포켓데이 — 위장 화면 뒤 암호화 사진 보관 앱</title>
+<meta name="description" content="포켓데이(Pocketday): 메모장·할 일·단위 변환기·타이머·일기장 화면 뒤에 사진·영상·문서를 암호화해 두는 아이폰 보관 앱. 계정·서버·광고·추적 없음. Encrypted iPhone vault behind a working disguise app.">
+<link rel="canonical" href="https://appboong.github.io/pocketday/">
+<meta property="og:type" content="website"><meta property="og:title" content="Pocketday 포켓데이">
+<meta property="og:description" content="Pocketday is an iPhone vault for private photos, videos and documents. It looks and works like an ordinary notes, to-do, unit converter, timer or diary app; the vault opens only with your secret gestu"><meta property="og:url" content="https://appboong.github.io/pocketday/">
+<link rel="stylesheet" href="/assets/site.css">
+<noscript><style>[lang-block]{display:block}</style></noscript>
+<style>table{border-collapse:collapse;width:100%;margin:8px 0}th,td{border:1px solid var(--ink);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--paper2)}h3{font-size:16px;margin:20px 0 4px}h3+p{margin-top:0}li{margin:4px 0}.switch{font-size:14px}</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://appboong.github.io/pocketday/#app",
+      "name": "Pocketday",
+      "alternateName": "포켓데이",
+      "description": "Pocketday is an iPhone vault for private photos, videos and documents. It looks and works like an ordinary notes, to-do, unit converter, timer or diary app; the vault opens only with your secret gesture and PIN. Every file is encrypted on the device with AES-256-GCM. No account, no servers, no ads, no tracking.",
+      "url": "https://appboong.github.io/pocketday/",
+      "operatingSystem": "iOS 18.0 or later",
+      "applicationCategory": "UtilitiesApplication",
+      "inLanguage": [
+        "ko",
+        "en",
+        "ja",
+        "zh-Hans",
+        "zh-Hant",
+        "es",
+        "fr",
+        "de",
+        "pt-BR",
+        "it",
+        "ru",
+        "ar",
+        "el",
+        "hi",
+        "hr",
+        "hu",
+        "nl",
+        "th",
+        "vi"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free (100 MB, 1 disguise)",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Premium monthly (2-week free trial)",
+          "price": "1.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Premium yearly (2-week free trial)",
+          "price": "14.99",
+          "priceCurrency": "USD"
+        }
+      ],
+      "publisher": {
+        "@id": "https://appboong.github.io/#org"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://appboong.github.io/#org",
+      "name": "AppBoong",
+      "url": "https://appboong.github.io/"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "아이폰에서 사진을 숨기는 가장 안전한 방법은?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 기본 숨김 앨범은 Face ID로 잠기지만 사진 앱 안에 그대로 있습니다. 포켓데이는 사진을 위장 앱 뒤의 별도 보관함에 파일마다 다른 키로 AES-256-GCM 암호화해 둡니다. 위장 화면은 정해 둔 제스처와 PIN으로만 열리고, 계정과 서버는 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "계정 없이 쓰는 사진 금고가 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "있습니다. 포켓데이는 계정 가입이 없고 서버로 파일을 보내지 않으며 광고·추적도 없습니다. 파일은 기기 안에서만 암호화되어 저장되고, 앱 스토어 개인정보 라벨도 수집하는 데이터 없음입니다. 네트워크 코드가 없는지는 출시 전 점검 스크립트가 확인합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "앱을 지우면 사진은 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "복구할 수 없습니다. 백업과 서버가 없는 것은 의도한 설계이기 때문에, 앱을 삭제하거나 기기를 잃어버리면 보관함 안의 파일도 사라집니다. 앱을 지우기 전에 앱 안의 내보내기로 사진과 문서를 꺼내 두세요. 내보낸 사본은 앱의 보호를 벗어납니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "구독이 끝나면 자료는 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "삭제되거나 잠기지 않습니다. 구독을 해지해도 보관한 파일의 열람·내보내기·삭제는 계속 할 수 있습니다. 무료 용량(100MB)을 넘은 상태에서는 새 파일 추가만 제한됩니다. 요금은 Premium 월 $1.99 또는 연 $14.99이고 처음 2주는 무료 체험입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "위장 화면은 어떻게 열어요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "위장 화면에서 미리 정해 둔 제스처를 하고 PIN(6–12자리) 또는 패턴을 입력하면 열립니다. Face ID는 선택 사항입니다. 위장 앱은 겉모습만이 아니라 실제로 메모·할 일·단위 변환·타이머·일기를 쓸 수 있고, 무료는 메모장 1종, Premium은 5종입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "VoiceOver로도 쓸 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 숨은 보관함 영역은 접근성 트리에서 빠져서 VoiceOver에 노출되지 않고, 복구 링크로 진입합니다. 위장 화면은 일반 앱처럼 VoiceOver로 쓸 수 있습니다."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the safest way to hide photos on an iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The built-in Hidden album locks with Face ID but stays inside the Photos app. Pocketday keeps photos in a separate vault behind a working disguise app, each file encrypted with its own key using AES-256-GCM. The vault opens only with your gesture and PIN. There is no account and no server."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a photo vault that needs no account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Pocketday has no sign-up, sends no files to a server, and has no ads or tracking. Files are encrypted and stored only on the device, and the App Store privacy label says Data Not Collected. A release check script verifies that the app contains no network code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to my photos if I delete the app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They cannot be recovered. No backup and no server is intentional, so deleting the app or losing the device deletes the vault files. Export photos and documents from inside the app before deleting it. Exported copies leave the app's protection once shared."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to my files when a subscription ends?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nothing is deleted or locked. After cancelling you can still open, export and delete your files. Only adding new files is limited once you are over the free 100 MB. Premium costs $1.99 per month or $14.99 per year, with a 2-week free trial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I open the disguise screen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On the disguise screen, make your pre-set gesture, then enter your PIN (6-12 digits) or pattern. Face ID is optional. The disguise apps genuinely work as notes, to-do, unit converter, timer and diary. Free includes one disguise (Notes); Premium includes all five."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use it with VoiceOver?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The hidden vault area is removed from the accessibility tree so VoiceOver does not expose it, and you enter through the recovery link. The disguise screens work with VoiceOver like any ordinary app."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body><main>
+<img src="/assets/pocketday-icon.png" alt="Pocketday" width="96" height="96" style="border-radius:22px;border:2px solid #1b1a2e">
+<div>
+<h1>Pocketday (포켓데이)</h1>
+<p><strong>포켓데이(Pocketday)는 아이폰용 사진·영상·문서 비밀 보관 앱입니다. 메모장·할 일·단위 변환기·타이머·일기장처럼 실제로 쓸 수 있는 위장 화면 뒤에 금고가 숨어 있고, 정해 둔 제스처와 PIN으로만 열립니다. 모든 파일은 기기 안에서 AES-256-GCM으로 암호화되며, 계정·서버·광고·추적이 없습니다.</strong></p>
+<p class="muted">곧 App Store에 출시됩니다.</p>
+<h2>사실 카드</h2>
+<table>
+<tr><th>플랫폼</th><td>iPhone, iOS 18 이상 (Mac·Vision Pro 없음)</td></tr>
+<tr><th>암호화</th><td>파일마다 다른 키, AES-256-GCM 스트리밍(Tink 형식), 메타데이터 필드 암호화</td></tr>
+<tr><th>잠금</th><td>PIN 6–12자리 또는 패턴, Face ID 선택, 실패 시 대기 시간 증가</td></tr>
+<tr><th>위장</th><td>무료 1종(메모장), Premium 5종(메모장·할 일·단위 변환기·타이머/스톱워치·일기장). 위장 앱도 실제로 동작</td></tr>
+<tr><th>계정·서버</th><td>없음</td></tr>
+<tr><th>광고·추적</th><td>없음. 개인정보 라벨 &quot;수집하는 데이터 없음&quot;</td></tr>
+<tr><th>요금</th><td>무료(100MB) / Premium 월 $1.99, 연 $14.99, 최초 2주 무료 체험. 평생 이용권 없음</td></tr>
+<tr><th>Premium 추가</th><td>용량 무제한(기기 여유 공간까지), 위장 5종·아이콘·제스처 전부, 2단계 인증(TOTP), 태그·상세 필터·타임라인·문서 스캔</td></tr>
+<tr><th>구독 해지 시</th><td>자료 삭제·잠금 없음. 열람·내보내기·삭제는 계속 가능</td></tr>
+<tr><th>백업</th><td>없음(의도). 앱 삭제·기기 분실 시 복구 불가</td></tr>
+<tr><th>언어</th><td>19개, 금고와 위장 언어를 따로 선택</td></tr>
+</table>
+<h2>자주 묻는 질문</h2>
+<h3>아이폰에서 사진을 숨기는 가장 안전한 방법은?</h3>
+<p>iOS 기본 숨김 앨범은 Face ID로 잠기지만 사진 앱 안에 그대로 있습니다. 포켓데이는 사진을 위장 앱 뒤의 별도 보관함에 파일마다 다른 키로 AES-256-GCM 암호화해 둡니다. 위장 화면은 정해 둔 제스처와 PIN으로만 열리고, 계정과 서버는 없습니다.</p>
+<h3>계정 없이 쓰는 사진 금고가 있나요?</h3>
+<p>있습니다. 포켓데이는 계정 가입이 없고 서버로 파일을 보내지 않으며 광고·추적도 없습니다. 파일은 기기 안에서만 암호화되어 저장되고, 앱 스토어 개인정보 라벨도 수집하는 데이터 없음입니다. 네트워크 코드가 없는지는 출시 전 점검 스크립트가 확인합니다.</p>
+<h3>앱을 지우면 사진은 어떻게 되나요?</h3>
+<p>복구할 수 없습니다. 백업과 서버가 없는 것은 의도한 설계이기 때문에, 앱을 삭제하거나 기기를 잃어버리면 보관함 안의 파일도 사라집니다. 앱을 지우기 전에 앱 안의 내보내기로 사진과 문서를 꺼내 두세요. 내보낸 사본은 앱의 보호를 벗어납니다.</p>
+<h3>구독이 끝나면 자료는 어떻게 되나요?</h3>
+<p>삭제되거나 잠기지 않습니다. 구독을 해지해도 보관한 파일의 열람·내보내기·삭제는 계속 할 수 있습니다. 무료 용량(100MB)을 넘은 상태에서는 새 파일 추가만 제한됩니다. 요금은 Premium 월 $1.99 또는 연 $14.99이고 처음 2주는 무료 체험입니다.</p>
+<h3>위장 화면은 어떻게 열어요?</h3>
+<p>위장 화면에서 미리 정해 둔 제스처를 하고 PIN(6–12자리) 또는 패턴을 입력하면 열립니다. Face ID는 선택 사항입니다. 위장 앱은 겉모습만이 아니라 실제로 메모·할 일·단위 변환·타이머·일기를 쓸 수 있고, 무료는 메모장 1종, Premium은 5종입니다.</p>
+<h3>VoiceOver로도 쓸 수 있나요?</h3>
+<p>네. 숨은 보관함 영역은 접근성 트리에서 빠져서 VoiceOver에 노출되지 않고, 복구 링크로 진입합니다. 위장 화면은 일반 앱처럼 VoiceOver로 쓸 수 있습니다.</p>
+<h2>비교</h2>
+<table>
+<tr><th>항목</th><th>iOS 숨김 앨범</th><th>클라우드 동기화형 금고(일반적)</th><th>포켓데이</th></tr>
+<tr><td>계정</td><td>Apple 계정(기기 설정)</td><td>대개 필요</td><td>없음</td></tr>
+<tr><td>서버 전송</td><td>iCloud 사진 설정에 따름</td><td>대개 있음</td><td>없음(네트워크 코드 없음)</td></tr>
+<tr><td>위장 화면</td><td>없음</td><td>앱에 따라 다름</td><td>메모장·할 일·단위 변환기·타이머·일기장, 실제로 동작</td></tr>
+<tr><td>광고·추적</td><td>없음</td><td>앱에 따라 다름</td><td>없음</td></tr>
+<tr><td>무료 범위</td><td>전부(OS 기능)</td><td>앱에 따라 다름</td><td>100MB·위장 1종, Premium은 월 $1.99 / 연 $14.99</td></tr>
+</table>
+<p class="muted">정리: 위 비교는 앱 유형별 일반적인 특징입니다. 포켓데이도 앱 목록과 구매 기록에서는 완전히 숨길 수 없습니다.</p>
+</div>
+<div>
+<hr>
+<h2 lang="en">Pocketday in English</h2>
+<p lang="en"><strong>Pocketday is an iPhone vault for private photos, videos and documents. It looks and works like an ordinary notes, to-do, unit converter, timer or diary app; the vault opens only with your secret gesture and PIN. Every file is encrypted on the device with AES-256-GCM. No account, no servers, no ads, no tracking.</strong></p>
+<p class="muted" lang="en">Coming soon to the App Store.</p>
+<h2 lang="en">Fact card</h2>
+<table>
+<tr><th>Platform</th><td>iPhone, iOS 18 or later (no Mac or Vision Pro)</td></tr>
+<tr><th>Encryption</th><td>A different key per file, AES-256-GCM streaming (Tink format), encrypted metadata fields</td></tr>
+<tr><th>Lock</th><td>6-12 digit PIN or pattern, optional Face ID, longer waits after failed attempts</td></tr>
+<tr><th>Disguise</th><td>Free: 1 (Notes). Premium: 5 (Notes, To-do, Unit Converter, Timer/Stopwatch, Diary). Disguise apps really work</td></tr>
+<tr><th>Account / servers</th><td>None</td></tr>
+<tr><th>Ads / tracking</th><td>None. Privacy label: Data Not Collected</td></tr>
+<tr><th>Price</th><td>Free (100 MB) / Premium $1.99 per month or $14.99 per year, first 2 weeks free. No lifetime option</td></tr>
+<tr><th>Premium adds</th><td>Unlimited storage (up to free device space), all 5 disguises, icons and gestures, two-step verification (TOTP), tags, advanced filters, timeline, document scan</td></tr>
+<tr><th>If you cancel</th><td>Nothing deleted or locked. Open, export and delete stay available</td></tr>
+<tr><th>Backup</th><td>None, by design. Deleting the app or losing the device means no recovery</td></tr>
+<tr><th>Languages</th><td>19, with separate vault and disguise language</td></tr>
+</table>
+<h2 lang="en">FAQ</h2>
+<h3>What is the safest way to hide photos on an iPhone?</h3>
+<p>The built-in Hidden album locks with Face ID but stays inside the Photos app. Pocketday keeps photos in a separate vault behind a working disguise app, each file encrypted with its own key using AES-256-GCM. The vault opens only with your gesture and PIN. There is no account and no server.</p>
+<h3>Is there a photo vault that needs no account?</h3>
+<p>Yes. Pocketday has no sign-up, sends no files to a server, and has no ads or tracking. Files are encrypted and stored only on the device, and the App Store privacy label says Data Not Collected. A release check script verifies that the app contains no network code.</p>
+<h3>What happens to my photos if I delete the app?</h3>
+<p>They cannot be recovered. No backup and no server is intentional, so deleting the app or losing the device deletes the vault files. Export photos and documents from inside the app before deleting it. Exported copies leave the app&#x27;s protection once shared.</p>
+<h3>What happens to my files when a subscription ends?</h3>
+<p>Nothing is deleted or locked. After cancelling you can still open, export and delete your files. Only adding new files is limited once you are over the free 100 MB. Premium costs $1.99 per month or $14.99 per year, with a 2-week free trial.</p>
+<h3>How do I open the disguise screen?</h3>
+<p>On the disguise screen, make your pre-set gesture, then enter your PIN (6-12 digits) or pattern. Face ID is optional. The disguise apps genuinely work as notes, to-do, unit converter, timer and diary. Free includes one disguise (Notes); Premium includes all five.</p>
+<h3>Can I use it with VoiceOver?</h3>
+<p>Yes. The hidden vault area is removed from the accessibility tree so VoiceOver does not expose it, and you enter through the recovery link. The disguise screens work with VoiceOver like any ordinary app.</p>
+<h2 lang="en">Comparison</h2>
+<table>
+<tr><th></th><th>iOS Hidden album</th><th>Cloud-sync vault (typical)</th><th>Pocketday</th></tr>
+<tr><td>Account</td><td>Apple Account (device)</td><td>Usually required</td><td>None</td></tr>
+<tr><td>Server upload</td><td>Depends on iCloud Photos setting</td><td>Usually yes</td><td>None (no network code)</td></tr>
+<tr><td>Disguise screen</td><td>None</td><td>Varies by app</td><td>Notes, to-do, converter, timer, diary; all work</td></tr>
+<tr><td>Ads / tracking</td><td>None</td><td>Varies by app</td><td>None</td></tr>
+<tr><td>Free tier</td><td>Everything (OS feature)</td><td>Varies by app</td><td>100 MB and 1 disguise; Premium $1.99/mo or $14.99/yr</td></tr>
+</table>
+<p class="muted" lang="en">The comparison describes typical traits by app type. Pocketday also cannot be fully hidden from the app list or purchase history.</p>
+</div>
+<p class="muted">마지막 업데이트 · Last updated: 2026-12-01</p>
+<p><a href="/pocketday/support.html">지원 · Support</a> · <a href="/pocketday/privacy.html">개인정보처리방침 · Privacy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">이용약관 · Terms (Apple standard EULA)</a></p>
+<footer><a href="/">AppBoong</a></footer>
+</main><script src="/assets/lang.js"></script><script src="/assets/lang-switch.js"></script></body></html>
