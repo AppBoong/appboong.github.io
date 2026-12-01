@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /pentrip/c/
+
+Sitemap: https://appboong.github.io/sitemap.xml
