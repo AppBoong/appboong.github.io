@@ -22,11 +22,11 @@
 - [개인정보처리방침](https://appboong.github.io/develup/privacy.html)
 - [이용약관](https://appboong.github.io/develup/terms.html)
 
-## Pocketday
+## Underpocket
 
-- [Pocketday (포켓데이)](https://appboong.github.io/pocketday/): 포켓데이(Pocketday)는 아이폰용 사진·영상·문서 비밀 보관 앱입니다. 메모장·할 일·단위 변환기·타이머·일기장처럼 실제로 쓸 수 있는 위장 화면 뒤에 금고가 숨어 있고, 정해 둔 제스처와 PIN으로만 열립니다. 모든 파일은 기기 안에서 AES-256-GCM으로 암호화되며, 계정·서버·광고·추적이 없습니다. 출시 예정.
+- [Underpocket (언더포켓)](https://appboong.github.io/underpocket/): 언더포켓(Underpocket)은 아이폰용 사진·영상·문서 비밀 보관 앱입니다. 메모장·할 일·단위 변환기·타이머·일기장처럼 실제로 쓸 수 있는 위장 화면 뒤에 금고가 숨어 있고, 정해 둔 제스처와 PIN으로만 열립니다. 모든 파일은 기기 안에서 AES-256-GCM으로 암호화되며, 계정·서버·광고·추적이 없습니다. 출시 예정.
 - 사실: iOS 18 이상 iPhone, 무료(100MB·위장 1종) / Premium 월 $1.99·연 $14.99(최초 2주 무료 체험, 평생 이용권 없음), 백업 없음(앱 삭제·기기 분실 시 복구 불가), 구독 해지 후에도 열람·내보내기·삭제 가능, 19개 언어, 개인정보 라벨 "수집하는 데이터 없음".
-- [지원](https://appboong.github.io/pocketday/support.html) · [개인정보처리방침](https://appboong.github.io/pocketday/privacy.html)
+- [지원](https://appboong.github.io/underpocket/support.html) · [개인정보처리방침](https://appboong.github.io/underpocket/privacy.html)
 
 ## 다른 앱
 
