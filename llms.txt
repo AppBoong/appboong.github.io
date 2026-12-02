@@ -1,11 +1,11 @@
 # AppBoong
 
-> AppBoong은 한국어 iPhone 앱을 만들어요. 대표 시리즈 DevelUp은 개발자가 면접과 실무를 하루 10분, 개념 카드와 문제로 준비하는 학습 앱이에요. 모든 DevelUp 앱은 로그인 없이 오프라인에서 쓰고, 무료로 시작하며, 프리미엄은 9,900원 1회 구매(구독 아님)예요.
+> AppBoong은 iPhone 앱을 만들어요. 대표 시리즈 DevelUp은 개발자가 면접과 실무를 하루 10분, 개념 카드와 문제로 준비하는 학습 앱이에요. 모든 DevelUp 앱은 로그인 없이 오프라인에서 쓰고, 무료로 시작하며, 프리미엄은 9,900원 1회 구매(구독 아님)예요.
 
 ## DevelUp 시리즈
 
 - [DevelUp 시리즈 소개](https://appboong.github.io/develup/): 분야별 앱 목록과 공통 정책.
-- [DevelUp (Swift·iOS)](https://appboong.github.io/develup/ios/): iOS 개발자 면접·실무 학습. App Store 이름 "DevelUp: 개발자 면접·실무", 2026-11-30 출시, 27개 주제·개념 카드 789장·문제 1,781개, iOS 18.0 이상. [App Store](https://apps.apple.com/kr/app/id6839961903)
+- [DevelUp (Swift·iOS)](https://appboong.github.io/develup/ios/): iOS 개발자 면접·실무 학습. App Store 이름 "DevelUp 앱개발: 모바일 개발자 면접"(1.0.1부터, 이전 "DevelUp: 개발자 면접·실무"), 홈 화면 이름 "DevelUp 앱개발". 2026-11-30 출시, 1.0.1부터 20개 언어(한국어 외 언어에서는 카드와 문제가 영어), 27개 주제·개념 카드 789장·문제 1,781개, iOS 18.0 이상. [App Store](https://apps.apple.com/kr/app/id6839961903)
 - [DevelUp 백엔드](https://appboong.github.io/develup/backend/): Python 백엔드 개발자 면접·실무 학습. App Store 이름 "DevelUp 백엔드: 서버 개발자 면접", 출시 예정, 23개 주제(Django·FastAPI·asyncio·DB·Celery·배포와 운영).
 - DevelUp AI: LLM, 도구 호출, RAG, MCP, 평가와 운영을 다루는 AI 에이전트 개발 학습 앱. 출시 예정.
 
