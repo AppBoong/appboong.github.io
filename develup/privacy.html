@@ -8,14 +8,14 @@
 
 <div lang-block="ko">
 <h1>DevelUp 개인정보처리방침</h1>
-<p class="muted">시행일: 2026년 12월 2일</p>
+<p class="muted">시행일: 2026년 12월 3일</p>
 <p>이 방침은 AppBoong(이하 "개발자")이 만드는 개발자 학습 앱 시리즈 DevelUp의 모든 앱(이하 "앱")에 적용됩니다. 앱마다 쓰는 외부 도구가 다르므로 아래 표를 함께 확인해 주세요.</p>
 <table>
 <tr><th>앱</th><th>플랫폼</th><th>분석 (Firebase Analytics)</th><th>오류 보고 (Firebase Crashlytics)</th><th>광고 (Google AdMob)</th></tr>
 <tr><td>DevelUp (Swift·iOS)</td><td>iOS</td><td>사용</td><td>사용</td><td>사용 (무료 사용자만)</td></tr>
 <tr><td>DevelUp (Python·iOS)</td><td>iOS (출시 예정)</td><td>사용</td><td>사용</td><td>사용 (무료 사용자만)</td></tr>
 <tr><td>DevelUp 코테 (코딩테스트·iOS)</td><td>iOS (출시 예정)</td><td>사용</td><td>사용</td><td>사용 (무료 사용자만)</td></tr>
-<tr><td>DevelUp AI (AI 에이전트)</td><td>iOS (출시 예정)</td><td>사용 안 함</td><td>사용 안 함</td><td>사용 안 함</td></tr>
+<tr><td>DevelUp LLM (AI 에이전트·iOS)</td><td>iOS</td><td>1.0.1부터 사용</td><td>1.0.1부터 사용</td><td>1.0.1부터 사용 (무료 사용자만)</td></tr>
 </table>
 <h2>1. 개요</h2>
 <p>모든 앱에는 계정과 로그인이 없고, 개발자가 운영하는 서버도 없습니다. 학습 콘텐츠는 앱 안에 들어 있어 인터넷 없이 학습할 수 있고, 학습 기록은 기기에만 저장됩니다.</p>
@@ -29,15 +29,15 @@
 </ul>
 <p>기기의 백업 설정(예: iCloud 백업)에 따라 이 정보가 사용자의 백업에 포함될 수 있습니다. 백업은 플랫폼 제공자의 정책을 따르며 개발자는 백업에 접근할 수 없습니다.</p>
 <h2>3. 분석 (Firebase Analytics)</h2>
-<p>적용 앱: DevelUp (Swift·iOS), DevelUp (Python·iOS), DevelUp 코테. 앱을 고치고 구매 흐름을 개선하기 위해 아래 사용 기록만 보냅니다.</p>
+<p>적용 앱: DevelUp (Swift·iOS), DevelUp (Python·iOS), DevelUp 코테, DevelUp LLM(1.0.1부터). 앱을 고치고 구매 흐름을 개선하기 위해 아래 사용 기록만 보냅니다.</p>
 <ul>
-<li><strong>이벤트</strong>: 온보딩 화면 표시와 완료, 하루 목표 달성, 연속 학습 달성, 학습 세션 완료, 레벨 업, 승격 심사 결과, 결제 화면 열람, 결제 시작, 구매와 구매 실패, 구매 복원, 모의고사 완료, 집중 타이머 사용, 게이지 소진과 충전, 평가 요청, 앱 안내(코치 투어) 진행. 결제 관련 이벤트에는 상품 ID, 가격과 통화, 거래 ID, 결제 화면을 연 곳이 함께 들어갈 수 있고, DevelUp 코테는 첫 실행 뒤 지난 날수도 넣습니다.</li>
+<li><strong>이벤트</strong>: 온보딩 화면 표시와 완료, 하루 목표 달성, 연속 학습 달성, 학습 세션 완료, 레벨 업, 승격 심사 결과, 결제 화면 열람, 결제 시작, 구매와 구매 실패, 구매 복원, 모의고사 완료, 집중 타이머 사용, 게이지 소진과 충전, 평가 요청, 앱 안내(코치 투어) 진행. 결제 관련 이벤트에는 상품 ID, 가격과 통화, 거래 ID, 결제 화면을 연 곳이 함께 들어갈 수 있고, DevelUp 코테와 DevelUp LLM은 첫 실행 뒤 지난 날수도 넣습니다.</li>
 <li><strong>사용자 속성</strong>: 프리미엄 구매 여부, 하루 목표, 고른 코딩 언어(DevelUp 코테), 설치 경로(App Store 설치인지 여부)</li>
 <li><strong>Firebase가 함께 수집하는 정보</strong>: 앱 인스턴스 ID, 기기 모델, OS 버전, 앱 버전, IP 주소로 추정한 대략적인 지역, 세션 정보</li>
 </ul>
 <p>문제의 답, 검색어, 자유 입력 글은 보내지 않습니다.</p>
 <h2>4. 오류 보고 (Firebase Crashlytics)</h2>
-<p>적용 앱: DevelUp (Swift·iOS), DevelUp (Python·iOS), DevelUp 코테. 앱이 멈추거나 오류가 나면 원인을 찾기 위해 아래 정보를 보냅니다.</p>
+<p>적용 앱: DevelUp (Swift·iOS), DevelUp (Python·iOS), DevelUp 코테, DevelUp LLM(1.0.1부터). 앱이 멈추거나 오류가 나면 원인을 찾기 위해 아래 정보를 보냅니다.</p>
 <ul>
 <li>비정상 종료와 치명적이지 않은 오류의 스택 트레이스</li>
 <li>오류 당시 기기와 OS 상태(기기 모델, OS 버전, 메모리·저장 공간 등)</li>
@@ -45,7 +45,7 @@
 <li>오류 분석용 값: 앱 버전, 설치 경로, 3항의 사용자 속성, 현재 탭, 직전에 기록된 이벤트 이름</li>
 </ul>
 <h2>5. 광고 (Google AdMob)</h2>
-<p>적용 앱: DevelUp (Swift·iOS), DevelUp (Python·iOS), DevelUp 코테의 무료 사용자. 네 개 탭의 아래쪽에 배너 광고가 하나씩 표시됩니다. 문제를 푸는 중, 결제 화면, 온보딩에서는 광고를 표시하지 않습니다. 프리미엄을 구매하면 모든 광고가 사라집니다.</p>
+<p>적용 앱: DevelUp (Swift·iOS), DevelUp (Python·iOS), DevelUp 코테, DevelUp LLM(1.0.1부터)의 무료 사용자. 네 개 탭의 아래쪽에 배너 광고가 하나씩 표시됩니다. 게이지가 비었을 때 사용자가 직접 고르면 보상형 광고를 볼 수 있습니다. 문제를 푸는 중, 결제 화면, 온보딩에서는 광고를 표시하지 않습니다. 프리미엄을 구매하면 모든 광고가 사라집니다.</p>
 <ul>
 <li>AdMob은 광고를 보여 주고 측정하기 위해 IP 주소, 기기 정보, 광고 노출과 클릭 기록을 사용할 수 있습니다.</li>
 <li>광고 식별자(IDFA)는 사용자가 Apple의 앱 추적 투명성(ATT) 요청에서 추적을 허용한 경우에만 사용됩니다. 허용하지 않아도 앱의 모든 기능을 쓸 수 있습니다.</li>
@@ -75,7 +75,7 @@
 <h2>10. 권한</h2>
 <ul>
 <li><strong>알림</strong>: 학습 알림과 오늘의 문제 알림을 기기 안에서 예약합니다. 허용하지 않아도 앱의 모든 기능을 쓸 수 있고, 기기 설정에서 언제든 끌 수 있습니다.</li>
-<li><strong>추적(ATT)</strong>: DevelUp (Swift·iOS), DevelUp (Python·iOS), DevelUp 코테는 온보딩을 마친 뒤 추적 허용 여부를 묻습니다. 5항과 7항을 참고해 주세요.</li>
+<li><strong>추적(ATT)</strong>: DevelUp (Swift·iOS), DevelUp (Python·iOS), DevelUp 코테, DevelUp LLM(1.0.1부터)은 온보딩을 마친 뒤 추적 허용 여부를 묻습니다. 5항과 7항을 참고해 주세요.</li>
 </ul>
 <p>앱은 다른 권한(위치, 사진, 카메라, 연락처 등)을 요청하지 않습니다.</p>
 <h2>11. 문의 메일</h2>
@@ -90,14 +90,14 @@
 
 <div lang-block="en">
 <h1>DevelUp Privacy Policy</h1>
-<p class="muted">Effective: December 2, 2026</p>
+<p class="muted">Effective: December 3, 2026</p>
 <p>This policy applies to every app in DevelUp, the developer learning app series made by AppBoong ("the developer"). The apps use different third-party tools, so please check the table below.</p>
 <table>
 <tr><th>App</th><th>Platform</th><th>Analytics (Firebase Analytics)</th><th>Crash reporting (Firebase Crashlytics)</th><th>Ads (Google AdMob)</th></tr>
 <tr><td>DevelUp (Swift·iOS)</td><td>iOS</td><td>Yes</td><td>Yes</td><td>Yes (free users only)</td></tr>
 <tr><td>DevelUp (Python·iOS)</td><td>iOS (coming soon)</td><td>Yes</td><td>Yes</td><td>Yes (free users only)</td></tr>
 <tr><td>DevelUp Coding (coding tests·iOS)</td><td>iOS (coming soon)</td><td>Yes</td><td>Yes</td><td>Yes (free users only)</td></tr>
-<tr><td>DevelUp AI (AI agents)</td><td>iOS (coming soon)</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>DevelUp LLM (AI agents·iOS)</td><td>iOS</td><td>Yes, from 1.0.1</td><td>Yes, from 1.0.1</td><td>Yes, from 1.0.1 (free users only)</td></tr>
 </table>
 <h2>1. Overview</h2>
 <p>None of the apps have accounts or sign-in, and the developer runs no servers. All learning content ships inside the app, so you can study without an internet connection, and your learning history is stored only on your device.</p>
@@ -111,15 +111,15 @@
 </ul>
 <p>Depending on your device backup settings (for example iCloud Backup), this information may be included in your backups, which follow the platform provider's policy. The developer cannot access them.</p>
 <h2>3. Analytics (Firebase Analytics)</h2>
-<p>Applies to: DevelUp (Swift·iOS), DevelUp (Python·iOS) and DevelUp Coding. To improve the app and its purchase flow, only the following usage data is sent.</p>
+<p>Applies to: DevelUp (Swift·iOS), DevelUp (Python·iOS), DevelUp Coding and DevelUp LLM (from 1.0.1). To improve the app and its purchase flow, only the following usage data is sent.</p>
 <ul>
-<li><strong>Events</strong>: onboarding screens shown and completed, daily goal reached, streak milestone, study session completed, level up, promotion review result, paywall viewed, checkout started, purchase and failed purchase, restore, mock exam completed, focus timer use, gauge emptied and refilled, rating request, coach tour actions. Purchase-related events may include the product ID, price and currency, transaction ID and where the paywall was opened; DevelUp Coding also includes the number of days since the first launch.</li>
+<li><strong>Events</strong>: onboarding screens shown and completed, daily goal reached, streak milestone, study session completed, level up, promotion review result, paywall viewed, checkout started, purchase and failed purchase, restore, mock exam completed, focus timer use, gauge emptied and refilled, rating request, coach tour actions. Purchase-related events may include the product ID, price and currency, transaction ID and where the paywall was opened; DevelUp Coding and DevelUp LLM also include the number of days since the first launch.</li>
 <li><strong>User properties</strong>: whether Premium is purchased, daily goal, the chosen coding language (DevelUp Coding), install source (whether it came from the App Store)</li>
 <li><strong>Collected by Firebase</strong>: app instance ID, device model, OS version, app version, approximate region derived from the IP address, session information</li>
 </ul>
 <p>Your answers, search terms and free text are never sent.</p>
 <h2>4. Crash reporting (Firebase Crashlytics)</h2>
-<p>Applies to: DevelUp (Swift·iOS), DevelUp (Python·iOS) and DevelUp Coding. When the app crashes or hits an error, the following is sent so the cause can be found.</p>
+<p>Applies to: DevelUp (Swift·iOS), DevelUp (Python·iOS), DevelUp Coding and DevelUp LLM (from 1.0.1). When the app crashes or hits an error, the following is sent so the cause can be found.</p>
 <ul>
 <li>Stack traces of crashes and non-fatal errors</li>
 <li>Device and OS state at the time (device model, OS version, memory and storage and so on)</li>
@@ -127,7 +127,7 @@
 <li>Diagnostic values: app version, install source, the user properties in section 3, the current tab, and the names of recently logged events</li>
 </ul>
 <h2>5. Advertising (Google AdMob)</h2>
-<p>Applies to: free users of DevelUp (Swift·iOS), DevelUp (Python·iOS) and DevelUp Coding. One banner ad is shown at the bottom of each of the four tabs. No ads are shown during quizzes, on the purchase screen or during onboarding. Buying Premium removes all ads.</p>
+<p>Applies to: free users of DevelUp (Swift·iOS), DevelUp (Python·iOS), DevelUp Coding and DevelUp LLM (from 1.0.1). One banner ad is shown at the bottom of each of the four tabs. When the gauge is empty, you can choose to watch a rewarded ad. No ads are shown during quizzes, on the purchase screen or during onboarding. Buying Premium removes all ads.</p>
 <ul>
 <li>AdMob may use your IP address, device information and ad impressions and clicks to serve and measure ads.</li>
 <li>The advertising identifier (IDFA) is used only if you allow tracking in Apple's App Tracking Transparency (ATT) prompt. Every feature works if you do not allow it.</li>
@@ -157,7 +157,7 @@
 <h2>10. Permissions</h2>
 <ul>
 <li><strong>Notifications</strong>: study reminders and the daily question are scheduled on the device. Every feature works without them, and you can turn them off in device settings at any time.</li>
-<li><strong>Tracking (ATT)</strong>: DevelUp (Swift·iOS), DevelUp (Python·iOS) and DevelUp Coding ask whether to allow tracking after onboarding. See sections 5 and 7.</li>
+<li><strong>Tracking (ATT)</strong>: DevelUp (Swift·iOS), DevelUp (Python·iOS), DevelUp Coding and DevelUp LLM (from 1.0.1) ask whether to allow tracking after onboarding. See sections 5 and 7.</li>
 </ul>
 <p>The apps ask for no other permissions (location, photos, camera, contacts and so on).</p>
 <h2>11. Contact emails</h2>
