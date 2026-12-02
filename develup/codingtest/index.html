@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevelUp 코테 — 코딩테스트 알고리즘 학습 앱</title>
+<meta name="description" content="코딩테스트를 하루 10분, 패턴과 단계별 문항으로 준비하는 iPhone 앱(출시 예정). 알고리즘 패턴 23개, 코드 언어 7개(Swift·Python·Java·JavaScript·C·C#·Kotlin), 로그인 없이 오프라인 학습.">
+<link rel="canonical" href="https://appboong.github.io/develup/codingtest/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DevelUp 코테 — 코딩테스트 알고리즘 학습 앱">
+<meta property="og:description" content="코딩테스트를 하루 10분, 패턴과 단계별 문항으로 준비해요. 출시 예정.">
+<meta property="og:url" content="https://appboong.github.io/develup/codingtest/">
+<meta property="og:locale" content="ko_KR">
+<link rel="stylesheet" href="/assets/site.css">
+<style>table{border-collapse:collapse;width:100%;margin:8px 0}th,td{border:1px solid var(--ink);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--paper2)}h3{font-size:16px;margin:20px 0 4px}h3+p{margin-top:0}ul{padding-left:20px}</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://appboong.github.io/develup/codingtest/#app",
+      "name": "DevelUp 코테: 알고리즘 딥다이브",
+      "alternateName": "DevelUp 코테",
+      "description": "코딩테스트를 하루 10분, 패턴과 단계별 문항으로 준비하는 iPhone 앱(출시 예정). 알고리즘 패턴 23개, 코드 언어 7개(Swift·Python·Java·JavaScript·C·C#·Kotlin), 로그인 없이 오프라인 학습.",
+      "url": "https://appboong.github.io/develup/codingtest/",
+      "operatingSystem": "iOS 18.0 이상",
+      "applicationCategory": "EducationalApplication",
+      "inLanguage": [
+        "ko",
+        "en"
+      ],
+      "isAccessibleForFree": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "무료",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        {
+          "@type": "Offer",
+          "name": "프리미엄 평생 이용권 (1회 구매)",
+          "price": "9900",
+          "priceCurrency": "KRW"
+        }
+      ],
+      "publisher": {
+        "@id": "https://appboong.github.io/#org"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://appboong.github.io/#org",
+      "name": "AppBoong",
+      "url": "https://appboong.github.io/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "DevelUp 코테는 언제 나오나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "출시 준비 중이에요. App Store에 올라가면 이 페이지에 다운로드 링크를 추가해요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떤 언어로 풀 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Swift, Python, Java, JavaScript, C, C#, Kotlin 중에서 골라요. 코드 조립, 빈칸, 버그 줄 찾기와 개념 카드의 코드가 모두 그 언어로 나오고, 언어를 바꿔도 기록은 그대로 이어져요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떤 내용을 배우나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "시간복잡도, 해시, 스택·큐, 힙, 정렬, 문자열, 그리디, 투 포인터, 이분 탐색, 누적합, 백트래킹, 분할 정복, BFS·DFS, 동적 계획법, 트라이, 최단 경로, 위상 정렬, 유니온 파인드, 트리, 정수론, 비트마스크까지 코딩테스트 패턴 23개예요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "코드를 직접 입력하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 문제 하나를 패턴 고르기, 복잡도 판단, 설계, 코드 빈칸과 조립, 추적, 반례로 쪼개서 탭으로 풀어요. 이동 중에 폰으로 몇 분씩 풀 수 있어요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "무료인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "모든 패턴의 입문·기본 카드와 문항은 무료예요. 하루 목표를 넘겨 풀 때는 게이지가 필요해요. 프리미엄은 9,900원 1회 구매이고 구독이 아니에요. 사면 광고와 게이지가 없어지고 심화 깊이, 무제한 모의 코테, 전체 약점 분석이 열려요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "인터넷이나 로그인이 필요한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 모든 콘텐츠가 앱 안에 있어 오프라인에서 학습할 수 있고, 계정이 없어요. 학습 기록은 기기에만 저장돼요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "내용의 근거는 어디서 오나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "언어 공식 문서와 공개 알고리즘 강의로 사실을 확인하고 문장과 문제는 새로 썼어요. 정답 코드는 언어마다 실제로 실행해 확인했어요."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body><main>
+<p><a href="/develup/">← DevelUp 시리즈</a></p>
+<img src="/assets/develup-icon.svg" alt="DevelUp 아이콘" width="72" height="72" style="border-radius:18px;border:2px solid #1b1a2e">
+<h1>DevelUp 코테</h1>
+<p class="muted">App Store 이름: DevelUp 코테: 알고리즘 딥다이브 · 출시 예정</p>
+
+<p><strong>DevelUp 코테는 코딩테스트를 하루 10분, 알고리즘 패턴과 단계별 문항으로 준비하는 iPhone 학습 앱이에요.</strong> 시험을 볼 언어를 고르면 코드가 모두 그 언어로 나와요. 로그인 없이 오프라인에서 쓰고, 무료로 시작해요. 지금은 출시를 준비하고 있어요.</p>
+
+<h2>무엇을 배우나요</h2>
+<p>패턴 23개, 개념 카드 358장, 문항 1,615개를 7개 묶음으로 나눴어요.</p>
+<table>
+<tr><th>묶음</th><th>패턴</th></tr>
+<tr><td>기초</td><td>시간복잡도와 제한 읽기</td></tr>
+<tr><td>자료구조</td><td>해시, 스택·큐·덱, 힙·우선순위 큐, 연결 리스트</td></tr>
+<tr><td>구현과 기본 기법</td><td>구현·시뮬레이션, 문자열 처리, 정렬, 그리디, 투 포인터·슬라이딩 윈도우, 이분 탐색·매개 변수 탐색, 누적합·차분 배열</td></tr>
+<tr><td>탐색과 재귀</td><td>완전 탐색·백트래킹, 분할 정복, 그래프 탐색(BFS·DFS)</td></tr>
+<tr><td>동적 계획법과 문자열 심화</td><td>동적 계획법, 트라이</td></tr>
+<tr><td>그래프와 트리</td><td>최단 경로, 위상 정렬, 유니온 파인드·최소 신장 트리, 트리</td></tr>
+<tr><td>수학</td><td>정수론·경우의 수, 비트마스크</td></tr>
+</table>
+
+<h2>어떻게 배우나요</h2>
+<ul>
+<li>문제 하나를 패턴, 복잡도, 설계, 코드, 추적, 반례, 조립 단계로 쪼개 탭으로 풀어요</li>
+<li>코드 언어 7개: Swift, Python, Java, JavaScript, C, C#, Kotlin</li>
+<li>비슷한 문제에서 알맞은 패턴을 고르는 패턴 감별</li>
+<li>틀린 문항은 간격 반복으로 다시 나와요</li>
+<li>모의 코테와 패턴별 약점 분석</li>
+<li>연속 학습일, 잔디, 홈 화면·잠금 화면 위젯과 알림</li>
+</ul>
+
+<h2>무료와 프리미엄</h2>
+<table>
+<tr><th></th><th>무료</th><th>프리미엄 (9,900원, 1회 구매)</th></tr>
+<tr><td>입문·기본 깊이 카드와 문항, 복습, 오늘의 문제</td><td>전부</td><td>전부</td></tr>
+<tr><td>하루 문항 수</td><td>오늘 목표까지 무료, 그 뒤 게이지(충전·보상형 광고)</td><td>무제한</td></tr>
+<tr><td>심화 깊이</td><td>패턴마다 카드 1장 미리보기</td><td>전부</td></tr>
+<tr><td>모의 코테</td><td>주 1회 10문항 체험</td><td>무제한, 범위·문항 수·시간 선택</td></tr>
+<tr><td>약점 분석</td><td>1위만</td><td>전부</td></tr>
+<tr><td>광고</td><td>탭 아래 배너</td><td>없음</td></tr>
+</table>
+
+<h2>자주 묻는 질문</h2>
+<h3>DevelUp 코테는 언제 나오나요?</h3>
+<p>출시 준비 중이에요. App Store에 올라가면 이 페이지에 다운로드 링크를 추가해요.</p>
+<h3>어떤 언어로 풀 수 있나요?</h3>
+<p>Swift, Python, Java, JavaScript, C, C#, Kotlin 중에서 골라요. 코드 조립, 빈칸, 버그 줄 찾기와 개념 카드의 코드가 모두 그 언어로 나오고, 언어를 바꿔도 기록은 그대로 이어져요.</p>
+<h3>어떤 내용을 배우나요?</h3>
+<p>시간복잡도, 해시, 스택·큐, 힙, 정렬, 문자열, 그리디, 투 포인터, 이분 탐색, 누적합, 백트래킹, 분할 정복, BFS·DFS, 동적 계획법, 트라이, 최단 경로, 위상 정렬, 유니온 파인드, 트리, 정수론, 비트마스크까지 코딩테스트 패턴 23개예요.</p>
+<h3>코드를 직접 입력하나요?</h3>
+<p>아니요. 문제 하나를 패턴 고르기, 복잡도 판단, 설계, 코드 빈칸과 조립, 추적, 반례로 쪼개서 탭으로 풀어요. 이동 중에 폰으로 몇 분씩 풀 수 있어요.</p>
+<h3>무료인가요?</h3>
+<p>모든 패턴의 입문·기본 카드와 문항은 무료예요. 하루 목표를 넘겨 풀 때는 게이지가 필요해요. 프리미엄은 9,900원 1회 구매이고 구독이 아니에요. 사면 광고와 게이지가 없어지고 심화 깊이, 무제한 모의 코테, 전체 약점 분석이 열려요.</p>
+<h3>인터넷이나 로그인이 필요한가요?</h3>
+<p>아니요. 모든 콘텐츠가 앱 안에 있어 오프라인에서 학습할 수 있고, 계정이 없어요. 학습 기록은 기기에만 저장돼요.</p>
+<h3>내용의 근거는 어디서 오나요?</h3>
+<p>언어 공식 문서와 공개 알고리즘 강의로 사실을 확인하고 문장과 문제는 새로 썼어요. 정답 코드는 언어마다 실제로 실행해 확인했어요.</p>
+
+<p class="muted">마지막 업데이트: 2026-12-02</p>
+<a class="btn secondary" href="/develup/support.html">지원</a>
+<a class="btn secondary" href="/develup/privacy.html">개인정보처리방침</a>
+<a class="btn secondary" href="/develup/terms.html">이용약관</a>
+<footer>Swift는 Apple Inc., Java와 JavaScript는 Oracle 및 그 계열사, Python은 Python Software Foundation, Kotlin은 JetBrains s.r.o.의 상표예요. DevelUp 코테는 이들과 제휴하거나 후원받지 않았어요. © AppBoong</footer>
+</main></body></html>
