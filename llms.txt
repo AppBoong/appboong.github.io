@@ -9,7 +9,7 @@
 - [DevelUp 백엔드](https://appboong.github.io/develup/backend/): Python 백엔드 개발자 면접·실무 학습. App Store 이름 "DevelUp 백엔드: Python 딥다이브", 2026-12-03 출시, 1.0.0, 한국어, 23개 주제(Django·FastAPI·asyncio·DB·Celery·배포와 운영)·개념 카드 668장·문제 1,478개, iOS 18.0 이상. [App Store](https://apps.apple.com/kr/app/id6840980829)
 - [DevelUp 코테](https://appboong.github.io/develup/codingtest/): 코딩테스트 알고리즘 학습. App Store 이름 "DevelUp 코테: 알고리즘 딥다이브", 출시 예정, 패턴 23개·개념 카드 358장·문항 1,615개, 코드 언어 7개(Swift·Python·Java·JavaScript·C·C#·Kotlin).
 - [DevelUp 서버](https://appboong.github.io/develup/server/): Java·Spring 백엔드 개발자 면접·실무 학습. App Store 이름 "DevelUp 서버: 백엔드 딥다이브"(영어 "DevelUp Server: BE Deep Dive"), 출시 예정, 화면 20개 언어(카드와 문제는 한국어·영어), 28개 주제(Java 언어·JVM·동시성·Spring·JPA·트랜잭션·캐시·Kafka·장애 격리·배치·설계·테스트·운영)·개념 카드 719장·문제 1,504개.
-- [DevelUp 프론트엔드](https://appboong.github.io/develup/frontend/): JavaScript·React 프론트엔드 개발자 면접·실무 학습. App Store 이름 "DevelUp 프론트엔드: JS 딥다이브", 출시 예정, 카드와 문제는 한국어, 28개 주제(JavaScript 언어·이벤트 루프·HTML·CSS·브라우저·웹 보안·React·TypeScript 기초·테스트·빌드·성능·운영)·개념 카드 718장·문제 1,980개.
+- [DevelUp 프론트엔드](https://appboong.github.io/develup/frontend/): JavaScript·React 프론트엔드 개발자 면접·실무 학습. App Store 이름 "DevelUp 프론트엔드: JS 딥다이브"(영어 "DevelUp Frontend: JS Deep Dive"), 출시 예정, 화면 20개 언어(카드와 문제는 한국어·영어), 28개 주제(JavaScript 언어·이벤트 루프·HTML·CSS·브라우저·웹 보안·React·TypeScript 기초·테스트·빌드·성능·운영)·개념 카드 718장·문제 1,980개.
 - [DevelUp LLM](https://appboong.github.io/develup/llm/): LLM·AI 에이전트 개발 면접·실무 학습. App Store 이름 "DevelUp LLM: AI 딥다이브"(영어 "DevelUp LLM: AI Deep Dive", 이전 가칭 DevelUp AI). 2026-12-01 출시, 1.0.0, 화면 20개 언어(카드와 문제는 한국어·영어), 23개 주제·개념 카드 587장·문제 1,629개, 단계는 입문·기본(무료)·실무(프리미엄), 광고는 1.0.1부터, iOS 18.0 이상. [App Store](https://apps.apple.com/kr/app/id6841515546)
 
 ## 공통 사실
