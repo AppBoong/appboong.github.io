@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevelUp 프론트엔드 — JavaScript·React 프론트엔드 개발자 면접·실무 학습 앱</title>
+<meta name="description" content="JavaScript·React 프론트엔드 면접과 실무를 하루 10분, 개념 카드와 문제로 준비하는 iPhone 앱(출시 예정). 이벤트 루프·브라우저·React·성능까지 28개 주제, 로그인 없이 오프라인 학습.">
+<link rel="canonical" href="https://appboong.github.io/develup/frontend/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DevelUp 프론트엔드 — JavaScript·React 프론트엔드 개발자 면접·실무 학습 앱">
+<meta property="og:description" content="JavaScript·React 프론트엔드 면접과 실무를 하루 10분, 개념 카드와 문제로 준비해요.">
+<meta property="og:url" content="https://appboong.github.io/develup/frontend/">
+<meta property="og:locale" content="ko_KR">
+<link rel="stylesheet" href="/assets/site.css">
+<style>table{border-collapse:collapse;width:100%;margin:8px 0}th,td{border:1px solid var(--ink);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--paper2)}h3{font-size:16px;margin:20px 0 4px}h3+p{margin-top:0}ul{padding-left:20px}</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://appboong.github.io/develup/frontend/#app",
+      "name": "DevelUp 프론트엔드: JS 딥다이브",
+      "alternateName": [
+        "DevelUp 프론트엔드"
+      ],
+      "description": "JavaScript·React 프론트엔드 개발자 면접과 실무를 하루 10분, 개념 카드와 문제로 준비하는 iPhone 학습 앱(출시 예정). JavaScript 언어, 이벤트 루프와 엔진, HTML·CSS, 브라우저, 웹 보안, React, TypeScript 기초, 테스트, 빌드, 성능, 운영까지 28개 주제를 다룬다.",
+      "url": "https://appboong.github.io/develup/frontend/",
+      "operatingSystem": "iOS 18.0 이상",
+      "applicationCategory": "EducationalApplication",
+      "inLanguage": [
+        "ko"
+      ],
+      "isAccessibleForFree": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "무료",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        {
+          "@type": "Offer",
+          "name": "프리미엄 평생 이용권 (1회 구매)",
+          "price": "9900",
+          "priceCurrency": "KRW"
+        }
+      ],
+      "publisher": {
+        "@id": "https://appboong.github.io/#org"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://appboong.github.io/#org",
+      "name": "AppBoong",
+      "url": "https://appboong.github.io/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "DevelUp 프론트엔드는 언제 나오나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "출시 준비 중이에요. App Store에 올라가면 이 페이지에 다운로드 링크를 추가해요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떤 내용을 배우나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JavaScript 타입과 형 변환, 스코프와 클로저, this와 프로토타입, 배열과 이터레이션, 모듈, 이벤트 루프, Promise와 async/await, 엔진과 메모리, HTML과 접근성, CSS, DOM 이벤트, 브라우저 렌더링, HTTP와 fetch, 저장소와 워커, 웹 보안, React 렌더링과 훅, 상태 관리, SSR, TypeScript 기초, 테스트, 빌드, 웹 성능, 배포와 관측, CS 기본까지 28개 주제예요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "무료인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "무료로 기본기와 실무 깊이의 카드와 문제를 모두 볼 수 있어요. 하루 목표를 넘겨 풀 때는 게이지가 필요해요. 프리미엄은 9,900원 1회 구매이고 구독이 아니에요. 사면 광고와 게이지가 없어지고 심화 깊이, 무제한 모의고사, 전체 약점 분석이 열려요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "프론트엔드 면접 준비에 어떻게 쓰나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "하루 10분씩 개념 카드를 읽고 문제를 풀어요. 틀린 문제는 간격 반복으로 다시 나와요. 클로저, 이벤트 루프, 리렌더링처럼 설명이 막히는 원리를 도식과 코드로 확인하고, 모의고사와 약점 분석으로 부족한 주제를 찾아요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떤 버전을 기준으로 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ECMAScript 2025, React 19, TypeScript 5.x, Node.js 24를 기준으로 쓰고, 버전에 따라 다른 점은 버전을 적었어요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "인터넷이나 로그인이 필요한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 모든 콘텐츠가 앱 안에 있어 오프라인에서 학습할 수 있고, 계정이 없어요. 학습 기록은 기기에만 저장돼요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떤 언어를 지원하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "지금 준비 중인 첫 버전의 카드와 문제는 한국어예요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "내용의 근거는 어디서 오나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ECMAScript 명세, HTML·DOM 표준, CSS 명세, React 같은 공식 문서로 사실을 확인하고 문장과 예제는 새로 썼어요."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body><main>
+<p><a href="/develup/">← DevelUp 시리즈</a></p>
+<img src="/assets/develup-icon.svg" alt="DevelUp 아이콘" width="72" height="72" style="border-radius:18px;border:2px solid #1b1a2e">
+<h1>DevelUp 프론트엔드</h1>
+<p class="muted">App Store 이름: DevelUp 프론트엔드: JS 딥다이브 · 출시 예정</p>
+
+<p><strong>DevelUp 프론트엔드는 JavaScript와 React로 화면을 만드는 프론트엔드 개발자가 면접과 실무를 하루 10분, 개념 카드와 문제로 준비하는 iPhone 학습 앱이에요.</strong> 로그인 없이 오프라인에서 쓰고, 무료로 시작해요. 지금은 출시를 준비하고 있어요.</p>
+
+<h2>무엇을 배우나요</h2>
+<p>주제 28개, 개념 카드 718장, 문제 1,980개, 용어 941개를 7개 묶음으로 나눴어요.</p>
+<table>
+<tr><th>묶음</th><th>주제</th></tr>
+<tr><td>JavaScript 핵심</td><td>타입과 값·형 변환, 스코프와 클로저, 함수와 this, 프로토타입과 클래스, 배열·객체와 이터레이션, 모듈과 오류 처리</td></tr>
+<tr><td>CS 기본</td><td>CS 기본</td></tr>
+<tr><td>비동기와 엔진</td><td>이벤트 루프, Promise와 async/await, 엔진과 메모리</td></tr>
+<tr><td>마크업과 스타일</td><td>HTML과 폼, CSS 캐스케이드와 값, CSS 레이아웃, 웹 접근성</td></tr>
+<tr><td>브라우저</td><td>DOM과 이벤트, 브라우저 렌더링, HTTP와 캐시·fetch, 저장소와 워커, 웹 보안과 인증</td></tr>
+<tr><td>React</td><td>React 컴포넌트와 렌더링, React 훅, 상태 관리와 데이터 패칭, SSR과 하이드레이션</td></tr>
+<tr><td>품질과 운영</td><td>실무 타입 기본, 프론트엔드 테스트, 번들러와 빌드, 웹 성능, 설계·배포와 관측</td></tr>
+</table>
+
+<h2>어떻게 배우나요</h2>
+<ul>
+<li>주제마다 기본기, 실무, 심화 3단계 깊이</li>
+<li>앱이 직접 그리는 도식으로 흐름과 순서를 한눈에</li>
+<li>객관식, O/X, 순서 맞추기 문제와 JavaScript·CSS·React 코드 읽기</li>
+<li>틀린 문제는 간격 반복으로 다시 나와요</li>
+<li>모의고사와 주제별 약점 분석</li>
+<li>연속 학습일, 잔디, 홈 화면·잠금 화면 위젯과 알림</li>
+</ul>
+
+<h2>무료와 프리미엄</h2>
+<table>
+<tr><th></th><th>무료</th><th>프리미엄 (9,900원, 1회 구매)</th></tr>
+<tr><td>기본기·실무 깊이 카드와 문제, 복습, 오늘의 문제</td><td>전부</td><td>전부</td></tr>
+<tr><td>하루 문제 수</td><td>오늘 목표까지 무료, 그 뒤 게이지(충전·보상형 광고)</td><td>무제한</td></tr>
+<tr><td>심화 깊이</td><td>주제마다 카드 1장 미리보기</td><td>전부</td></tr>
+<tr><td>모의고사</td><td>주 1회 10문제 체험</td><td>무제한, 범위·문항 수·시간 선택</td></tr>
+<tr><td>약점 분석</td><td>1위만</td><td>전부</td></tr>
+<tr><td>광고</td><td>탭 아래 배너</td><td>없음</td></tr>
+</table>
+
+<h2>자주 묻는 질문</h2>
+<h3>DevelUp 프론트엔드는 언제 나오나요?</h3>
+<p>출시 준비 중이에요. App Store에 올라가면 이 페이지에 다운로드 링크를 추가해요.</p>
+<h3>어떤 내용을 배우나요?</h3>
+<p>JavaScript 타입과 형 변환, 스코프와 클로저, this와 프로토타입, 배열과 이터레이션, 모듈, 이벤트 루프, Promise와 async/await, 엔진과 메모리, HTML과 접근성, CSS, DOM 이벤트, 브라우저 렌더링, HTTP와 fetch, 저장소와 워커, 웹 보안, React 렌더링과 훅, 상태 관리, SSR, TypeScript 기초, 테스트, 빌드, 웹 성능, 배포와 관측, CS 기본까지 28개 주제예요.</p>
+<h3>무료인가요?</h3>
+<p>무료로 기본기와 실무 깊이의 카드와 문제를 모두 볼 수 있어요. 하루 목표를 넘겨 풀 때는 게이지가 필요해요. 프리미엄은 9,900원 1회 구매이고 구독이 아니에요. 사면 광고와 게이지가 없어지고 심화 깊이, 무제한 모의고사, 전체 약점 분석이 열려요.</p>
+<h3>프론트엔드 면접 준비에 어떻게 쓰나요?</h3>
+<p>하루 10분씩 개념 카드를 읽고 문제를 풀어요. 틀린 문제는 간격 반복으로 다시 나와요. 클로저, 이벤트 루프, 리렌더링처럼 설명이 막히는 원리를 도식과 코드로 확인하고, 모의고사와 약점 분석으로 부족한 주제를 찾아요.</p>
+<h3>어떤 버전을 기준으로 하나요?</h3>
+<p>ECMAScript 2025, React 19, TypeScript 5.x, Node.js 24를 기준으로 쓰고, 버전에 따라 다른 점은 버전을 적었어요.</p>
+<h3>인터넷이나 로그인이 필요한가요?</h3>
+<p>아니요. 모든 콘텐츠가 앱 안에 있어 오프라인에서 학습할 수 있고, 계정이 없어요. 학습 기록은 기기에만 저장돼요.</p>
+<h3>어떤 언어를 지원하나요?</h3>
+<p>지금 준비 중인 첫 버전의 카드와 문제는 한국어예요.</p>
+<h3>내용의 근거는 어디서 오나요?</h3>
+<p>ECMAScript 명세, HTML·DOM 표준, CSS 명세, React 같은 공식 문서로 사실을 확인하고 문장과 예제는 새로 썼어요.</p>
+
+<p class="muted">마지막 업데이트: 2026-12-04</p>
+<a class="btn secondary" href="/develup/support.html">지원</a>
+<a class="btn secondary" href="/develup/privacy.html">개인정보처리방침</a>
+<a class="btn secondary" href="/develup/terms.html">이용약관</a>
+<footer>JavaScript는 Oracle과 그 계열사의 상표이고, React는 Meta Platforms의 상표, TypeScript는 Microsoft 그룹 회사의 상표예요. DevelUp 프론트엔드는 이 회사들과 제휴하거나 후원받지 않았어요. © AppBoong</footer>
+</main></body></html>
