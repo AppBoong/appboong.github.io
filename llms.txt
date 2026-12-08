@@ -1,6 +1,6 @@
 # AppBoong
 
-> AppBoong은 iPhone 앱을 만들어요. 대표 시리즈 DevelUp은 개발자가 면접과 실무를 하루 10분, 개념 카드와 문제로 준비하는 학습 앱이에요. 모든 DevelUp 앱은 로그인 없이 오프라인에서 쓰고, 무료로 시작하며, 프리미엄은 9,900원 1회 구매(구독 아님)예요.
+> AppBoong은 iPhone 앱을 만들고 App Store에서 운영해요(2026-12 기준 8개: PenTrip, ParkShot, 언더포켓, DevelUp 5종). 모든 앱은 계정 없이 써요. 대표 시리즈 DevelUp은 개발자가 면접과 실무를 하루 10분, 개념 카드와 문제로 준비하는 학습 앱이에요. 모든 DevelUp 앱은 로그인 없이 오프라인에서 쓰고, 무료로 시작하며, 프리미엄은 9,900원 1회 구매(구독 아님)예요.
 
 ## DevelUp 시리즈
 
@@ -27,12 +27,22 @@
 
 ## Underpocket
 
-- [Underpocket (언더포켓)](https://appboong.github.io/underpocket/): 언더포켓(Underpocket)은 아이폰용 사진·영상·문서 비밀 보관 앱입니다. 메모장·할 일·단위 변환기·타이머·일기장처럼 실제로 쓸 수 있는 위장 화면 뒤에 금고가 숨어 있고, 정해 둔 제스처와 PIN으로만 열립니다. 모든 파일은 기기 안에서 AES-256-GCM으로 암호화되며, 계정·서버·광고·추적이 없습니다. 출시 예정.
+- [Underpocket (언더포켓)](https://appboong.github.io/underpocket/): 언더포켓(Underpocket)은 아이폰용 사진·영상·문서 비밀 보관 앱입니다. 메모장·할 일·단위 변환기·타이머·일기장처럼 실제로 쓸 수 있는 위장 화면 뒤에 금고가 숨어 있고, 정해 둔 제스처와 PIN으로만 열립니다. 모든 파일은 기기 안에서 AES-256-GCM으로 암호화되며, 계정·서버·광고·추적이 없습니다. 2026-12-01 출시. [App Store](https://apps.apple.com/kr/app/id6841391355)
 - 사실: iOS 18 이상 iPhone, 무료(100MB·위장 1종) / Premium 월 $1.99·연 $14.99(최초 2주 무료 체험, 평생 이용권 없음), 백업 없음(앱 삭제·기기 분실 시 복구 불가), 구독 해지 후에도 열람·내보내기·삭제 가능, 19개 언어, 개인정보 라벨 "수집하는 데이터 없음".
 - [지원](https://appboong.github.io/underpocket/support.html) · [개인정보처리방침](https://appboong.github.io/underpocket/privacy.html)
 
-## 다른 앱
+## PenTrip
 
-- [PenTrip](https://appboong.github.io/pentrip/): 지도에 펜을 던져 다음 여행지를 뽑는 앱.
-- [ParkShot: 내 차 찾기](https://appboong.github.io/parkshot/): 사진 한 장으로 주차 위치와 층수를 기록하는 앱.
-- [GreenCheck: 물주기 기록](https://appboong.github.io/greencheck/): 식물 물주기를 한 번에 기록하는 앱.
+- [PenTrip: 여행지 랜덤 뽑기](https://appboong.github.io/pentrip/): 움직이는 지도에 펜을 던져 다음 여행지를 뽑는 게임. 친구와 돌아가며(최대 10명) 던지고, 뽑은 곳과 다녀온 곳을 정복지도·도장·사진첩으로 모은다. 2026-10-14 출시, iOS 16.0 이상. [App Store](https://apps.apple.com/kr/app/id6818127558)
+- 사실: 무료(기기 지역 국가 지도 전체, 대한민국 228개 시·군·구, D-day·알림·도장·사진첩) / PRO 1회 구매(구독 아님, 3일 무료 체험 자동 결제 없음): 세계 176개 나라·지역(23개국 시·군 단위), 세계 도장책, 광고 없음. 계정·위치 권한 없음.
+- [지원](https://appboong.github.io/pentrip/support.html) · [개인정보처리방침](https://appboong.github.io/pentrip/privacy.html)
+
+## ParkShot
+
+- [파크샷 ParkShot: 내 차 찾기](https://appboong.github.io/parkshot/): 주차할 때 사진 한 장으로 위치·층수·도보 길안내를 기억하는 앱. 지하주차장에서 기압계로 층수를 계산(iPhone 12 이상)하고 기둥 번호 사진에서 층·자리를 기기 안에서 자동 인식. Apple Watch 앱. 2026-11-06 출시, iOS 17.0 이상. [App Store](https://apps.apple.com/kr/app/id6813750141)
+- 사실: 무료(무제한 촬영·저장, 지도·길안내, 층수 감지, 자동 인식, 기록 열람, 공유 카드) / Pro 월간·연간 구독(2주 무료 체험): 메모, 주차 타이머·Live Activity, 하차 알림, 위젯·제어 센터·액션 버튼, 광고 제거. 계정 없음, 사진은 기기에만 저장.
+- [지원](https://appboong.github.io/parkshot/support.html) · [개인정보처리방침](https://appboong.github.io/parkshot/privacy.html)
+
+## 준비 중
+
+- [GreenCheck: 물주기 기록](https://appboong.github.io/greencheck/): 식물 물주기를 한 번에 기록하는 앱. 출시 예정.
