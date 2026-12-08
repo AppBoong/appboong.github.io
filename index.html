@@ -36,8 +36,6 @@
 .mosaic a{display:block;text-decoration:none;border-radius:24%;overflow:hidden;transition:transform .25s ease-out;aspect-ratio:1;background:var(--blockCard)}
 .mosaic a:hover{transform:translateY(-4px) rotate(-2deg)}
 .mosaic img{width:100%;height:100%;object-fit:cover}
-.mosaic .du{display:grid;place-items:center;color:#fff;font-weight:800;font-size:clamp(14px,2vw,20px);letter-spacing:-.02em}
-.mosaic .du.py{background:#6B4FBB}.mosaic .du.llm{background:#13897C}.mosaic .du.java{background:#3567B5}.mosaic .du.js{background:#986000}.mosaic .du.sw{background:#C9461F}
 @media (min-width:960px){.mosaic{min-height:560px;padding:48px;gap:24px}}
 
 .prods{list-style:none;margin:0;padding:0;display:grid;gap:16px}
@@ -56,7 +54,7 @@
 .prod .shots{display:none}
 .series{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
 .series a{color:inherit;display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:999px;background:var(--surface);text-decoration:none;font-size:14px;font-weight:600}
-.series i{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;color:#fff;font-style:normal;font-size:10px;font-weight:800}
+.series img{width:24px;height:24px;border-radius:7px}
 @media (min-width:960px){
   .prod{grid-template-columns:1fr 330px;padding:36px 40px;gap:24px 48px;align-items:center}
   .prod .shots{display:flex;gap:10px;justify-content:flex-end}
@@ -117,11 +115,11 @@
     <a href="/parkshot/" aria-label="ParkShot"><img src="/assets/parkshot-icon.png" alt="" width="512" height="512"></a>
     <a href="/underpocket/" aria-label="언더포켓"><img src="/assets/underpocket-icon.png" alt="" width="512" height="512"></a>
     <a href="/develup/" aria-label="DevelUp"><img src="/assets/develup-icon.svg" alt="" width="512" height="512"></a>
-    <a class="du py" href="/develup/backend/" aria-label="DevelUp 백엔드">Py</a>
-    <a class="du llm" href="/develup/llm/" aria-label="DevelUp LLM">LLM</a>
-    <a class="du java" href="/develup/server/" aria-label="DevelUp 서버">Java</a>
-    <a class="du js" href="/develup/frontend/" aria-label="DevelUp 프론트엔드">JS</a>
-    <a class="du sw" href="/develup/ios/" aria-label="DevelUp 모바일">Swift</a>
+    <a href="/develup/backend/" aria-label="DevelUp 백엔드"><img src="/assets/develup/icon-py.png" alt="" width="256" height="256"></a>
+    <a href="/develup/llm/" aria-label="DevelUp LLM"><img src="/assets/develup/icon-llm.png" alt="" width="256" height="256"></a>
+    <a href="/develup/server/" aria-label="DevelUp 서버"><img src="/assets/develup/icon-java.png" alt="" width="256" height="256"></a>
+    <a href="/develup/frontend/" aria-label="DevelUp 프론트엔드"><img src="/assets/develup/icon-js.png" alt="" width="256" height="256"></a>
+    <a href="/develup/ios/" aria-label="DevelUp 모바일"><img src="/assets/develup/icon-swift.png" alt="" width="256" height="256"></a>
   </div>
 </div>
 
@@ -161,11 +159,11 @@
         <div class="head"><img src="/assets/develup-icon.svg" alt="" width="72" height="72"><div><h3>DevelUp 시리즈</h3><p class="store">분야별 앱 5개 · 2026년 11–12월 출시</p></div></div>
         <p class="what">하루 10분, 개념 카드와 문제로 개발자 면접과 실무를 준비하는 학습 앱 시리즈예요. 분야마다 앱이 하나씩 있고 오프라인에서 써요.</p>
         <ul class="series">
-          <li><a href="/develup/backend/"><i style="background:#6B4FBB">Py</i>백엔드</a></li>
-          <li><a href="/develup/llm/"><i style="background:#13897C">LLM</i>LLM</a></li>
-          <li><a href="/develup/server/"><i style="background:#3567B5">Java</i>서버</a></li>
-          <li><a href="/develup/frontend/"><i style="background:#986000">JS</i>프론트엔드</a></li>
-          <li><a href="/develup/ios/"><i style="background:#C9461F">Sw</i>모바일</a></li>
+          <li><a href="/develup/backend/"><img src="/assets/develup/icon-py.png" alt="" width="24" height="24">백엔드</a></li>
+          <li><a href="/develup/llm/"><img src="/assets/develup/icon-llm.png" alt="" width="24" height="24">LLM</a></li>
+          <li><a href="/develup/server/"><img src="/assets/develup/icon-java.png" alt="" width="24" height="24">서버</a></li>
+          <li><a href="/develup/frontend/"><img src="/assets/develup/icon-js.png" alt="" width="24" height="24">프론트엔드</a></li>
+          <li><a href="/develup/ios/"><img src="/assets/develup/icon-swift.png" alt="" width="24" height="24">모바일</a></li>
         </ul>
         <div class="acts"><a class="btn sm accent" href="/develup/">시리즈 소개 보기</a></div>
       </div>
