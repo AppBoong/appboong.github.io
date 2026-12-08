@@ -3,11 +3,30 @@
 <title>Underpocket 언더포켓 — 위장 화면 뒤 암호화 사진 보관 앱</title>
 <meta name="description" content="언더포켓(Underpocket): 메모장·할 일·단위 변환기·타이머·일기장 화면 뒤에 사진·영상·문서를 암호화해 두는 아이폰 보관 앱. 계정·서버·광고·추적 없음. Encrypted iPhone vault behind a working disguise app.">
 <link rel="canonical" href="https://appboong.github.io/underpocket/">
-<meta property="og:type" content="website"><meta property="og:title" content="Underpocket 언더포켓">
-<meta property="og:description" content="Underpocket is an iPhone vault for private photos, videos and documents. It looks and works like an ordinary notes, to-do, unit converter, timer or diary app; the vault opens only with your secret gestu"><meta property="og:url" content="https://appboong.github.io/underpocket/">
-<link rel="stylesheet" href="/assets/site.css">
-<noscript><style>[lang-block]{display:block}</style></noscript>
-<style>table{border-collapse:collapse;width:100%;margin:8px 0}th,td{border:1px solid var(--ink);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--paper2)}h3{font-size:16px;margin:20px 0 4px}h3+p{margin-top:0}li{margin:4px 0}.switch{font-size:14px}</style>
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F2ED" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14100E" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Underpocket 언더포켓 — 남이 보면 메모장, 나만 여는 금고">
+<meta property="og:description" content="Underpocket is an iPhone vault for private photos, videos and documents. It looks and works like an ordinary notes, to-do, unit converter, timer or diary app; the vault opens only with your secret gesture and PIN.">
+<meta property="og:url" content="https://appboong.github.io/underpocket/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://appboong.github.io/assets/underpocket/shot-1.jpg">
+<link rel="icon" href="/assets/underpocket-icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/underpocket-icon.png">
+<link rel="stylesheet" href="/assets/apps.css">
+<style>
+:root{
+  --bg:#F7F2ED;--card:#FFFFFF;--surface:#EDE4DB;--ink:#1F1815;--ink2:#57493F;--faint:#76675C;
+  --accent:#B9532F;--onAccent:#FFFFFF;--stage:#1F1815;
+  --block:#1F1815;--blockInk:#F7F2ED;--blockInk2:#C9BAAE;--blockCard:#2C2420;--accentOnBlock:#EE9474;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#14100E;--card:#1E1916;--surface:#2A2320;--ink:#F3ECE6;--ink2:#C4B6AA;--faint:#98897D;
+  --accent:#EE9474;--onAccent:#14100E;--stage:#241D19;
+  --block:#1E1916;--blockCard:#2A2320;
+}}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -16,262 +35,187 @@
       "@type": "MobileApplication",
       "@id": "https://appboong.github.io/underpocket/#app",
       "name": "Underpocket",
-      "alternateName": "언더포켓",
+      "alternateName": ["언더포켓", "언더포켓: 사진,자료 숨기기"],
       "description": "Underpocket is an iPhone vault for private photos, videos and documents. It looks and works like an ordinary notes, to-do, unit converter, timer or diary app; the vault opens only with your secret gesture and PIN. Every file is encrypted on the device with AES-256-GCM. No account, no servers, no ads, no tracking.",
       "url": "https://appboong.github.io/underpocket/",
+      "installUrl": "https://apps.apple.com/kr/app/id6841391355",
       "operatingSystem": "iOS 18.0 or later",
       "applicationCategory": "UtilitiesApplication",
-      "inLanguage": [
-        "ko",
-        "en",
-        "ja",
-        "zh-Hans",
-        "zh-Hant",
-        "es",
-        "fr",
-        "de",
-        "pt-BR",
-        "it",
-        "ru",
-        "ar",
-        "el",
-        "hi",
-        "hr",
-        "hu",
-        "nl",
-        "th",
-        "vi"
-      ],
+      "inLanguage": ["ko","en","ja","zh-Hans","zh-Hant","es","fr","de","pt-BR","it","ru","ar","el","hi","hr","hu","nl","th","vi"],
       "offers": [
-        {
-          "@type": "Offer",
-          "name": "Free (100 MB, 1 disguise)",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        {
-          "@type": "Offer",
-          "name": "Premium monthly (2-week free trial)",
-          "price": "1.99",
-          "priceCurrency": "USD"
-        },
-        {
-          "@type": "Offer",
-          "name": "Premium yearly (2-week free trial)",
-          "price": "14.99",
-          "priceCurrency": "USD"
-        }
+        {"@type": "Offer", "name": "Free (100 MB, 1 disguise)", "price": "0", "priceCurrency": "USD"},
+        {"@type": "Offer", "name": "Premium monthly (2-week free trial)", "price": "1.99", "priceCurrency": "USD"},
+        {"@type": "Offer", "name": "Premium yearly (2-week free trial)", "price": "14.99", "priceCurrency": "USD"}
       ],
-      "publisher": {
-        "@id": "https://appboong.github.io/#org"
-      }
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://appboong.github.io/#org",
-      "name": "AppBoong",
-      "url": "https://appboong.github.io/"
+      "publisher": {"@type": "Organization", "@id": "https://appboong.github.io/#org", "name": "AppBoong", "url": "https://appboong.github.io/"}
     },
     {
       "@type": "FAQPage",
-      "inLanguage": "ko",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "아이폰에서 사진을 숨기는 가장 안전한 방법은?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "iOS 기본 숨김 앨범은 Face ID로 잠기지만 사진 앱 안에 그대로 있습니다. 언더포켓은 사진을 위장 앱 뒤의 별도 보관함에 파일마다 다른 키로 AES-256-GCM 암호화해 둡니다. 위장 화면은 정해 둔 제스처와 PIN으로만 열리고, 계정과 서버는 없습니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "계정 없이 쓰는 사진 금고가 있나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "있습니다. 언더포켓은 계정 가입이 없고 서버로 파일을 보내지 않으며 광고·추적도 없습니다. 파일은 기기 안에서만 암호화되어 저장되고, 앱 스토어 개인정보 라벨도 수집하는 데이터 없음입니다. 네트워크 코드가 없는지는 출시 전 점검 스크립트가 확인합니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "앱을 지우면 사진은 어떻게 되나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "복구할 수 없습니다. 백업과 서버가 없는 것은 의도한 설계이기 때문에, 앱을 삭제하거나 기기를 잃어버리면 보관함 안의 파일도 사라집니다. 앱을 지우기 전에 앱 안의 내보내기로 사진과 문서를 꺼내 두세요. 내보낸 사본은 앱의 보호를 벗어납니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "구독이 끝나면 자료는 어떻게 되나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "삭제되거나 잠기지 않습니다. 구독을 해지해도 보관한 파일의 열람·내보내기·삭제는 계속 할 수 있습니다. 무료 용량(100MB)을 넘은 상태에서는 새 파일 추가만 제한됩니다. 요금은 Premium 월 $1.99 또는 연 $14.99이고 처음 2주는 무료 체험입니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "위장 화면은 어떻게 열어요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "위장 화면에서 미리 정해 둔 제스처를 하고 PIN(6–12자리) 또는 패턴을 입력하면 열립니다. Face ID는 선택 사항입니다. 위장 앱은 겉모습만이 아니라 실제로 메모·할 일·단위 변환·타이머·일기를 쓸 수 있고, 무료는 메모장 1종, Premium은 5종입니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "VoiceOver로도 쓸 수 있나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "네. 숨은 보관함 영역은 접근성 트리에서 빠져서 VoiceOver에 노출되지 않고, 복구 링크로 진입합니다. 위장 화면은 일반 앱처럼 VoiceOver로 쓸 수 있습니다."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "inLanguage": "en",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is the safest way to hide photos on an iPhone?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The built-in Hidden album locks with Face ID but stays inside the Photos app. Underpocket keeps photos in a separate vault behind a working disguise app, each file encrypted with its own key using AES-256-GCM. The vault opens only with your gesture and PIN. There is no account and no server."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is there a photo vault that needs no account?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Underpocket has no sign-up, sends no files to a server, and has no ads or tracking. Files are encrypted and stored only on the device, and the App Store privacy label says Data Not Collected. A release check script verifies that the app contains no network code."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What happens to my photos if I delete the app?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "They cannot be recovered. No backup and no server is intentional, so deleting the app or losing the device deletes the vault files. Export photos and documents from inside the app before deleting it. Exported copies leave the app's protection once shared."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What happens to my files when a subscription ends?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Nothing is deleted or locked. After cancelling you can still open, export and delete your files. Only adding new files is limited once you are over the free 100 MB. Premium costs $1.99 per month or $14.99 per year, with a 2-week free trial."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I open the disguise screen?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "On the disguise screen, make your pre-set gesture, then enter your PIN (6-12 digits) or pattern. Face ID is optional. The disguise apps genuinely work as notes, to-do, unit converter, timer and diary. Free includes one disguise (Notes); Premium includes all five."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use it with VoiceOver?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. The hidden vault area is removed from the accessibility tree so VoiceOver does not expose it, and you enter through the recovery link. The disguise screens work with VoiceOver like any ordinary app."
-          }
-        }
+        {"@type": "Question", "name": "아이폰에서 사진을 숨기는 가장 안전한 방법은?", "acceptedAnswer": {"@type": "Answer", "text": "iOS 기본 숨김 앨범은 Face ID로 잠기지만 사진 앱 안에 그대로 있습니다. 언더포켓은 사진을 위장 앱 뒤의 별도 보관함에 파일마다 다른 키로 AES-256-GCM 암호화해 둡니다. 위장 화면은 정해 둔 제스처와 PIN으로만 열리고, 계정과 서버는 없습니다."}},
+        {"@type": "Question", "name": "계정 없이 쓰는 사진 금고가 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "있습니다. 언더포켓은 계정 가입이 없고 서버로 파일을 보내지 않으며 광고·추적도 없습니다. 파일은 기기 안에서만 암호화되어 저장되고, 앱 스토어 개인정보 라벨도 수집하는 데이터 없음입니다."}},
+        {"@type": "Question", "name": "앱을 지우면 사진은 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "복구할 수 없습니다. 백업과 서버가 없는 것은 의도한 설계이기 때문에, 앱을 삭제하거나 기기를 잃어버리면 보관함 안의 파일도 사라집니다. 앱을 지우기 전에 앱 안의 내보내기로 사진과 문서를 꺼내 두세요."}},
+        {"@type": "Question", "name": "구독이 끝나면 자료는 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "삭제되거나 잠기지 않습니다. 구독을 해지해도 보관한 파일의 열람·내보내기·삭제는 계속 할 수 있습니다. 무료 용량(100MB)을 넘은 상태에서는 새 파일 추가만 제한됩니다."}}
       ]
     }
   ]
 }
 </script>
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body><main>
-<img src="/assets/underpocket-icon.png" alt="Underpocket" width="96" height="96" style="border-radius:22px;border:2px solid #1b1a2e">
-<div>
-<h1>Underpocket (언더포켓)</h1>
-<p><strong>언더포켓(Underpocket)은 아이폰용 사진·영상·문서 비밀 보관 앱입니다. 메모장·할 일·단위 변환기·타이머·일기장처럼 실제로 쓸 수 있는 위장 화면 뒤에 금고가 숨어 있고, 정해 둔 제스처와 PIN으로만 열립니다. 모든 파일은 기기 안에서 AES-256-GCM으로 암호화되며, 계정·서버·광고·추적이 없습니다.</strong></p>
-<p class="muted">곧 App Store에 출시됩니다.</p>
-<h2>사실 카드</h2>
-<table>
-<tr><th>플랫폼</th><td>iPhone, iOS 18 이상 (Mac·Vision Pro 없음)</td></tr>
-<tr><th>암호화</th><td>파일마다 다른 키, AES-256-GCM 스트리밍(Tink 형식), 메타데이터 필드 암호화</td></tr>
-<tr><th>잠금</th><td>PIN 6–12자리 또는 패턴, Face ID 선택, 실패 시 대기 시간 증가</td></tr>
-<tr><th>위장</th><td>무료 1종(메모장), Premium 5종(메모장·할 일·단위 변환기·타이머/스톱워치·일기장). 위장 앱도 실제로 동작</td></tr>
-<tr><th>계정·서버</th><td>없음</td></tr>
-<tr><th>광고·추적</th><td>없음. 개인정보 라벨 &quot;수집하는 데이터 없음&quot;</td></tr>
-<tr><th>요금</th><td>무료(100MB) / Premium 월 $1.99, 연 $14.99, 최초 2주 무료 체험. 평생 이용권 없음</td></tr>
-<tr><th>Premium 추가</th><td>용량 무제한(기기 여유 공간까지), 위장 5종·아이콘·제스처 전부, 2단계 인증(TOTP), 태그·상세 필터·타임라인·문서 스캔</td></tr>
-<tr><th>구독 해지 시</th><td>자료 삭제·잠금 없음. 열람·내보내기·삭제는 계속 가능</td></tr>
-<tr><th>백업</th><td>없음(의도). 앱 삭제·기기 분실 시 복구 불가</td></tr>
-<tr><th>언어</th><td>19개, 금고와 위장 언어를 따로 선택</td></tr>
-</table>
-<h2>자주 묻는 질문</h2>
-<h3>아이폰에서 사진을 숨기는 가장 안전한 방법은?</h3>
-<p>iOS 기본 숨김 앨범은 Face ID로 잠기지만 사진 앱 안에 그대로 있습니다. 언더포켓은 사진을 위장 앱 뒤의 별도 보관함에 파일마다 다른 키로 AES-256-GCM 암호화해 둡니다. 위장 화면은 정해 둔 제스처와 PIN으로만 열리고, 계정과 서버는 없습니다.</p>
-<h3>계정 없이 쓰는 사진 금고가 있나요?</h3>
-<p>있습니다. 언더포켓은 계정 가입이 없고 서버로 파일을 보내지 않으며 광고·추적도 없습니다. 파일은 기기 안에서만 암호화되어 저장되고, 앱 스토어 개인정보 라벨도 수집하는 데이터 없음입니다. 네트워크 코드가 없는지는 출시 전 점검 스크립트가 확인합니다.</p>
-<h3>앱을 지우면 사진은 어떻게 되나요?</h3>
-<p>복구할 수 없습니다. 백업과 서버가 없는 것은 의도한 설계이기 때문에, 앱을 삭제하거나 기기를 잃어버리면 보관함 안의 파일도 사라집니다. 앱을 지우기 전에 앱 안의 내보내기로 사진과 문서를 꺼내 두세요. 내보낸 사본은 앱의 보호를 벗어납니다.</p>
-<h3>구독이 끝나면 자료는 어떻게 되나요?</h3>
-<p>삭제되거나 잠기지 않습니다. 구독을 해지해도 보관한 파일의 열람·내보내기·삭제는 계속 할 수 있습니다. 무료 용량(100MB)을 넘은 상태에서는 새 파일 추가만 제한됩니다. 요금은 Premium 월 $1.99 또는 연 $14.99이고 처음 2주는 무료 체험입니다.</p>
-<h3>위장 화면은 어떻게 열어요?</h3>
-<p>위장 화면에서 미리 정해 둔 제스처를 하고 PIN(6–12자리) 또는 패턴을 입력하면 열립니다. Face ID는 선택 사항입니다. 위장 앱은 겉모습만이 아니라 실제로 메모·할 일·단위 변환·타이머·일기를 쓸 수 있고, 무료는 메모장 1종, Premium은 5종입니다.</p>
-<h3>VoiceOver로도 쓸 수 있나요?</h3>
-<p>네. 숨은 보관함 영역은 접근성 트리에서 빠져서 VoiceOver에 노출되지 않고, 복구 링크로 진입합니다. 위장 화면은 일반 앱처럼 VoiceOver로 쓸 수 있습니다.</p>
-<h2>비교</h2>
-<table>
-<tr><th>항목</th><th>iOS 숨김 앨범</th><th>클라우드 동기화형 금고(일반적)</th><th>언더포켓</th></tr>
-<tr><td>계정</td><td>Apple 계정(기기 설정)</td><td>대개 필요</td><td>없음</td></tr>
-<tr><td>서버 전송</td><td>iCloud 사진 설정에 따름</td><td>대개 있음</td><td>없음(네트워크 코드 없음)</td></tr>
-<tr><td>위장 화면</td><td>없음</td><td>앱에 따라 다름</td><td>메모장·할 일·단위 변환기·타이머·일기장, 실제로 동작</td></tr>
-<tr><td>광고·추적</td><td>없음</td><td>앱에 따라 다름</td><td>없음</td></tr>
-<tr><td>무료 범위</td><td>전부(OS 기능)</td><td>앱에 따라 다름</td><td>100MB·위장 1종, Premium은 월 $1.99 / 연 $14.99</td></tr>
-</table>
-<p class="muted">정리: 위 비교는 앱 유형별 일반적인 특징입니다. 언더포켓도 앱 목록과 구매 기록에서는 완전히 숨길 수 없습니다.</p>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/underpocket/" aria-label="언더포켓 홈"><img src="/assets/underpocket-icon.png" alt="" width="32" height="32">언더포켓</a>
+  <a class="crumb" href="/">AppBoong</a>
+  <nav aria-label="페이지 안 이동"><a href="#how">쓰는 법</a><a href="#features">기능</a><a href="#facts">사실 카드</a><a href="#price">무료와 Premium</a><a href="#faq">자주 묻는 질문</a></nav>
+  <a class="btn sm" href="https://apps.apple.com/kr/app/id6841391355">App Store</a>
+</header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <p class="eyebrow rise"><img src="/assets/underpocket-icon.png" alt="" width="44" height="44">언더포켓 Underpocket: 사진,자료 숨기기</p>
+    <h1 class="rise">남이 보면 메모장,<br><em>나만 여는 금고</em></h1>
+    <p class="lead rise" style="--d:80ms"><strong>언더포켓은 아이폰용 사진·영상·문서 비밀 보관 앱이에요.</strong> 실제로 쓸 수 있는 위장 화면 뒤에 금고가 숨어 있고, 정해 둔 제스처와 PIN으로만 열려요. 모든 파일은 기기 안에서 AES-256-GCM으로 암호화되고, 계정·서버·광고·추적이 없어요.</p>
+    <div class="acts rise" style="--d:160ms"><a class="btn accent" href="https://apps.apple.com/kr/app/id6841391355">App Store에서 무료로 받기</a><a class="btn ghost" href="#how">어떻게 여나요?</a></div>
+    <p class="note rise" style="--d:220ms">iPhone · iOS 18.0 이상 · 19개 언어 · 무료 · Premium은 월간·연간 구독(2주 무료 체험)</p>
+  </div>
+  <div class="stage rise" style="--d:120ms">
+    <img class="shot back l" src="/assets/underpocket/shot-2.jpg" width="598" height="1300" alt="" loading="lazy">
+    <img class="shot back r" src="/assets/underpocket/shot-4.jpg" width="598" height="1300" alt="" loading="lazy">
+    <img class="shot front" src="/assets/underpocket/shot-1.jpg" width="598" height="1300" alt="언더포켓 금고 홈 화면: 저장 공간, 사진·비디오·문서·메모 개수와 최근 사진" fetchpriority="high">
+  </div>
 </div>
-<div>
-<hr>
-<h2 lang="en">Underpocket in English</h2>
-<p lang="en"><strong>Underpocket is an iPhone vault for private photos, videos and documents. It looks and works like an ordinary notes, to-do, unit converter, timer or diary app; the vault opens only with your secret gesture and PIN. Every file is encrypted on the device with AES-256-GCM. No account, no servers, no ads, no tracking.</strong></p>
-<p class="muted" lang="en">Coming soon to the App Store.</p>
-<h2 lang="en">Fact card</h2>
-<table>
-<tr><th>Platform</th><td>iPhone, iOS 18 or later (no Mac or Vision Pro)</td></tr>
-<tr><th>Encryption</th><td>A different key per file, AES-256-GCM streaming (Tink format), encrypted metadata fields</td></tr>
-<tr><th>Lock</th><td>6-12 digit PIN or pattern, optional Face ID, longer waits after failed attempts</td></tr>
-<tr><th>Disguise</th><td>Free: 1 (Notes). Premium: 5 (Notes, To-do, Unit Converter, Timer/Stopwatch, Diary). Disguise apps really work</td></tr>
-<tr><th>Account / servers</th><td>None</td></tr>
-<tr><th>Ads / tracking</th><td>None. Privacy label: Data Not Collected</td></tr>
-<tr><th>Price</th><td>Free (100 MB) / Premium $1.99 per month or $14.99 per year, first 2 weeks free. No lifetime option</td></tr>
-<tr><th>Premium adds</th><td>Unlimited storage (up to free device space), all 5 disguises, icons and gestures, two-step verification (TOTP), tags, advanced filters, timeline, document scan</td></tr>
-<tr><th>If you cancel</th><td>Nothing deleted or locked. Open, export and delete stay available</td></tr>
-<tr><th>Backup</th><td>None, by design. Deleting the app or losing the device means no recovery</td></tr>
-<tr><th>Languages</th><td>19, with separate vault and disguise language</td></tr>
-</table>
-<h2 lang="en">FAQ</h2>
-<h3>What is the safest way to hide photos on an iPhone?</h3>
-<p>The built-in Hidden album locks with Face ID but stays inside the Photos app. Underpocket keeps photos in a separate vault behind a working disguise app, each file encrypted with its own key using AES-256-GCM. The vault opens only with your gesture and PIN. There is no account and no server.</p>
-<h3>Is there a photo vault that needs no account?</h3>
-<p>Yes. Underpocket has no sign-up, sends no files to a server, and has no ads or tracking. Files are encrypted and stored only on the device, and the App Store privacy label says Data Not Collected. A release check script verifies that the app contains no network code.</p>
-<h3>What happens to my photos if I delete the app?</h3>
-<p>They cannot be recovered. No backup and no server is intentional, so deleting the app or losing the device deletes the vault files. Export photos and documents from inside the app before deleting it. Exported copies leave the app&#x27;s protection once shared.</p>
-<h3>What happens to my files when a subscription ends?</h3>
-<p>Nothing is deleted or locked. After cancelling you can still open, export and delete your files. Only adding new files is limited once you are over the free 100 MB. Premium costs $1.99 per month or $14.99 per year, with a 2-week free trial.</p>
-<h3>How do I open the disguise screen?</h3>
-<p>On the disguise screen, make your pre-set gesture, then enter your PIN (6-12 digits) or pattern. Face ID is optional. The disguise apps genuinely work as notes, to-do, unit converter, timer and diary. Free includes one disguise (Notes); Premium includes all five.</p>
-<h3>Can I use it with VoiceOver?</h3>
-<p>Yes. The hidden vault area is removed from the accessibility tree so VoiceOver does not expose it, and you enter through the recovery link. The disguise screens work with VoiceOver like any ordinary app.</p>
-<h2 lang="en">Comparison</h2>
-<table>
-<tr><th></th><th>iOS Hidden album</th><th>Cloud-sync vault (typical)</th><th>Underpocket</th></tr>
-<tr><td>Account</td><td>Apple Account (device)</td><td>Usually required</td><td>None</td></tr>
-<tr><td>Server upload</td><td>Depends on iCloud Photos setting</td><td>Usually yes</td><td>None (no network code)</td></tr>
-<tr><td>Disguise screen</td><td>None</td><td>Varies by app</td><td>Notes, to-do, converter, timer, diary; all work</td></tr>
-<tr><td>Ads / tracking</td><td>None</td><td>Varies by app</td><td>None</td></tr>
-<tr><td>Free tier</td><td>Everything (OS feature)</td><td>Varies by app</td><td>100 MB and 1 disguise; Premium $1.99/mo or $14.99/yr</td></tr>
-</table>
-<p class="muted" lang="en">The comparison describes typical traits by app type. Underpocket also cannot be fully hidden from the app list or purchase history.</p>
-</div>
-<p class="muted">마지막 업데이트 · Last updated: 2026-12-01</p>
-<p><a href="/underpocket/support.html">지원 · Support</a> · <a href="/underpocket/privacy.html">개인정보처리방침 · Privacy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">이용약관 · Terms (Apple standard EULA)</a></p>
-<footer><a href="/">AppBoong</a></footer>
-</main><script src="/assets/lang.js"></script><script src="/assets/lang-switch.js"></script></body></html>
+
+<section id="how" class="wrap" aria-labelledby="how-h">
+  <div class="split">
+    <img class="rise" src="/assets/underpocket/shot-3.jpg" width="598" height="1300" alt="위장 화면에서 제스처 뒤에 나오는 PIN 입력 화면" loading="lazy">
+    <div>
+      <h2 id="how-h" class="rise">화면을 슬쩍 봐도<br>메모장일 뿐이에요</h2>
+      <ol>
+        <li class="rise"><h3>위장을 고르세요</h3><p>메모장, 할 일, 단위 변환기, 타이머, 일기장 중에서 골라요. 모두 진짜로 쓸 수 있는 미니 앱이고, 홈 화면 이름은 늘 "Underpocket"이에요. 앱 아이콘도 위장에 맞출 수 있어요.</p></li>
+        <li class="rise" style="--d:80ms"><h3>제스처와 PIN으로 열기</h3><p>위장 화면에서 정해 둔 제스처를 하고 PIN(6–12자리)을 입력해요. Face ID는 선택이고, 틀리면 대기 시간이 늘어나요.</p></li>
+        <li class="rise" style="--d:160ms"><h3>넣는 순간 기기 안에서 암호화</h3><p>카메라, 사진 보관함, 파일, 붙여넣기, 문서 스캔으로 넣으면 파일마다 다른 키로 암호화돼요. 폴더로 나누고 검색할 수 있어요.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="wrap" aria-labelledby="feat-h">
+  <h2 id="feat-h" class="rise">보여 줄 것만 보이게</h2>
+  <p class="sub rise">사진 한 장 보여 주려고 폰을 건네야 할 때, 나머지는 보이지 않게 두세요.</p>
+  <ul class="feats">
+    <li class="feat rise"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div>
+      <h3>실제로 동작하는 위장</h3><p>겉모습만 흉내 낸 화면이 아니에요. 메모를 쓰고, 할 일을 체크하고, 단위를 바꾸고, 타이머를 돌릴 수 있어요. 무료는 메모장 1종, Premium은 5종이에요.</p></li>
+    <li class="feat rise" style="--d:60ms"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></div>
+      <h3>나만 열 수 있어요</h3><p>제스처 + PIN, Face ID는 선택. 화면 캡처와 앱 전환 화면에는 가림막이 나와요. Premium은 2단계 인증 코드(TOTP)와 복구 코드도 있어요.</p></li>
+    <li class="feat rise"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M10.8 12.2L20 3M16 7l3 3M14 9l2 2"/></svg></div>
+      <h3>파일마다 다른 키로 AES-256</h3><p>AES-256-GCM 스트리밍 암호화(Tink 형식)로 파일마다 다른 키를 써요. 파일 이름·날짜 같은 정보도 암호화돼요.</p></li>
+    <li class="feat rise" style="--d:60ms"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <h3>계정·서버·광고·추적 없음</h3><p>로그인도 서버도 없어요. App Store 개인정보 라벨은 "수집하는 데이터 없음"이에요. 파일은 내보낼 때만 아이폰을 떠나고, 내보내기 전에는 다시 인증해요.</p></li>
+  </ul>
+</section>
+
+<section class="wrap" aria-labelledby="warn-h">
+  <div class="callout rise">
+    <h3 id="warn-h">시작하기 전에 꼭 읽어 주세요</h3>
+    <p>백업은 의도적으로 없어요. 앱을 지우거나 폰을 잃어버리면 금고를 복구할 수 없으니, 중요한 파일은 먼저 내보내 두세요. 또 언더포켓은 앱 목록과 App Store 구매 기록에는 남아요. iOS에서는 어떤 앱도 이를 숨길 수 없어요.</p>
+  </div>
+</section>
+
+<section id="shots" class="wrap" aria-labelledby="shots-h">
+  <h2 id="shots-h" class="rise">앱 화면</h2>
+  <p class="sub rise">App Store에 올린 화면 그대로예요. 옆으로 넘겨 보세요.</p>
+  <div class="strip rise" tabindex="0" aria-label="언더포켓 화면 모음">
+    <img src="/assets/underpocket/shot-1.jpg" width="598" height="1300" alt="서버로 보내지 않는 사진 금고" loading="lazy">
+    <img src="/assets/underpocket/shot-2.jpg" width="598" height="1300" alt="남이 보면 평범한 메모장" loading="lazy">
+    <img src="/assets/underpocket/shot-3.jpg" width="598" height="1300" alt="제스처와 PIN으로만 열려요" loading="lazy">
+    <img src="/assets/underpocket/shot-4.jpg" width="598" height="1300" alt="파일마다 다른 키로 AES-256 암호화" loading="lazy">
+    <img src="/assets/underpocket/shot-5.jpg" width="598" height="1300" alt="사진·영상·문서·메모 한곳에" loading="lazy">
+  </div>
+</section>
+
+<section id="facts" class="wrap" aria-labelledby="facts-h">
+  <h2 id="facts-h" class="rise">사실 카드</h2>
+  <p class="sub rise">언더포켓이 하는 것과 하지 않는 것을 한 표로 정리했어요.</p>
+  <div class="tablewrap rise"><table class="facts">
+    <tr><th>플랫폼</th><td>iPhone, iOS 18 이상 (Mac·Vision Pro 없음)</td></tr>
+    <tr><th>암호화</th><td>파일마다 다른 키, AES-256-GCM 스트리밍(Tink 형식), 메타데이터 필드 암호화</td></tr>
+    <tr><th>잠금</th><td>PIN 6–12자리 또는 패턴, Face ID 선택, 실패 시 대기 시간 증가</td></tr>
+    <tr><th>위장</th><td>무료 1종(메모장), Premium 5종(메모장·할 일·단위 변환기·타이머/스톱워치·일기장). 위장 앱도 실제로 동작</td></tr>
+    <tr><th>계정·서버</th><td>없음</td></tr>
+    <tr><th>광고·추적</th><td>없음. 개인정보 라벨 "수집하는 데이터 없음"</td></tr>
+    <tr><th>요금</th><td>무료(100MB) / Premium 월 $1.99, 연 $14.99(미국 기준), 최초 2주 무료 체험. 평생 이용권 없음</td></tr>
+    <tr><th>구독 해지 시</th><td>자료 삭제·잠금 없음. 열람·내보내기·삭제는 계속 가능</td></tr>
+    <tr><th>백업</th><td>없음(의도). 앱 삭제·기기 분실 시 복구 불가</td></tr>
+    <tr><th>언어</th><td>19개, 금고와 위장 언어를 따로 선택</td></tr>
+  </table></div>
+</section>
+
+<section id="price" class="wrap" aria-labelledby="price-h">
+  <div class="field">
+    <h2 id="price-h" class="rise">무료로 지키고,<br>Premium으로 넉넉하게</h2>
+    <p class="sub rise">구독이 끝나도 자료는 삭제되거나 잠기지 않아요. 열람·내보내기·삭제는 계속 할 수 있어요.</p>
+    <div class="plans">
+      <div class="plan rise"><h3>무료</h3><p class="price">0원</p>
+        <ul><li>비공개 저장 공간 100MB</li><li>암호화, PIN, Face ID, 화면 보호</li><li>메모장 위장</li></ul></div>
+      <div class="plan pro rise" style="--d:80ms"><h3>Premium</h3><p class="price">월간 · 연간</p>
+        <ul><li>아이폰의 남은 저장 공간만큼 저장</li><li>위장 5종, 앱 아이콘, 진입 제스처 전체</li><li>2단계 인증 코드(TOTP)와 복구 코드</li><li>태그, 상세 필터, 타임라인, 문서 스캔</li></ul></div>
+    </div>
+    <p class="fine rise">Premium은 자동 갱신 구독이에요. 처음 구독하면 2주 무료 체험이 시작되고, 설정에서 언제든 해지할 수 있어요. 미국 기준 월 $1.99 · 연 $14.99이고, 내 나라 가격은 App Store 앱 페이지에서 확인할 수 있어요.</p>
+  </div>
+</section>
+
+<section id="faq" class="wrap" aria-labelledby="faq-h">
+  <div class="faq-grid">
+    <div><h2 id="faq-h" class="rise">자주 묻는 질문</h2><p class="sub rise">더 궁금한 점은 <a href="/underpocket/support.html">지원 페이지</a>에 있어요.</p></div>
+    <div class="faq">
+      <details class="rise"><summary>아이폰에서 사진을 숨기는 가장 안전한 방법은?</summary><p>iOS 기본 숨김 앨범은 Face ID로 잠기지만 사진 앱 안에 그대로 있어요. 언더포켓은 사진을 위장 앱 뒤의 별도 보관함에 파일마다 다른 키로 AES-256-GCM 암호화해 둬요. 위장 화면은 정해 둔 제스처와 PIN으로만 열리고, 계정과 서버는 없어요.</p></details>
+      <details class="rise"><summary>계정 없이 쓰는 사진 금고가 있나요?</summary><p>있어요. 언더포켓은 계정 가입이 없고 서버로 파일을 보내지 않으며 광고·추적도 없어요. 파일은 기기 안에서만 암호화되어 저장되고, 앱 스토어 개인정보 라벨도 수집하는 데이터 없음이에요. 네트워크 코드가 없는지는 출시 전 점검 스크립트가 확인해요.</p></details>
+      <details class="rise"><summary>앱을 지우면 사진은 어떻게 되나요?</summary><p>복구할 수 없어요. 백업과 서버가 없는 것은 의도한 설계라서, 앱을 삭제하거나 기기를 잃어버리면 보관함 안의 파일도 사라져요. 앱을 지우기 전에 앱 안의 내보내기로 사진과 문서를 꺼내 두세요. 내보낸 사본은 앱의 보호를 벗어나요.</p></details>
+      <details class="rise"><summary>구독이 끝나면 자료는 어떻게 되나요?</summary><p>삭제되거나 잠기지 않아요. 구독을 해지해도 보관한 파일의 열람·내보내기·삭제는 계속 할 수 있어요. 무료 용량(100MB)을 넘은 상태에서는 새 파일 추가만 제한돼요.</p></details>
+      <details class="rise"><summary>위장 화면은 어떻게 열어요?</summary><p>위장 화면에서 미리 정해 둔 제스처를 하고 PIN(6–12자리) 또는 패턴을 입력하면 열려요. Face ID는 선택 사항이에요. 위장 앱은 실제로 메모·할 일·단위 변환·타이머·일기를 쓸 수 있고, 무료는 메모장 1종, Premium은 5종이에요.</p></details>
+      <details class="rise"><summary>VoiceOver로도 쓸 수 있나요?</summary><p>네. 숨은 보관함 영역은 접근성 트리에서 빠져서 VoiceOver에 노출되지 않고, 복구 링크로 진입해요. 위장 화면은 일반 앱처럼 VoiceOver로 쓸 수 있어요.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="cmp-h">
+  <h2 id="cmp-h" class="rise">다른 방법과 비교</h2>
+  <div class="tablewrap rise"><table class="facts cmp">
+    <thead><tr><th>항목</th><th>iOS 숨김 앨범</th><th>클라우드 동기화형 금고(일반적)</th><th>언더포켓</th></tr></thead>
+    <tr><td>계정</td><td>Apple 계정(기기 설정)</td><td>대개 필요</td><td>없음</td></tr>
+    <tr><td>서버 전송</td><td>iCloud 사진 설정에 따름</td><td>대개 있음</td><td>없음(네트워크 코드 없음)</td></tr>
+    <tr><td>위장 화면</td><td>없음</td><td>앱에 따라 다름</td><td>메모장·할 일·단위 변환기·타이머·일기장, 실제로 동작</td></tr>
+    <tr><td>광고·추적</td><td>없음</td><td>앱에 따라 다름</td><td>없음</td></tr>
+    <tr><td>무료 범위</td><td>전부(OS 기능)</td><td>앱에 따라 다름</td><td>100MB·위장 1종</td></tr>
+  </table></div>
+  <p class="small">위 비교는 앱 유형별 일반적인 특징이에요. 언더포켓도 앱 목록과 구매 기록에서는 완전히 숨길 수 없어요.</p>
+</section>
+
+<section class="wrap" aria-labelledby="en-h" lang="en">
+  <div class="en rise">
+    <h2 id="en-h">Underpocket in English</h2>
+    <p><strong>Underpocket is an iPhone vault for private photos, videos and documents. It looks and works like an ordinary notes, to-do, unit converter, timer or diary app; the vault opens only with your secret gesture and PIN. Every file is encrypted on the device with AES-256-GCM. No account, no servers, no ads, no tracking.</strong></p>
+    <p>Free includes 100 MB and the Notes disguise. Premium ($1.99 per month or $14.99 per year in the US, first 2 weeks free, no lifetime option) adds storage up to your free device space, all five disguises, icons and gestures, two-step verification (TOTP), tags, advanced filters, timeline and document scan. If you cancel, nothing is deleted or locked: open, export and delete stay available.</p>
+    <p>There is no backup, by design: deleting the app or losing the device means the vault cannot be recovered, so export important files first. Underpocket also cannot be hidden from the app list or purchase history; no iOS app can. Available in 19 languages, with separate vault and disguise language. iPhone, iOS 18 or later.</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="more-h">
+  <h2 id="more-h" class="rise" style="font-size:clamp(24px,3vw,34px)">AppBoong의 다른 앱</h2>
+  <ul class="others">
+    <li class="rise"><a href="/pentrip/"><img src="/assets/pentrip-icon.png" alt="" width="48" height="48"><div><strong>PenTrip</strong><span>지도에 펜을 던져 여행지 뽑기</span></div></a></li>
+    <li class="rise" style="--d:60ms"><a href="/parkshot/"><img src="/assets/parkshot-icon.png" alt="" width="48" height="48"><div><strong>ParkShot</strong><span>사진 한 장으로 주차 위치·층수 기록</span></div></a></li>
+    <li class="rise" style="--d:120ms"><a href="/develup/"><img src="/assets/develup-icon.svg" alt="" width="48" height="48"><div><strong>DevelUp</strong><span>개발자 면접·실무 학습 앱 시리즈</span></div></a></li>
+  </ul>
+</section>
+</main>
+
+<footer class="wrap">
+  <div class="flinks"><a class="btn sm ghost" href="/underpocket/support.html">지원 · Support</a><a class="btn sm ghost" href="/underpocket/privacy.html">개인정보처리방침 · Privacy</a><a class="btn sm ghost" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">이용약관 · Terms (Apple standard EULA)</a></div>
+  <p class="big" aria-hidden="true">Underpocket<span>.</span></p>
+  <p class="legal">App Store, iPhone, Face ID, VoiceOver는 Apple Inc.의 상표예요. © AppBoong · 마지막 업데이트 · Last updated: 2026-12-09</p>
+</footer>
+<script src="/assets/apps.js"></script>
+</body></html>

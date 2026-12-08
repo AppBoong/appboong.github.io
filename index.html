@@ -1,13 +1,206 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AppBoong</title><link rel="stylesheet" href="/assets/site.css"></head>
-<body><main>
-<h1>AppBoong</h1>
-<p class="muted">Apps by AppBoong · AppBoong이 만드는 앱</p>
-<a class="card app" href="/pentrip/"><img src="/assets/pentrip-icon.png" alt=""><div><strong>PenTrip</strong><br><span class="muted">펜을 던져 다음 여행지를 정해요 · Throw a pen, pick your next trip</span></div></a>
-<a class="card app" href="/parkshot/"><img src="/assets/parkshot-icon.png" alt=""><div><strong>ParkShot</strong><br><span class="muted">사진 한 장으로 주차 위치·층수 기록 · Photo, floor &amp; map of your car</span></div></a>
-<a class="card app" href="/greencheck/"><img src="/assets/greencheck-icon.png" alt=""><div><strong>GreenCheck</strong><br><span class="muted">탭 한 번으로 물주기 기록 · One-tap plant watering log</span></div></a>
-<a class="card app" href="/develup/"><img src="/assets/develup-icon.svg" alt=""><div><strong>DevelUp</strong><br><span class="muted">하루 10분 개발 개념 학습 시리즈 · Daily software concepts, a learning series</span></div></a>
-<a class="card app" href="/underpocket/"><img src="/assets/underpocket-icon.png" alt=""><div><strong>Underpocket</strong><br><span class="muted">위장 화면 뒤 암호화 사진 보관 · Encrypted photo vault behind a working disguise app</span></div></a>
-<footer>© AppBoong</footer>
-</main></body></html>
+<title>AppBoong — 작게 만들고 오래 고치는 iPhone 앱</title>
+<meta name="description" content="AppBoong은 App Store에서 iPhone 앱 8개를 운영해요. 지도에 펜을 던져 여행지를 뽑는 PenTrip, 사진 한 장으로 주차 위치·층수를 기록하는 ParkShot, 위장 화면 뒤 암호화 사진 보관 앱 언더포켓, 개발자 면접·실무 학습 시리즈 DevelUp. 모두 계정 없이 써요.">
+<link rel="canonical" href="https://appboong.github.io/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F3EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F0F0E" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AppBoong — 작게 만들고 오래 고치는 iPhone 앱">
+<meta property="og:description" content="PenTrip, ParkShot, 언더포켓, DevelUp. App Store에서 운영 중인 AppBoong의 앱들.">
+<meta property="og:url" content="https://appboong.github.io/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://appboong.github.io/assets/pentrip/shot-1.jpg">
+<link rel="icon" href="/assets/pentrip-icon.png" type="image/png">
+<link rel="stylesheet" href="/assets/apps.css">
+<style>
+:root{
+  --bg:#F4F3EF;--card:#FFFFFF;--surface:#E8E6E0;--ink:#151513;--ink2:#4B4A45;--faint:#6D6B64;
+  --accent:#E8492A;--onAccent:#FFFFFF;--stage:#151513;
+  --block:#151513;--blockInk:#F4F3EF;--blockInk2:#B9B7AF;--blockCard:#22221F;
+  --pentrip:#E4405F;--parkshot:#F5B800;--under:#B9532F;--develup:#1F7A45;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F0F0E;--card:#191917;--surface:#262623;--ink:#F1F0EB;--ink2:#BEBCB4;--faint:#8F8D86;
+  --accent:#FF7350;--onAccent:#0F0F0E;--stage:#191917;--block:#191917;--blockCard:#262623;
+  --pentrip:#FF7A90;--parkshot:#FFC629;--under:#EE9474;--develup:#5BD38A;
+}}
+.hero h1{font-size:clamp(44px,11vw,96px)}
+@media (min-width:960px){.hero h1{font-size:clamp(56px,6vw,92px)}}
+.stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin:32px 0 0;padding:0;list-style:none}
+.stats li{font-size:15px;color:var(--ink2)}
+.stats b{display:block;font-size:34px;line-height:1.1;color:var(--ink);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+
+.mosaic{background:var(--stage);border-radius:22px;padding:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-content:center;min-height:380px}
+.mosaic a{display:block;border-radius:24%;overflow:hidden;transition:transform .25s ease-out;aspect-ratio:1;background:var(--blockCard)}
+.mosaic a:hover{transform:translateY(-4px) rotate(-2deg)}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic .du{display:grid;place-items:center;color:#fff;font-weight:800;font-size:clamp(14px,2vw,20px);letter-spacing:-.02em}
+.mosaic .du.py{background:#6B4FBB}.mosaic .du.llm{background:#13897C}.mosaic .du.java{background:#3567B5}.mosaic .du.js{background:#986000}.mosaic .du.sw{background:#C9461F}
+@media (min-width:960px){.mosaic{min-height:560px;padding:48px;gap:24px}}
+
+.prods{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.prod{--c:var(--accent);background:var(--card);border-radius:24px;padding:24px;display:grid;gap:20px;position:relative;overflow:hidden}
+.prod::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--c)}
+.prod[data-k=pentrip]{--c:var(--pentrip)}.prod[data-k=parkshot]{--c:var(--parkshot)}.prod[data-k=under]{--c:var(--under)}.prod[data-k=develup]{--c:var(--develup)}
+.prod .body{display:grid;gap:16px}
+.prod .head{display:flex;gap:16px;align-items:center}
+.prod .head img{width:72px;height:72px;border-radius:17px;flex:none}
+.prod h3{font-size:28px;line-height:1.2;margin:0;letter-spacing:-.03em}
+.prod .store{margin:2px 0 0;color:var(--faint);font-size:14px}
+.prod .what{margin:0;font-size:18px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{padding:4px 12px;border-radius:999px;background:var(--surface);color:var(--ink2);font-size:13px;font-weight:600}
+.prod .acts{display:flex;flex-wrap:wrap;gap:8px}
+.prod .shots{display:none}
+.series{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.series a{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:999px;background:var(--surface);text-decoration:none;font-size:14px;font-weight:600}
+.series i{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;color:#fff;font-style:normal;font-size:10px;font-weight:800}
+@media (min-width:960px){
+  .prod{grid-template-columns:1fr 330px;padding:36px 40px;gap:24px 48px;align-items:center}
+  .prod .shots{display:flex;gap:10px;justify-content:flex-end}
+  .prod .shots img{width:160px;border-radius:14px}
+  .prod .shots img+img{margin-top:28px}
+}
+
+.soon{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.soon li{border:2px dashed var(--surface);border-radius:20px;padding:22px;display:flex;gap:16px;align-items:center}
+.soon img{width:56px;height:56px;border-radius:14px;flex:none;filter:grayscale(.3)}
+.soon .tile{width:56px;height:56px;border-radius:14px;flex:none;border:2px dashed var(--faint);display:grid;place-items:center;color:var(--ink2);font-weight:800;font-size:14px}
+.soon h3{margin:0;font-size:20px;letter-spacing:-.02em}
+.soon p{margin:2px 0 0;color:var(--ink2)}
+.soon .tag{display:inline-block;margin-left:8px;padding:2px 10px;border-radius:999px;background:var(--surface);color:var(--ink2);font-size:13px;font-weight:600;vertical-align:middle}
+@media (min-width:760px){.soon{grid-template-columns:1fr 1fr}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type": "Organization", "@id": "https://appboong.github.io/#org", "name": "AppBoong", "url": "https://appboong.github.io/"},
+    {
+      "@type": "ItemList",
+      "name": "AppBoong 앱",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "url": "https://appboong.github.io/pentrip/", "name": "PenTrip: 여행지 랜덤 뽑기"},
+        {"@type": "ListItem", "position": 2, "url": "https://appboong.github.io/parkshot/", "name": "파크샷 ParkShot: 내 차 찾기"},
+        {"@type": "ListItem", "position": 3, "url": "https://appboong.github.io/underpocket/", "name": "언더포켓 Underpocket: 사진,자료 숨기기"},
+        {"@type": "ListItem", "position": 4, "url": "https://appboong.github.io/develup/", "name": "DevelUp 개발자 면접·실무 학습 앱 시리즈"}
+      ]
+    }
+  ]
+}
+</script>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/" aria-label="AppBoong 홈">AppBoong</a>
+  <nav aria-label="페이지 안 이동"><a href="#apps">운영 중인 앱</a><a href="#next">준비 중</a><a href="#how">만드는 방식</a></nav>
+  <a class="btn sm" href="#apps">앱 보기</a>
+</header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <h1 class="rise">작게 만들고,<br><span style="color:var(--accent)">오래 고쳐요</span></h1>
+    <p class="lead rise" style="--d:80ms"><strong>AppBoong은 iPhone 앱을 만들고 App Store에서 직접 운영해요.</strong> 여행지 뽑기, 주차 위치 기록, 사진 금고, 개발자 학습까지. 하나씩 내놓고, 쓰는 사람의 이야기를 들으며 계속 고쳐요.</p>
+    <div class="acts rise" style="--d:160ms"><a class="btn accent" href="#apps">운영 중인 앱 보기</a><a class="btn ghost" href="#how">만드는 방식</a></div>
+    <ul class="stats rise" style="--d:220ms">
+      <li><b>8개</b>App Store 운영 중</li>
+      <li><b>4가지</b>여행·주차·보안·학습</li>
+      <li><b>0개</b>가입이 필요한 앱</li>
+    </ul>
+  </div>
+  <div class="mosaic rise" style="--d:120ms" aria-label="앱 아이콘 모음">
+    <a href="/pentrip/" aria-label="PenTrip"><img src="/assets/pentrip-icon.png" alt="" width="512" height="512"></a>
+    <a href="/parkshot/" aria-label="ParkShot"><img src="/assets/parkshot-icon.png" alt="" width="512" height="512"></a>
+    <a href="/underpocket/" aria-label="언더포켓"><img src="/assets/underpocket-icon.png" alt="" width="512" height="512"></a>
+    <a href="/develup/" aria-label="DevelUp"><img src="/assets/develup-icon.svg" alt="" width="512" height="512"></a>
+    <a class="du py" href="/develup/backend/" aria-label="DevelUp 백엔드">Py</a>
+    <a class="du llm" href="/develup/llm/" aria-label="DevelUp LLM">LLM</a>
+    <a class="du java" href="/develup/server/" aria-label="DevelUp 서버">Java</a>
+    <a class="du js" href="/develup/frontend/" aria-label="DevelUp 프론트엔드">JS</a>
+    <a class="du sw" href="/develup/ios/" aria-label="DevelUp 모바일">Swift</a>
+  </div>
+</div>
+
+<section id="apps" class="wrap" aria-labelledby="apps-h">
+  <h2 id="apps-h" class="rise">App Store에서 운영 중인 앱</h2>
+  <p class="sub rise">모두 무료로 시작하고, 계정 없이 써요. 앱마다 자세한 소개 페이지가 있어요.</p>
+  <ul class="prods">
+    <li class="rise"><article class="prod" data-k="pentrip">
+      <div class="body">
+        <div class="head"><img src="/assets/pentrip-icon.png" alt="" width="72" height="72"><div><h3>PenTrip</h3><p class="store">App Store 「PenTrip: 여행지 랜덤 뽑기」 · 2026년 10월 출시</p></div></div>
+        <p class="what">움직이는 지도에 펜을 던져 다음 여행지를 뽑는 게임이에요. 친구와 돌아가며 던지고, 뽑은 곳과 다녀온 곳을 한 장의 정복지도로 모아요.</p>
+        <ul class="tags"><li>여행</li><li>친구와 함께</li><li>전국 시·군·구 도장</li><li>세계 176개 나라·지역</li></ul>
+        <div class="acts"><a class="btn sm accent" href="/pentrip/">소개 보기</a><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6818127558">App Store</a></div>
+      </div>
+      <div class="shots"><img src="/assets/pentrip/shot-1.jpg" width="598" height="1300" alt="PenTrip 화면" loading="lazy"><img src="/assets/pentrip/shot-5.jpg" width="598" height="1300" alt="PenTrip 정복지도 화면" loading="lazy"></div>
+    </article></li>
+    <li class="rise"><article class="prod" data-k="parkshot">
+      <div class="body">
+        <div class="head"><img src="/assets/parkshot-icon.png" alt="" width="72" height="72"><div><h3>ParkShot</h3><p class="store">App Store 「파크샷 ParkShot: 내 차 찾기」 · 2026년 11월 출시</p></div></div>
+        <p class="what">주차할 때 사진 한 장으로 위치와 층수, 차까지 돌아가는 길을 기억해요. GPS가 끊기는 지하주차장에서도 기압계로 층수를 계산해요.</p>
+        <ul class="tags"><li>주차</li><li>지하 층수 감지</li><li>기둥 번호 자동 인식</li><li>Apple Watch</li></ul>
+        <div class="acts"><a class="btn sm accent" href="/parkshot/" style="color:#141414">소개 보기</a><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6813750141">App Store</a></div>
+      </div>
+      <div class="shots"><img src="/assets/parkshot/shot-1.jpg" width="598" height="1300" alt="ParkShot 화면" loading="lazy"><img src="/assets/parkshot/shot-3.jpg" width="598" height="1300" alt="ParkShot 잠금화면 타이머" loading="lazy"></div>
+    </article></li>
+    <li class="rise"><article class="prod" data-k="under">
+      <div class="body">
+        <div class="head"><img src="/assets/underpocket-icon.png" alt="" width="72" height="72"><div><h3>언더포켓 Underpocket</h3><p class="store">App Store 「언더포켓: 사진,자료 숨기기」 · 2026년 12월 출시</p></div></div>
+        <p class="what">실제로 쓸 수 있는 메모장·할 일·타이머 같은 위장 화면 뒤에 사진·영상·문서를 암호화해 둬요. 계정·서버·광고·추적이 없어요.</p>
+        <ul class="tags"><li>보안</li><li>AES-256-GCM</li><li>위장 화면 5종</li><li>19개 언어</li></ul>
+        <div class="acts"><a class="btn sm accent" href="/underpocket/">소개 보기</a><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6841391355">App Store</a></div>
+      </div>
+      <div class="shots"><img src="/assets/underpocket/shot-2.jpg" width="598" height="1300" alt="언더포켓 메모장 위장 화면" loading="lazy"><img src="/assets/underpocket/shot-1.jpg" width="598" height="1300" alt="언더포켓 금고 화면" loading="lazy"></div>
+    </article></li>
+    <li class="rise"><article class="prod" data-k="develup">
+      <div class="body">
+        <div class="head"><img src="/assets/develup-icon.svg" alt="" width="72" height="72"><div><h3>DevelUp 시리즈</h3><p class="store">분야별 앱 5개 · 2026년 11–12월 출시</p></div></div>
+        <p class="what">하루 10분, 개념 카드와 문제로 개발자 면접과 실무를 준비하는 학습 앱 시리즈예요. 분야마다 앱이 하나씩 있고 오프라인에서 써요.</p>
+        <ul class="series">
+          <li><a href="/develup/backend/"><i style="background:#6B4FBB">Py</i>백엔드</a></li>
+          <li><a href="/develup/llm/"><i style="background:#13897C">LLM</i>LLM</a></li>
+          <li><a href="/develup/server/"><i style="background:#3567B5">Java</i>서버</a></li>
+          <li><a href="/develup/frontend/"><i style="background:#986000">JS</i>프론트엔드</a></li>
+          <li><a href="/develup/ios/"><i style="background:#C9461F">Sw</i>모바일</a></li>
+        </ul>
+        <div class="acts"><a class="btn sm accent" href="/develup/">시리즈 소개 보기</a></div>
+      </div>
+      <div class="shots"><img src="/assets/develup/js-home.jpg" width="506" height="1100" alt="DevelUp 프론트엔드 오늘 화면" loading="lazy"><img src="/assets/develup/js-card.jpg" width="506" height="1100" alt="DevelUp 개념 카드 화면" loading="lazy"></div>
+    </article></li>
+  </ul>
+</section>
+
+<section id="next" class="wrap" aria-labelledby="next-h">
+  <h2 id="next-h" class="rise">준비 중인 앱</h2>
+  <p class="sub rise">다음 차례로 다듬고 있는 앱이에요.</p>
+  <ul class="soon">
+    <li class="rise"><img src="/assets/greencheck-icon.png" alt="" width="56" height="56"><div><h3>GreenCheck<span class="tag">출시 예정</span></h3><p>탭 한 번으로 식물 물주기를 기록하고, 살펴볼 날에만 알려 줘요. <a href="/greencheck/">미리 보기</a></p></div></li>
+    <li class="rise" style="--d:80ms"><div class="tile" aria-hidden="true">코테</div><div><h3>DevelUp 코테<span class="tag">출시 예정</span></h3><p>코딩테스트 알고리즘을 DevelUp 방식으로 공부해요. <a href="/develup/codingtest/">미리 보기</a></p></div></li>
+  </ul>
+</section>
+
+<section id="how" class="wrap" aria-labelledby="how-h">
+  <div class="field">
+    <h2 id="how-h" class="rise">이렇게 만들어요</h2>
+    <p class="sub rise">앱마다 하는 일은 다르지만, 지키는 것은 같아요.</p>
+    <div class="plans" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      <div class="plan rise"><h3>가입 없이 바로</h3><p style="color:var(--blockInk2)">계정을 만들지 않아도 설치하자마자 써요. 기록은 기본적으로 내 기기에 남아요.</p></div>
+      <div class="plan rise" style="--d:60ms"><h3>무료로 충분히</h3><p style="color:var(--blockInk2)">핵심 기능은 무료로 열어 두고, 더 깊이 쓰는 분을 위한 기능만 유료로 둬요.</p></div>
+      <div class="plan rise" style="--d:120ms"><h3>내놓은 뒤가 시작</h3><p style="color:var(--blockInk2)">출시 후에도 업데이트를 이어 가요. 지원 페이지와 앱 안 문의로 보내 주신 의견을 다음 버전에 반영해요.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <div class="flinks"><a class="btn sm ghost" href="/pentrip/support.html">PenTrip 지원</a><a class="btn sm ghost" href="/parkshot/support.html">ParkShot 지원</a><a class="btn sm ghost" href="/underpocket/support.html">언더포켓 지원</a><a class="btn sm ghost" href="/develup/support.html">DevelUp 지원</a></div>
+  <p class="big" aria-hidden="true">AppBoong<span>.</span></p>
+  <p class="legal">AppBoong makes iPhone apps and runs them on the App Store: PenTrip (pick your next trip by throwing a pen at a map), ParkShot (find your car with one photo, even underground), Underpocket (an encrypted photo vault behind a working disguise app) and the DevelUp series (developer interview and on-the-job study apps). None of them needs an account.</p>
+  <p class="legal">App Store와 iPhone은 Apple Inc.의 상표예요. © AppBoong · 마지막 업데이트: 2026-12-09</p>
+</footer>
+<script src="/assets/apps.js"></script>
+</body></html>
