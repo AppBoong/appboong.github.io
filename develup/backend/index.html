@@ -8,8 +8,8 @@
 <meta property="og:description" content="Python 백엔드 면접과 실무를 하루 10분, 개념 카드와 문제로 준비해요.">
 <meta property="og:url" content="https://appboong.github.io/develup/backend/">
 <meta property="og:locale" content="ko_KR">
-<link rel="stylesheet" href="/assets/site.css">
-<style>table{border-collapse:collapse;width:100%;margin:8px 0}th,td{border:1px solid var(--ink);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--paper2)}h3{font-size:16px;margin:20px 0 4px}h3+p{margin-top:0}ul{padding-left:20px}</style>
+
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -60,66 +60,104 @@
   ]
 }
 </script>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/assets/develup-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/apps.css">
+<style>
+:root{--bg:#F5F6F7;--card:#FFFFFF;--surface:#ECEEF0;--ink:#111418;--ink2:#4A4F57;--faint:#6B717B;--accent:#6B4FBB;--onAccent:#FFFFFF;--stage:#111418;--block:#111418;--blockCard:#1D2125}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1012;--card:#16191C;--surface:#1D2125;--ink:#ECEDEF;--ink2:#AEB3BA;--faint:#858B94;--accent:#A48BF0;--onAccent:#0E1012;--stage:#1A1D21;--block:#1A1D21}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body><main>
-<p><a href="/develup/">← DevelUp 시리즈</a></p>
-<img src="/assets/develup-icon.svg" alt="DevelUp 아이콘" width="72" height="72" style="border-radius:18px;border:2px solid #1b1a2e">
-<h1>DevelUp 백엔드</h1>
-<p class="muted">App Store 이름: DevelUp 백엔드: Python 딥다이브 · 2026-12-03 출시</p>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/develup/" aria-label="DevelUp 시리즈"><img src="/assets/develup-icon.svg" alt="" width="32" height="32">DevelUp</a>
+  <a class="crumb" href="/">AppBoong</a>
+  <nav aria-label="페이지 안 이동"><a href="#learn">무엇을 배우나요</a><a href="#how">어떻게 배우나요</a><a href="#price">무료와 프리미엄</a><a href="#faq">자주 묻는 질문</a></nav>
+  <a class="btn sm" href="https://apps.apple.com/kr/app/id6840980829">App Store</a>
+</header>
 
-<p><strong>DevelUp 백엔드는 Python으로 서버를 만드는 백엔드 개발자가 면접과 실무를 하루 10분, 개념 카드와 문제로 준비하는 iPhone 학습 앱이에요.</strong> 로그인 없이 오프라인에서 쓰고, 무료로 시작해요.</p>
-<a class="btn" href="https://apps.apple.com/kr/app/id6840980829">App Store에서 받기</a>
+<main>
+<div class="wrap hero">
+  <div>
+    <p class="eyebrow rise"><span class="ftile" aria-hidden="true">Py</span>App Store 이름: DevelUp 백엔드: Python 딥다이브 · 2026-12-03 출시</p>
+    <h1 class="rise">DevelUp 백엔드</h1>
+    <p class="lead rise" style="--d:80ms"><strong>DevelUp 백엔드는 Python으로 서버를 만드는 백엔드 개발자가 면접과 실무를 하루 10분, 개념 카드와 문제로 준비하는 iPhone 학습 앱이에요.</strong> 로그인 없이 오프라인에서 쓰고, 무료로 시작해요.</p>
+    <div class="acts rise" style="--d:160ms"><a class="btn accent" href="https://apps.apple.com/kr/app/id6840980829">App Store에서 무료로 받기</a><a class="btn ghost" href="/develup/">DevelUp 시리즈 보기</a></div>
+    <p class="note rise" style="--d:220ms">iPhone · 로그인 없이 오프라인 · 무료로 시작 · 프리미엄 9,900원 1회 구매</p>
+  </div>
+  <div class="stage rise" style="--d:120ms">
+    <img class="shot front" src="/assets/develup/python-home.jpg" width="506" height="1100" alt="DevelUp 백엔드 앱의 오늘 화면" fetchpriority="high">
+  </div>
+</div>
 
-<h2>무엇을 배우나요</h2>
-<p>23개 주제, 개념 카드 668장, 문제 1,478개를 6개 묶음으로 나눠, 언어 핵심부터 운영까지 순서대로 배워요.</p>
-<table>
-<tr><th>묶음</th><th>주제</th></tr>
+<section id="learn" class="wrap" aria-labelledby="learn-h">
+  <h2 id="learn-h" class="rise">무엇을 배우나요</h2>
+  <p class="sub rise">23개 주제, 개념 카드 668장, 문제 1,478개를 6개 묶음으로 나눠, 언어 핵심부터 운영까지 순서대로 배워요.</p>
+  <div class="tablewrap rise"><table class="facts cmp">
+<thead><tr><th>묶음</th><th>주제</th></tr></thead>
 <tr><td>언어 핵심</td><td>객체 모델, 함수와 클로저·데코레이터, 클래스와 메타클래스, 이터레이터와 제너레이터, 예외와 컨텍스트 매니저</td></tr>
 <tr><td>CS 기본</td><td>자료구조, 네트워크, 운영체제, 데이터베이스, 인증과 웹 보안</td></tr>
 <tr><td>런타임과 동시성</td><td>메모리와 GC, GIL과 threading·multiprocessing, asyncio, 성능과 프로파일링</td></tr>
 <tr><td>백엔드와 데이터</td><td>FastAPI·Django·Flask와 WSGI/ASGI, DB와 SQLAlchemy, Django와 DRF, Celery·Redis 백그라운드 작업, NumPy·pandas</td></tr>
 <tr><td>생태계와 도구</td><td>표준 라이브러리, 타입 힌트, 패키징과 가상환경, 3.13~3.15 버전 변화</td></tr>
 <tr><td>품질과 운영</td><td>pytest 테스트, 코드 품질과 보안 리뷰, 배포와 Docker·Kubernetes, 로그·지표·추적</td></tr>
-</table>
-
-<h2>어떻게 배우나요</h2>
-<ul>
-<li>주제마다 기본기, 실무, 심화 3단계 깊이</li>
-<li>앱이 직접 그리는 도식으로 흐름과 순서를 한눈에</li>
-<li>객관식, O/X, 순서 맞추기, Python 코드 읽기(출력 예측) 문제</li>
-<li>틀린 문제는 간격 반복으로 다시 나와요</li>
-<li>모의고사와 약점 분석(무료는 주 1회 체험)</li>
-<li>연속 학습일, 잔디, 홈 화면·잠금 화면 위젯과 알림</li>
-</ul>
-
-<h2>무료와 프리미엄</h2>
-<table>
-<tr><th></th><th>무료</th><th>프리미엄 (9,900원, 1회 구매)</th></tr>
+</table></div>
+</section>
+<section id="how" class="wrap" aria-labelledby="how-h">
+  <h2 id="how-h" class="rise">어떻게 배우나요</h2>
+  <ul class="checks">
+    <li class="rise">주제마다 기본기, 실무, 심화 3단계 깊이</li>
+    <li class="rise">앱이 직접 그리는 도식으로 흐름과 순서를 한눈에</li>
+    <li class="rise">객관식, O/X, 순서 맞추기, Python 코드 읽기(출력 예측) 문제</li>
+    <li class="rise">틀린 문제는 간격 반복으로 다시 나와요</li>
+    <li class="rise">모의고사와 약점 분석(무료는 주 1회 체험)</li>
+    <li class="rise">연속 학습일, 잔디, 홈 화면·잠금 화면 위젯과 알림</li>
+  </ul>
+</section>
+<section id="price" class="wrap" aria-labelledby="price-h">
+  <h2 id="price-h" class="rise">무료와 프리미엄</h2>
+  <div class="tablewrap rise"><table class="facts cmp">
+<thead><tr><th></th><th>무료</th><th>프리미엄 (9,900원, 1회 구매)</th></tr></thead>
 <tr><td>기본기·실무 깊이 카드와 문제, 복습, 오늘의 문제</td><td>전부</td><td>전부</td></tr>
 <tr><td>하루 문제 수</td><td>오늘 목표까지 무료, 그 뒤 게이지(충전·보상형 광고)</td><td>무제한</td></tr>
 <tr><td>심화 깊이</td><td>주제마다 카드 1장 미리보기</td><td>전부</td></tr>
 <tr><td>모의고사</td><td>주 1회 10문제 체험</td><td>무제한, 범위·문항 수·시간 선택</td></tr>
 <tr><td>약점 분석</td><td>1위만</td><td>전부</td></tr>
 <tr><td>광고</td><td>탭 아래 배너</td><td>없음</td></tr>
-</table>
+</table></div>
+</section>
+<section id="faq" class="wrap" aria-labelledby="faq-h">
+  <div class="faq-grid">
+    <div><h2 id="faq-h" class="rise">자주 묻는 질문</h2><p class="sub rise">더 궁금한 점은 <a href="/develup/support.html">지원 페이지</a>에 있어요.</p></div>
+    <div class="faq">
+      <details class="rise"><summary>DevelUp 백엔드는 어디서 받나요?</summary><p>2026년 12월 3일에 App Store에 나왔어요. <a href="https://apps.apple.com/kr/app/id6840980829">App Store</a>에서 무료로 받을 수 있어요.</p></details>
+      <details class="rise"><summary>어떤 내용을 배우나요?</summary><p>Python 객체 모델과 함수·클래스, 이터레이터와 예외, 메모리와 GC, GIL과 동시성, asyncio, FastAPI·Django·Flask, DB와 SQLAlchemy, Celery·Redis 백그라운드 작업, 테스트, 타입 힌트, 패키징, 배포와 로그·지표·추적, 3.13~3.15 버전 변화, CS 기본까지 23개 주제예요.</p></details>
+      <details class="rise"><summary>무료인가요?</summary><p>무료로 기본기와 실무 깊이의 카드와 문제를 모두 볼 수 있어요. 하루 목표를 넘겨 풀 때는 게이지가 필요해요. 프리미엄은 9,900원 1회 구매이고 구독이 아니에요. 사면 광고와 게이지가 없어지고 심화 깊이, 무제한 모의고사, 전체 약점 분석이 열려요.</p></details>
+      <details class="rise"><summary>백엔드 면접 준비에 어떻게 쓰나요?</summary><p>하루 5문제씩 풀면서 개념 카드를 읽고, 틀린 문제는 간격 반복으로 다시 풀어요. 코드를 읽고 출력을 맞히는 문제로 Python 동작을 확인하고, 모의고사와 약점 분석으로 부족한 주제를 찾아요.</p></details>
+      <details class="rise"><summary>인터넷이나 로그인이 필요한가요?</summary><p>아니요. 모든 콘텐츠가 앱 안에 있어 오프라인에서 학습할 수 있고, 계정이 없어요. 학습 기록은 기기에만 저장돼요.</p></details>
+      <details class="rise"><summary>내용의 근거는 어디서 오나요?</summary><p>Python 공식 문서, PEP, 각 프레임워크 공식 문서 같은 1차 자료로 사실을 확인하고, 문장과 예제는 새로 썼어요. 코드 문제의 정답은 실제로 실행해 확인했어요.</p></details>
+    </div>
+  </div>
+</section>
 
-<h2>자주 묻는 질문</h2>
-<h3>DevelUp 백엔드는 어디서 받나요?</h3>
-<p>2026년 12월 3일에 App Store에 나왔어요. <a href="https://apps.apple.com/kr/app/id6840980829">App Store</a>에서 무료로 받을 수 있어요.</p>
-<h3>어떤 내용을 배우나요?</h3>
-<p>Python 객체 모델과 함수·클래스, 이터레이터와 예외, 메모리와 GC, GIL과 동시성, asyncio, FastAPI·Django·Flask, DB와 SQLAlchemy, Celery·Redis 백그라운드 작업, 테스트, 타입 힌트, 패키징, 배포와 로그·지표·추적, 3.13~3.15 버전 변화, CS 기본까지 23개 주제예요.</p>
-<h3>무료인가요?</h3>
-<p>무료로 기본기와 실무 깊이의 카드와 문제를 모두 볼 수 있어요. 하루 목표를 넘겨 풀 때는 게이지가 필요해요. 프리미엄은 9,900원 1회 구매이고 구독이 아니에요. 사면 광고와 게이지가 없어지고 심화 깊이, 무제한 모의고사, 전체 약점 분석이 열려요.</p>
-<h3>백엔드 면접 준비에 어떻게 쓰나요?</h3>
-<p>하루 5문제씩 풀면서 개념 카드를 읽고, 틀린 문제는 간격 반복으로 다시 풀어요. 코드를 읽고 출력을 맞히는 문제로 Python 동작을 확인하고, 모의고사와 약점 분석으로 부족한 주제를 찾아요.</p>
-<h3>인터넷이나 로그인이 필요한가요?</h3>
-<p>아니요. 모든 콘텐츠가 앱 안에 있어 오프라인에서 학습할 수 있고, 계정이 없어요. 학습 기록은 기기에만 저장돼요.</p>
-<h3>내용의 근거는 어디서 오나요?</h3>
-<p>Python 공식 문서, PEP, 각 프레임워크 공식 문서 같은 1차 자료로 사실을 확인하고, 문장과 예제는 새로 썼어요. 코드 문제의 정답은 실제로 실행해 확인했어요.</p>
+<section class="wrap" aria-labelledby="more-h">
+  <h2 id="more-h" class="rise" style="font-size:clamp(24px,3vw,34px)">DevelUp 다른 분야</h2>
+  <ul class="others">
+    <li class="rise"><a href="/develup/llm/"><span class="ftile" style="background:#13897C;color:#fff">LLM</span><div><strong>DevelUp LLM</strong><span>LLM·AI 에이전트</span></div></a></li>
+    <li class="rise"><a href="/develup/server/"><span class="ftile" style="background:#3567B5;color:#fff">Java</span><div><strong>DevelUp 서버</strong><span>Java·Spring 백엔드</span></div></a></li>
+    <li class="rise"><a href="/develup/frontend/"><span class="ftile" style="background:#986000;color:#fff">JS</span><div><strong>DevelUp 프론트엔드</strong><span>JavaScript·React</span></div></a></li>
+    <li class="rise"><a href="/develup/ios/"><span class="ftile" style="background:#C9461F;color:#fff">Swift</span><div><strong>DevelUp 모바일</strong><span>Swift·iOS</span></div></a></li>
+    <li class="rise"><a href="/develup/codingtest/"><span class="ftile" style="background:#1F7A45;color:#fff">코테</span><div><strong>DevelUp 코테</strong><span>코딩테스트 알고리즘 (출시 예정)</span></div></a></li>
+  </ul>
+</section>
+</main>
 
-<p class="muted">마지막 업데이트: 2026-12-01</p>
-<a class="btn secondary" href="/develup/support.html">지원</a>
-<a class="btn secondary" href="/develup/privacy.html">개인정보처리방침</a>
-<a class="btn secondary" href="/develup/terms.html">이용약관</a>
-<footer>Python®은 Python Software Foundation의 상표이며, 이 앱은 Python Software Foundation과 제휴하거나 후원받지 않았어요. © AppBoong</footer>
-</main></body></html>
+<footer class="wrap">
+  <div class="flinks"><a class="btn sm ghost" href="/develup/support.html">지원 · Support</a><a class="btn sm ghost" href="/develup/privacy.html">개인정보처리방침 · Privacy</a><a class="btn sm ghost" href="/develup/terms.html">이용약관 · Terms</a></div>
+  <p class="big" aria-hidden="true">DevelUp<span>.</span></p>
+  <p class="legal">Python®은 Python Software Foundation의 상표이며, 이 앱은 Python Software Foundation과 제휴하거나 후원받지 않았어요. © AppBoong</p>
+  <p class="legal">마지막 업데이트: 2026-12-01</p>
+</footer>
+<script src="/assets/apps.js"></script>
+</body></html>

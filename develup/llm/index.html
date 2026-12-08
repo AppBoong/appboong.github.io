@@ -8,8 +8,8 @@
 <meta property="og:description" content="LLM과 AI 에이전트 개발을 하루 10분, 개념 카드와 문제로 배워요.">
 <meta property="og:url" content="https://appboong.github.io/develup/llm/">
 <meta property="og:locale" content="ko_KR">
-<link rel="stylesheet" href="/assets/site.css">
-<style>table{border-collapse:collapse;width:100%;margin:8px 0}th,td{border:1px solid var(--ink);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--paper2)}h3{font-size:16px;margin:20px 0 4px}h3+p{margin-top:0}ul{padding-left:20px}</style>
+
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -141,68 +141,105 @@
   ]
 }
 </script>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/assets/develup-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/apps.css">
+<style>
+:root{--bg:#F5F6F7;--card:#FFFFFF;--surface:#ECEEF0;--ink:#111418;--ink2:#4A4F57;--faint:#6B717B;--accent:#13897C;--onAccent:#FFFFFF;--stage:#111418;--block:#111418;--blockCard:#1D2125}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1012;--card:#16191C;--surface:#1D2125;--ink:#ECEDEF;--ink2:#AEB3BA;--faint:#858B94;--accent:#4FC1B4;--onAccent:#0E1012;--stage:#1A1D21;--block:#1A1D21}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body><main>
-<p><a href="/develup/">← DevelUp 시리즈</a></p>
-<img src="/assets/develup-icon.svg" alt="DevelUp 아이콘" width="72" height="72" style="border-radius:18px;border:2px solid #1b1a2e">
-<h1>DevelUp LLM</h1>
-<p class="muted">App Store 이름: DevelUp LLM: AI 딥다이브 · 2026-12-01 출시</p>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/develup/" aria-label="DevelUp 시리즈"><img src="/assets/develup-icon.svg" alt="" width="32" height="32">DevelUp</a>
+  <a class="crumb" href="/">AppBoong</a>
+  <nav aria-label="페이지 안 이동"><a href="#learn">무엇을 배우나요</a><a href="#how">어떻게 배우나요</a><a href="#price">무료와 프리미엄</a><a href="#faq">자주 묻는 질문</a></nav>
+  <a class="btn sm" href="https://apps.apple.com/kr/app/id6841515546">App Store</a>
+</header>
 
-<p><strong>DevelUp LLM은 LLM과 AI 에이전트 개발을 하루 10분, 개념 카드와 문제로 배우는 iPhone 학습 앱이에요.</strong> RAG, MCP, 도구 호출, 평가와 운영까지 면접과 실무에 필요한 내용을 순서대로 익혀요. 로그인 없이 오프라인에서 쓰고, 무료로 시작해요.</p>
-<a class="btn" href="https://apps.apple.com/kr/app/id6841515546">App Store에서 받기</a>
+<main>
+<div class="wrap hero">
+  <div>
+    <p class="eyebrow rise"><span class="ftile" aria-hidden="true">LLM</span>App Store 이름: DevelUp LLM: AI 딥다이브 · 2026-12-01 출시</p>
+    <h1 class="rise">DevelUp LLM</h1>
+    <p class="lead rise" style="--d:80ms"><strong>DevelUp LLM은 LLM과 AI 에이전트 개발을 하루 10분, 개념 카드와 문제로 배우는 iPhone 학습 앱이에요.</strong> RAG, MCP, 도구 호출, 평가와 운영까지 면접과 실무에 필요한 내용을 순서대로 익혀요. 로그인 없이 오프라인에서 쓰고, 무료로 시작해요.</p>
+    <div class="acts rise" style="--d:160ms"><a class="btn accent" href="https://apps.apple.com/kr/app/id6841515546">App Store에서 무료로 받기</a><a class="btn ghost" href="/develup/">DevelUp 시리즈 보기</a></div>
+    <p class="note rise" style="--d:220ms">iPhone · 로그인 없이 오프라인 · 무료로 시작 · 프리미엄 9,900원 1회 구매</p>
+  </div>
+  <div class="stage rise" style="--d:120ms">
+    <img class="shot front" src="/assets/develup/llm-home.jpg" width="506" height="1100" alt="DevelUp LLM 앱의 오늘 화면" fetchpriority="high">
+  </div>
+</div>
 
-<h2>무엇을 배우나요</h2>
-<p>23개 주제, 개념 카드 587장, 문제 1,629개를 6개 묶음으로 나눴어요.</p>
-<table>
-<tr><th>묶음</th><th>주제</th></tr>
+<section id="learn" class="wrap" aria-labelledby="learn-h">
+  <h2 id="learn-h" class="rise">무엇을 배우나요</h2>
+  <p class="sub rise">23개 주제, 개념 카드 587장, 문제 1,629개를 6개 묶음으로 나눴어요.</p>
+  <div class="tablewrap rise"><table class="facts cmp">
+<thead><tr><th>묶음</th><th>주제</th></tr></thead>
 <tr><td>기초</td><td>LLM 동작 원리, 프롬프트 설계, LLM API 다루기, 에이전트 개발을 위한 Python</td></tr>
 <tr><td>에이전트 핵심</td><td>구조화 출력과 검증, 도구 호출, 에이전트 루프와 계획, 컨텍스트 엔지니어링과 메모리, 검색 증강 생성(RAG)</td></tr>
 <tr><td>연결과 확장</td><td>MCP, 멀티 에이전트와 오케스트레이션, 에이전트 프레임워크와 SDK, 코딩·브라우저·컴퓨터 사용 에이전트</td></tr>
 <tr><td>품질과 운영</td><td>에이전트 평가, 관측과 디버깅, 에이전트 보안, AI 규제와 개발자 의무, 비용과 지연 최적화, 배포와 운영</td></tr>
 <tr><td>모델과 설계</td><td>LLM 추론 서빙과 오픈 모델, 파인튜닝과 증류, 에이전트 시스템 설계 종합</td></tr>
 <tr><td>CS 기본</td><td>CS 기본</td></tr>
-</table>
-
-<h2>어떻게 배우나요</h2>
-<ul>
-<li>주제마다 입문, 기본, 실무 3단계</li>
-<li>앱이 그리는 도식으로 흐름과 순서를 한눈에</li>
-<li>객관식, O/X, 순서 맞추기, 코드 읽기 문제</li>
-<li>틀린 문제는 간격을 두고 다시 나와요</li>
-<li>모의고사와 약점 분석, 오답 노트, 용어집 검색</li>
-<li>연속 학습일, 잔디, 홈 화면·잠금 화면 위젯과 알림</li>
-</ul>
-
-<h2>무료와 프리미엄</h2>
-<table>
-<tr><th></th><th>무료</th><th>프리미엄 (9,900원, 1회 구매)</th></tr>
+</table></div>
+</section>
+<section id="how" class="wrap" aria-labelledby="how-h">
+  <h2 id="how-h" class="rise">어떻게 배우나요</h2>
+  <ul class="checks">
+    <li class="rise">주제마다 입문, 기본, 실무 3단계</li>
+    <li class="rise">앱이 그리는 도식으로 흐름과 순서를 한눈에</li>
+    <li class="rise">객관식, O/X, 순서 맞추기, 코드 읽기 문제</li>
+    <li class="rise">틀린 문제는 간격을 두고 다시 나와요</li>
+    <li class="rise">모의고사와 약점 분석, 오답 노트, 용어집 검색</li>
+    <li class="rise">연속 학습일, 잔디, 홈 화면·잠금 화면 위젯과 알림</li>
+  </ul>
+</section>
+<section id="price" class="wrap" aria-labelledby="price-h">
+  <h2 id="price-h" class="rise">무료와 프리미엄</h2>
+  <div class="tablewrap rise"><table class="facts cmp">
+<thead><tr><th></th><th>무료</th><th>프리미엄 (9,900원, 1회 구매)</th></tr></thead>
 <tr><td>입문·기본 단계 카드와 문제, 복습, 오늘의 문제</td><td>전부</td><td>전부</td></tr>
 <tr><td>하루 문제 수</td><td>오늘 목표까지 무료, 그 뒤에는 시간이 지나면 차는 게이지</td><td>무제한</td></tr>
 <tr><td>실무 단계</td><td>주제마다 카드 1장 미리보기</td><td>전부</td></tr>
 <tr><td>모의고사</td><td>주 1회 10문제 체험</td><td>무제한, 범위·문항 수·시간 선택</td></tr>
 <tr><td>약점 분석</td><td>1위만</td><td>전부</td></tr>
 <tr><td>광고</td><td>1.0.1부터 탭 아래 배너</td><td>없음</td></tr>
-</table>
+</table></div>
+</section>
+<section id="faq" class="wrap" aria-labelledby="faq-h">
+  <div class="faq-grid">
+    <div><h2 id="faq-h" class="rise">자주 묻는 질문</h2><p class="sub rise">더 궁금한 점은 <a href="/develup/support.html">지원 페이지</a>에 있어요.</p></div>
+    <div class="faq">
+      <details class="rise"><summary>DevelUp LLM은 누구를 위한 앱인가요?</summary><p>LLM과 AI 에이전트로 서비스를 만드는 개발자, 관련 면접을 준비하는 사람을 위한 앱이에요. 입문, 기본, 실무 세 단계라 처음 배우는 사람도 시작할 수 있어요.</p></details>
+      <details class="rise"><summary>어떤 내용을 배우나요?</summary><p>LLM 동작 원리, 프롬프트, LLM API, 도구 호출, 에이전트 루프, RAG, MCP, 멀티 에이전트, 평가, 보안, 비용, 배포, 파인튜닝, 시스템 설계까지 23개 주제예요.</p></details>
+      <details class="rise"><summary>앱 안에서 AI와 대화하나요?</summary><p>아니요. 앱은 LLM을 부르지 않아요. 카드로 개념을 읽고 문제로 확인하는 학습 앱이에요.</p></details>
+      <details class="rise"><summary>무료인가요?</summary><p>입문과 기본 단계의 카드와 문제는 무료예요. 실무 단계 전체와 무제한 모의고사, 전체 약점 분석은 프리미엄(9,900원, 1회 구매)에서 열려요. 구독이 아니에요.</p></details>
+      <details class="rise"><summary>인터넷이나 로그인이 필요한가요?</summary><p>아니요. 학습 내용이 모두 앱 안에 있어 오프라인에서 공부할 수 있고, 계정이 없어요. 학습 기록은 기기에만 저장돼요.</p></details>
+      <details class="rise"><summary>어떤 언어를 지원하나요?</summary><p>앱 화면은 20개 언어예요. 카드와 문제는 한국어와 영어이고, 한국어가 아닌 언어에서는 영어로 나와요.</p></details>
+      <details class="rise"><summary>내용의 근거는 어디서 오나요?</summary><p>공식 문서, 명세, 논문으로 사실을 확인하고 문장과 도식은 새로 썼어요. 참고한 자료는 앱의 설정에서 볼 수 있어요.</p></details>
+    </div>
+  </div>
+</section>
 
-<h2>자주 묻는 질문</h2>
-<h3>DevelUp LLM은 누구를 위한 앱인가요?</h3>
-<p>LLM과 AI 에이전트로 서비스를 만드는 개발자, 관련 면접을 준비하는 사람을 위한 앱이에요. 입문, 기본, 실무 세 단계라 처음 배우는 사람도 시작할 수 있어요.</p>
-<h3>어떤 내용을 배우나요?</h3>
-<p>LLM 동작 원리, 프롬프트, LLM API, 도구 호출, 에이전트 루프, RAG, MCP, 멀티 에이전트, 평가, 보안, 비용, 배포, 파인튜닝, 시스템 설계까지 23개 주제예요.</p>
-<h3>앱 안에서 AI와 대화하나요?</h3>
-<p>아니요. 앱은 LLM을 부르지 않아요. 카드로 개념을 읽고 문제로 확인하는 학습 앱이에요.</p>
-<h3>무료인가요?</h3>
-<p>입문과 기본 단계의 카드와 문제는 무료예요. 실무 단계 전체와 무제한 모의고사, 전체 약점 분석은 프리미엄(9,900원, 1회 구매)에서 열려요. 구독이 아니에요.</p>
-<h3>인터넷이나 로그인이 필요한가요?</h3>
-<p>아니요. 학습 내용이 모두 앱 안에 있어 오프라인에서 공부할 수 있고, 계정이 없어요. 학습 기록은 기기에만 저장돼요.</p>
-<h3>어떤 언어를 지원하나요?</h3>
-<p>앱 화면은 20개 언어예요. 카드와 문제는 한국어와 영어이고, 한국어가 아닌 언어에서는 영어로 나와요.</p>
-<h3>내용의 근거는 어디서 오나요?</h3>
-<p>공식 문서, 명세, 논문으로 사실을 확인하고 문장과 도식은 새로 썼어요. 참고한 자료는 앱의 설정에서 볼 수 있어요.</p>
+<section class="wrap" aria-labelledby="more-h">
+  <h2 id="more-h" class="rise" style="font-size:clamp(24px,3vw,34px)">DevelUp 다른 분야</h2>
+  <ul class="others">
+    <li class="rise"><a href="/develup/backend/"><span class="ftile" style="background:#6B4FBB;color:#fff">Py</span><div><strong>DevelUp 백엔드</strong><span>Python 백엔드</span></div></a></li>
+    <li class="rise"><a href="/develup/server/"><span class="ftile" style="background:#3567B5;color:#fff">Java</span><div><strong>DevelUp 서버</strong><span>Java·Spring 백엔드</span></div></a></li>
+    <li class="rise"><a href="/develup/frontend/"><span class="ftile" style="background:#986000;color:#fff">JS</span><div><strong>DevelUp 프론트엔드</strong><span>JavaScript·React</span></div></a></li>
+    <li class="rise"><a href="/develup/ios/"><span class="ftile" style="background:#C9461F;color:#fff">Swift</span><div><strong>DevelUp 모바일</strong><span>Swift·iOS</span></div></a></li>
+    <li class="rise"><a href="/develup/codingtest/"><span class="ftile" style="background:#1F7A45;color:#fff">코테</span><div><strong>DevelUp 코테</strong><span>코딩테스트 알고리즘 (출시 예정)</span></div></a></li>
+  </ul>
+</section>
+</main>
 
-<p class="muted">마지막 업데이트: 2026-12-03</p>
-<a class="btn secondary" href="/develup/support.html">지원</a>
-<a class="btn secondary" href="/develup/privacy.html">개인정보처리방침</a>
-<a class="btn secondary" href="/develup/terms.html">이용약관</a>
-<footer>앱에 나오는 회사와 제품 이름은 각 소유자의 상표이며, DevelUp LLM은 해당 회사와 제휴하거나 후원받지 않았어요. © AppBoong</footer>
-</main></body></html>
+<footer class="wrap">
+  <div class="flinks"><a class="btn sm ghost" href="/develup/support.html">지원 · Support</a><a class="btn sm ghost" href="/develup/privacy.html">개인정보처리방침 · Privacy</a><a class="btn sm ghost" href="/develup/terms.html">이용약관 · Terms</a></div>
+  <p class="big" aria-hidden="true">DevelUp<span>.</span></p>
+  <p class="legal">앱에 나오는 회사와 제품 이름은 각 소유자의 상표이며, DevelUp LLM은 해당 회사와 제휴하거나 후원받지 않았어요. © AppBoong</p>
+  <p class="legal">마지막 업데이트: 2026-12-03</p>
+</footer>
+<script src="/assets/apps.js"></script>
+</body></html>
