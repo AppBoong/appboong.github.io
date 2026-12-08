@@ -1,9 +1,22 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DevelUp 이용약관 · Terms of Use</title><link rel="stylesheet" href="/assets/site.css">
-<style>li{margin:4px 0}.switch{font-size:14px}</style></head>
-<body><main>
-<img src="/assets/develup-icon.svg" alt="" width="72" height="72" style="border-radius:18px;border:2px solid #1b1a2e">
+<title>DevelUp 이용약관 · Terms of Use</title>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/assets/develup-icon.svg">
+<link rel="stylesheet" href="/assets/apps.css">
+<style>
+:root{--bg:#F5F6F7;--card:#FFFFFF;--surface:#ECEEF0;--ink:#111418;--ink2:#4A4F57;--faint:#6B717B;--accent:#C9461F;--onAccent:#FFFFFF}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1012;--card:#16191C;--surface:#1D2125;--ink:#ECEDEF;--ink2:#AEB3BA;--faint:#858B94;--accent:#FF7A50;--onAccent:#0E1012}}
+</style>
+</head>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/develup/"><img src="/assets/develup-icon.svg" alt="" width="32" height="32">DevelUp</a>
+  <a class="crumb" href="/">AppBoong</a>
+  <a class="btn sm" href="/develup/#apps">앱 고르기</a>
+</header>
+
+<main class="wrap doc">
 <p class="switch"><a href="#" data-lang="ko">한국어</a> · <a href="#" data-lang="en">English</a></p>
 
 <div lang-block="ko">
@@ -49,6 +62,11 @@
 <h2>6. Contact</h2>
 <p><a href="mailto:waterload5000@gmail.com">waterload5000@gmail.com</a></p>
 </div>
+</main>
 
-<footer><a href="/develup/">DevelUp</a> · <a href="/develup/privacy.html">개인정보처리방침 · Privacy</a> · <a href="/develup/support.html">지원 · Support</a> · <a href="/">AppBoong</a></footer>
-</main><script src="/assets/lang.js"></script><script src="/assets/lang-switch.js"></script></body></html>
+<footer class="wrap">
+  <div class="flinks"><a class="btn sm ghost" href="/develup/">앱 소개</a><a class="btn sm ghost" href="/develup/support.html">지원 · Support</a><a class="btn sm ghost" href="/develup/privacy.html">개인정보처리방침 · Privacy</a><a class="btn sm ghost" href="/develup/terms.html" aria-current=page>이용약관 · Terms</a></div>
+  <p class="legal">© AppBoong</p>
+</footer>
+<script src="/assets/lang.js"></script><script src="/assets/lang-switch.js"></script>
+</body></html>

@@ -1,9 +1,22 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DevelUp 지원 · Support</title><link rel="stylesheet" href="/assets/site.css">
-<style>h3{font-size:16px;margin:20px 0 4px}h3+p{margin-top:0}.switch{font-size:14px}</style></head>
-<body><main>
-<img src="/assets/develup-icon.svg" alt="" width="72" height="72" style="border-radius:18px;border:2px solid #1b1a2e">
+<title>DevelUp 지원 · Support</title>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/assets/develup-icon.svg">
+<link rel="stylesheet" href="/assets/apps.css">
+<style>
+:root{--bg:#F5F6F7;--card:#FFFFFF;--surface:#ECEEF0;--ink:#111418;--ink2:#4A4F57;--faint:#6B717B;--accent:#C9461F;--onAccent:#FFFFFF}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1012;--card:#16191C;--surface:#1D2125;--ink:#ECEDEF;--ink2:#AEB3BA;--faint:#858B94;--accent:#FF7A50;--onAccent:#0E1012}}
+</style>
+</head>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/develup/"><img src="/assets/develup-icon.svg" alt="" width="32" height="32">DevelUp</a>
+  <a class="crumb" href="/">AppBoong</a>
+  <a class="btn sm" href="/develup/#apps">앱 고르기</a>
+</header>
+
+<main class="wrap doc">
 <p class="switch"><a href="#" data-lang="ko">한국어</a> · <a href="#" data-lang="en">English</a></p>
 
 <div lang-block="ko">
@@ -67,6 +80,11 @@ Including the app name and version (shown in Settings &gt; Info) helps us answer
 <p>Not for studying. All content ships inside the app, so you can learn offline. Ads and usage analytics work only when you are online.</p>
 <p><a href="/develup/privacy.html">Privacy Policy</a> · <a href="/develup/terms.html">Terms of Use</a></p>
 </div>
+</main>
 
-<footer><a href="/develup/">DevelUp</a> · <a href="/">AppBoong</a></footer>
-</main><script src="/assets/lang.js"></script><script src="/assets/lang-switch.js"></script></body></html>
+<footer class="wrap">
+  <div class="flinks"><a class="btn sm ghost" href="/develup/">앱 소개</a><a class="btn sm ghost" href="/develup/support.html" aria-current=page>지원 · Support</a><a class="btn sm ghost" href="/develup/privacy.html">개인정보처리방침 · Privacy</a><a class="btn sm ghost" href="/develup/terms.html">이용약관 · Terms</a></div>
+  <p class="legal">© AppBoong</p>
+</footer>
+<script src="/assets/lang.js"></script><script src="/assets/lang-switch.js"></script>
+</body></html>

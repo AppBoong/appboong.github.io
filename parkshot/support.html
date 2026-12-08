@@ -1,9 +1,22 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ParkShot 지원 · Support</title><link rel="stylesheet" href="/assets/site.css">
-<style>h3{font-size:16px;margin:20px 0 4px}h3+p{margin-top:0}.switch{font-size:14px}</style></head>
-<body><main>
-<img src="/assets/parkshot-icon.png" alt="" width="72" height="72" style="border-radius:18px;border:2px solid #1b1a2e">
+<title>ParkShot 지원 · Support</title>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/assets/parkshot-icon.png">
+<link rel="stylesheet" href="/assets/apps.css">
+<style>
+:root{--bg:#F3F0E8;--card:#FFFFFF;--surface:#E7E2D6;--ink:#141414;--ink2:#4A4740;--faint:#6B675E;--accent:#8A6200;--onAccent:#FFFFFF}
+@media (prefers-color-scheme:dark){:root{--bg:#0D0D0D;--card:#181818;--surface:#262626;--ink:#F2F0EA;--ink2:#BDB9AF;--faint:#8F8B82;--accent:#FFC629;--onAccent:#141414}}
+</style>
+</head>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/parkshot/"><img src="/assets/parkshot-icon.png" alt="" width="32" height="32">ParkShot</a>
+  <a class="crumb" href="/">AppBoong</a>
+  <a class="btn sm" href="https://apps.apple.com/kr/app/id6813750141">App Store</a>
+</header>
+
+<main class="wrap doc">
 <p class="switch"><a href="#" data-lang="ko">한국어</a> · <a href="#" data-lang="en">English</a></p>
 
 <div lang-block="ko">
@@ -65,6 +78,11 @@ We usually reply within 2 business days. Please include your device model and iO
 <p>iOS Settings &gt; Privacy &amp; Security &gt; Tracking &gt; ParkShot. In the EEA, the UK and Switzerland you can also use Settings &gt; Ad Privacy Settings in the app.</p>
 <p><a href="/parkshot/privacy.html">Privacy Policy</a></p>
 </div>
+</main>
 
-<footer><a href="/parkshot/">ParkShot</a> · <a href="/parkshot/privacy.html">개인정보처리방침 · Privacy</a> · <a href="/">AppBoong</a></footer>
-</main><script src="/assets/lang.js"></script><script src="/assets/lang-switch.js"></script></body></html>
+<footer class="wrap">
+  <div class="flinks"><a class="btn sm ghost" href="/parkshot/">앱 소개</a><a class="btn sm ghost" href="/parkshot/support.html" aria-current=page>지원 · Support</a><a class="btn sm ghost" href="/parkshot/privacy.html">개인정보처리방침 · Privacy</a><a class="btn sm ghost" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">이용약관 · Terms</a></div>
+  <p class="legal">© AppBoong</p>
+</footer>
+<script src="/assets/lang.js"></script><script src="/assets/lang-switch.js"></script>
+</body></html>
