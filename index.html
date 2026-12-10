@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AppBoong — 작게 만들고 오래 고치는 iPhone 앱</title>
-<meta name="description" content="AppBoong은 App Store에서 iPhone 앱 8개를 운영해요. 지도에 펜을 던져 여행지를 뽑는 PenTrip, 사진 한 장으로 주차 위치·층수를 기록하는 ParkShot, 위장 화면 뒤 암호화 사진 보관 앱 언더포켓, 개발자 면접·실무 학습 시리즈 DevelUp. 모두 계정 없이 써요.">
+<meta name="description" content="AppBoong은 App Store에서 iPhone 앱 9개를 운영해요. 지도에 펜을 던져 여행지를 뽑는 PenTrip, 사진 한 장으로 주차 위치·층수를 기록하는 ParkShot, 위장 화면 뒤 암호화 사진 보관 앱 언더포켓, 개발자 면접·실무 학습 시리즈 DevelUp. 모두 계정 없이 써요.">
 <link rel="canonical" href="https://appboong.github.io/">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F4F3EF" media="(prefers-color-scheme: light)">
@@ -32,7 +32,7 @@
 .stats li{font-size:15px;color:var(--ink2)}
 .stats b{display:block;font-size:34px;line-height:1.1;color:var(--ink);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 
-.mosaic{background:var(--stage);border-radius:22px;padding:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-content:center;min-height:380px}
+.mosaic{background:var(--stage);border-radius:22px;padding:28px;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;align-content:center;min-height:380px}
 .mosaic a{display:block;text-decoration:none;border-radius:24%;overflow:hidden;transition:transform .25s ease-out;aspect-ratio:1;background:var(--blockCard)}
 .mosaic a:hover{transform:translateY(-4px) rotate(-2deg)}
 .mosaic img{width:100%;height:100%;object-fit:cover}
@@ -105,7 +105,7 @@
     <p class="lead rise" style="--d:80ms"><strong>AppBoong은 iPhone 앱을 만들고 App Store에서 직접 운영해요.</strong> 여행지 뽑기, 주차 위치 기록, 사진 금고, 개발자 학습까지. 하나씩 내놓고, 쓰는 사람의 이야기를 들으며 계속 고쳐요.</p>
     <div class="acts rise" style="--d:160ms"><a class="btn accent" href="#apps">운영 중인 앱 보기</a><a class="btn ghost" href="#how">만드는 방식</a></div>
     <ul class="stats rise" style="--d:220ms">
-      <li><b>8개</b>App Store 운영 중</li>
+      <li><b>9개</b>App Store 운영 중</li>
       <li><b>4가지</b>여행·주차·보안·학습</li>
       <li><b>0개</b>가입이 필요한 앱</li>
     </ul>
@@ -120,6 +120,7 @@
     <a href="/develup/server/" aria-label="DevelUp 서버"><img src="/assets/develup/icon-java.png" alt="" width="256" height="256"></a>
     <a href="/develup/frontend/" aria-label="DevelUp 프론트엔드"><img src="/assets/develup/icon-js.png" alt="" width="256" height="256"></a>
     <a href="/develup/ios/" aria-label="DevelUp 모바일"><img src="/assets/develup/icon-swift.png" alt="" width="256" height="256"></a>
+    <a href="/develup/cs/" aria-label="DevelUp 기본"><img src="/assets/develup/icon-cs.png" alt="" width="256" height="256"></a>
   </div>
 </div>
 
@@ -156,7 +157,7 @@
     </article></li>
     <li class="rise"><article class="prod" data-k="develup">
       <div class="body">
-        <div class="head"><img src="/assets/develup-icon.svg" alt="" width="72" height="72"><div><h3>DevelUp 시리즈</h3><p class="store">분야별 앱 5개 · 2026년 11–12월 출시</p></div></div>
+        <div class="head"><img src="/assets/develup-icon.svg" alt="" width="72" height="72"><div><h3>DevelUp 시리즈</h3><p class="store">분야별 앱 6개 · 2026년 11–12월 출시</p></div></div>
         <p class="what">하루 10분, 개념 카드와 문제로 개발자 면접과 실무를 준비하는 학습 앱 시리즈예요. 분야마다 앱이 하나씩 있고 오프라인에서 써요.</p>
         <ul class="series">
           <li><a href="/develup/backend/"><img src="/assets/develup/icon-py.png" alt="" width="24" height="24">백엔드</a></li>
@@ -164,6 +165,7 @@
           <li><a href="/develup/server/"><img src="/assets/develup/icon-java.png" alt="" width="24" height="24">서버</a></li>
           <li><a href="/develup/frontend/"><img src="/assets/develup/icon-js.png" alt="" width="24" height="24">프론트엔드</a></li>
           <li><a href="/develup/ios/"><img src="/assets/develup/icon-swift.png" alt="" width="24" height="24">모바일</a></li>
+          <li><a href="/develup/cs/"><img src="/assets/develup/icon-cs.png" alt="" width="24" height="24">CS 기초</a></li>
         </ul>
         <div class="acts"><a class="btn sm accent" href="/develup/">시리즈 소개 보기</a></div>
       </div>
@@ -198,7 +200,7 @@
   <div class="flinks"><a class="btn sm ghost" href="/pentrip/support.html">PenTrip 지원</a><a class="btn sm ghost" href="/parkshot/support.html">ParkShot 지원</a><a class="btn sm ghost" href="/underpocket/support.html">언더포켓 지원</a><a class="btn sm ghost" href="/develup/support.html">DevelUp 지원</a></div>
   <p class="big" aria-hidden="true">AppBoong<span>.</span></p>
   <p class="legal">AppBoong makes iPhone apps and runs them on the App Store: PenTrip (pick your next trip by throwing a pen at a map), ParkShot (find your car with one photo, even underground), Underpocket (an encrypted photo vault behind a working disguise app) and the DevelUp series (developer interview and on-the-job study apps). None of them needs an account.</p>
-  <p class="legal">App Store와 iPhone은 Apple Inc.의 상표예요. © AppBoong · 마지막 업데이트: 2026-12-09</p>
+  <p class="legal">App Store와 iPhone은 Apple Inc.의 상표예요. © AppBoong · 마지막 업데이트: 2026-12-10</p>
 </footer>
 <script src="/assets/apps.js"></script>
 </body></html>

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DevelUp — 개발자 면접·실무 학습 앱 시리즈</title>
-<meta name="description" content="DevelUp은 하루 10분, 개념 카드와 문제로 개발자 면접과 실무를 준비하는 iPhone 앱 시리즈예요. Python 백엔드, LLM·AI 에이전트, Java 서버, JavaScript 프론트엔드, Swift·iOS(출시), 코딩테스트(출시 예정). 분야별 앱과 Android 앱도 계속 늘려 가요.">
+<meta name="description" content="DevelUp은 하루 10분, 개념 카드와 문제로 개발자 면접과 실무를 준비하는 iPhone 앱 시리즈예요. Python 백엔드, LLM·AI 에이전트, Java 서버, JavaScript 프론트엔드, Swift·iOS, CS 기초(출시), 코딩테스트(출시 예정). 분야별 앱과 Android 앱도 계속 늘려 가요.">
 <link rel="canonical" href="https://appboong.github.io/develup/">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F5F6F7" media="(prefers-color-scheme: light)">
@@ -41,7 +41,8 @@
         {"@type": "ListItem", "position": 3, "url": "https://appboong.github.io/develup/server/", "name": "DevelUp 서버 — Java·Spring 백엔드 개발자 면접·실무 학습"},
         {"@type": "ListItem", "position": 4, "url": "https://appboong.github.io/develup/frontend/", "name": "DevelUp 프론트엔드 — JavaScript·React 프론트엔드 개발자 면접·실무 학습"},
         {"@type": "ListItem", "position": 5, "url": "https://appboong.github.io/develup/ios/", "name": "DevelUp (Swift·iOS) — iOS 개발자 면접·실무 학습"},
-        {"@type": "ListItem", "position": 6, "url": "https://appboong.github.io/develup/codingtest/", "name": "DevelUp 코테 — 코딩테스트 알고리즘 학습 (출시 예정)"}
+        {"@type": "ListItem", "position": 6, "url": "https://appboong.github.io/develup/cs/", "name": "DevelUp 기본 — CS 기초(운영체제·네트워크·DB·자료구조) 면접·실무 학습"},
+        {"@type": "ListItem", "position": 7, "url": "https://appboong.github.io/develup/codingtest/", "name": "DevelUp 코테 — 코딩테스트 알고리즘 학습 (출시 예정)"}
       ]
     }
   ]
@@ -52,7 +53,7 @@
   --bg:#F5F6F7;--card:#FFFFFF;--surface:#ECEEF0;--ink:#111418;--ink2:#4A4F57;--faint:#6B717B;
   --block:#111418;--blockInk:#ECEDEF;
   --accent:#C9461F;--onAccent:#FFFFFF;--ok:#1F7A45;--okSoft:rgba(31,122,69,.10);--bad:#B42318;--badSoft:rgba(180,35,24,.10);
-  --py:#6B4FBB;--llm:#13897C;--java:#3567B5;--js:#986000;--swift:#C9461F;
+  --py:#6B4FBB;--llm:#13897C;--java:#3567B5;--js:#986000;--swift:#C9461F;--cs:#A8306F;
   --sans:system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --m:20px;--max:1180px;--r:14px;
@@ -61,7 +62,7 @@
   --bg:#0E1012;--card:#16191C;--surface:#1D2125;--ink:#ECEDEF;--ink2:#AEB3BA;--faint:#858B94;
   --block:#1A1D21;
   --accent:#FF7A50;--onAccent:#0E1012;--ok:#5BD38A;--okSoft:rgba(91,211,138,.14);--bad:#FF7B6E;--badSoft:rgba(255,123,110,.14);
-  --py:#A48BF0;--llm:#4FC1B4;--java:#7BA7E8;--js:#F2B24C;--swift:#FF7A50;
+  --py:#A48BF0;--llm:#4FC1B4;--java:#7BA7E8;--js:#F2B24C;--swift:#FF7A50;--cs:#F27BBE;
 }}
 @media (min-width:768px){:root{--m:32px}}
 *{box-sizing:border-box}
@@ -112,13 +113,13 @@ h2{font-size:clamp(30px,4.4vw,56px);line-height:1.08;letter-spacing:-.03em;margi
 .app .nums{margin:8px 0 0;color:var(--ink2);font-size:14px;font-variant-numeric:tabular-nums}
 .app .row{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
 .app .thumb{display:none}
-.app[data-k=py]{--c:var(--py)}.app[data-k=llm]{--c:var(--llm)}.app[data-k=java]{--c:var(--java)}.app[data-k=js]{--c:var(--js)}.app[data-k=swift]{--c:var(--swift)}
+.app[data-k=py]{--c:var(--py)}.app[data-k=llm]{--c:var(--llm)}.app[data-k=java]{--c:var(--java)}.app[data-k=js]{--c:var(--js)}.app[data-k=swift]{--c:var(--swift)}.app[data-k=cs]{--c:var(--cs)}
 @media (min-width:960px){
   .app{grid-template-columns:64px 1fr auto 150px;gap:24px;padding:24px 28px;align-items:center}
   .tile{width:64px;height:64px}
   .app .row{grid-column:auto;flex-direction:column;align-items:stretch}
   .app .thumb{display:block;width:150px;height:150px;object-fit:cover;object-position:50% 34%;border-radius:12px;background:var(--surface)}
-  .apps li:nth-child(1){margin-right:20%}.apps li:nth-child(2){margin:0 15% 0 5%}.apps li:nth-child(3){margin:0 10%}.apps li:nth-child(4){margin:0 5% 0 15%}.apps li:nth-child(5){margin-left:20%}
+  .apps li:nth-child(1){margin-right:20%}.apps li:nth-child(2){margin:0 16% 0 4%}.apps li:nth-child(3){margin:0 12% 0 8%}.apps li:nth-child(4){margin:0 8% 0 12%}.apps li:nth-child(5){margin:0 4% 0 16%}.apps li:nth-child(6){margin-left:20%}
 }
 .soon{margin:28px 0 0;color:var(--ink2);font-size:16px}
 
@@ -229,7 +230,7 @@ footer{padding:0 0 48px}
     <svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" fill="#111418"/><g transform="translate(225 225) scale(19.1333)"><rect x="1" y="21" width="8" height="8" rx="2" fill="#6CC48B"/><rect x="11" y="21" width="8" height="8" rx="2" fill="#38A85F"/><rect x="11" y="11" width="8" height="8" rx="2" fill="#38A85F"/><rect x="21" y="21" width="8" height="8" rx="2" fill="#6FD493"/><rect x="21" y="11" width="8" height="8" rx="2" fill="#6FD493"/><clipPath id="dtop0"><rect x="21" y="1" width="8" height="8" rx="2"/></clipPath><g clip-path="url(#dtop0)"><rect x="21" y="1" width="1.7" height="8" fill="#A48BF0"/><rect x="22.6" y="1" width="1.7" height="8" fill="#4FC1B4"/><rect x="24.2" y="1" width="1.7" height="8" fill="#7BA7E8"/><rect x="25.8" y="1" width="1.7" height="8" fill="#F2B24C"/><rect x="27.4" y="1" width="1.6" height="8" fill="#FF7A50"/></g></g></svg>
     DevelUp
   </a>
-  <nav aria-label="페이지 안 이동"><a href="#basics">왜 기초인가</a><a href="#apps">앱 5개</a><a href="#next">앞으로 나올 앱</a><a href="#quiz">한 문제 풀기</a><a href="#price">무료와 프리미엄</a><a href="#faq">자주 묻는 질문</a></nav>
+  <nav aria-label="페이지 안 이동"><a href="#basics">왜 기초인가</a><a href="#apps">앱 6개</a><a href="#next">앞으로 나올 앱</a><a href="#quiz">한 문제 풀기</a><a href="#price">무료와 프리미엄</a><a href="#faq">자주 묻는 질문</a></nav>
   <a class="btn sm" href="#apps">앱 고르기</a>
 </header>
 
@@ -239,7 +240,7 @@ footer{padding:0 0 48px}
     <h1 class="rise">개발 면접,<br><span style="white-space:nowrap">하루 10분씩 한 계단</span></h1>
     <p class="lead rise" style="--d:80ms"><strong>DevelUp은 개념 카드와 문제로 개발자 면접과 실무를 준비하는 iPhone 앱 시리즈예요.</strong> 분야마다 앱이 따로 있고, 로그인 없이 오프라인에서 쓰며 무료로 시작해요.</p>
     <div class="acts rise" style="--d:160ms"><a class="btn accent" href="#apps">내 분야 앱 고르기</a><a class="btn ghost" href="#quiz">한 문제 먼저 풀어 보기</a></div>
-    <p class="note rise" style="--d:220ms">Python · LLM · Java · JavaScript · Swift</p>
+    <p class="note rise" style="--d:220ms">Python · LLM · Java · JavaScript · Swift · CS</p>
   </div>
   <div class="stage rise" style="--d:120ms">
     <svg class="steps" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="21" width="8" height="8" rx="2" fill="#6CC48B"/><rect x="11" y="21" width="8" height="8" rx="2" fill="#38A85F"/><rect x="11" y="11" width="8" height="8" rx="2" fill="#38A85F"/><rect x="21" y="21" width="8" height="8" rx="2" fill="#6FD493"/><rect x="21" y="11" width="8" height="8" rx="2" fill="#6FD493"/><clipPath id="dtop1"><rect x="21" y="1" width="8" height="8" rx="2"/></clipPath><g clip-path="url(#dtop1)"><rect x="21" y="1" width="1.7" height="8" fill="#A48BF0"/><rect x="22.6" y="1" width="1.7" height="8" fill="#4FC1B4"/><rect x="24.2" y="1" width="1.7" height="8" fill="#7BA7E8"/><rect x="25.8" y="1" width="1.7" height="8" fill="#F2B24C"/><rect x="27.4" y="1" width="1.6" height="8" fill="#FF7A50"/></g></svg>
@@ -288,7 +289,7 @@ footer{padding:0 0 48px}
 
 <section id="apps" class="wrap" aria-labelledby="apps-h">
   <h2 id="apps-h" class="rise">분야마다 앱이 하나씩</h2>
-  <p class="sub rise">준비하는 면접에 맞는 앱 하나를 골라 시작하세요. 다섯 앱 모두 같은 방식으로 공부해요.</p>
+  <p class="sub rise">준비하는 면접에 맞는 앱 하나를 골라 시작하세요. 여섯 앱 모두 같은 방식으로 공부해요.</p>
   <ul class="apps">
     <li class="rise"><article class="app" data-k="py">
       <img class="tile" src="/assets/develup/icon-py.png" alt="" width="64" height="64">
@@ -330,6 +331,14 @@ footer{padding:0 0 48px}
       <div class="row"><a class="btn sm" href="https://apps.apple.com/kr/app/id6839961903">App Store에서 받기</a><a class="btn sm ghost" href="/develup/ios/">자세히 보기</a></div>
       <img class="thumb" src="/assets/develup/swift-home.jpg" width="506" height="1100" alt="DevelUp 모바일 앱 화면" loading="lazy">
     </article></li>
+    <li class="rise"><article class="app" data-k="cs">
+      <img class="tile" src="/assets/develup/icon-cs.png" alt="" width="64" height="64">
+      <div><h3>DevelUp 기본</h3><p class="store">App Store 이름 「DevelUp 기본: CS 딥다이브」</p>
+        <p class="what">컴퓨터 구조, 운영체제, 네트워크, DB, 자료구조부터 시스템 설계까지. 언어와 상관없는 CS 기초</p>
+        <p class="nums">36개 주제 · 개념 카드 874장 · 문제 2,309개</p></div>
+      <div class="row"><a class="btn sm" href="https://apps.apple.com/kr/app/id6844862041">App Store에서 받기</a><a class="btn sm ghost" href="/develup/cs/">자세히 보기</a></div>
+      <img class="thumb" src="/assets/develup/cs-home.jpg" width="506" height="1100" alt="DevelUp 기본 앱 화면" loading="lazy">
+    </article></li>
   </ul>
 </section>
 
@@ -347,7 +356,7 @@ footer{padding:0 0 48px}
       <h3>Android 앱<span class="tag">준비 중</span></h3>
       <p>지금은 iPhone 앱이에요. Android에서도 같은 공부를 할 수 있도록 준비하고 있어요.</p></li>
   </ul>
-  <p class="upd rise"><span><b>꾸준히 업데이트해요.</b> 공식 문서가 바뀌면 카드와 해설을 맞추고, 오류 신고는 확인한 뒤 다음 업데이트에 반영해요.</span><span>마지막 업데이트 2026-12-09</span></p>
+  <p class="upd rise"><span><b>꾸준히 업데이트해요.</b> 공식 문서가 바뀌면 카드와 해설을 맞추고, 오류 신고는 확인한 뒤 다음 업데이트에 반영해요.</span><span>마지막 업데이트 2026-12-10</span></p>
 </section>
 
 <section id="quiz" class="wrap" aria-labelledby="quiz-h">
@@ -408,7 +417,7 @@ console.log(b.n);</code></pre>
     <div class="faq">
       <details class="rise"><summary>프리미엄은 구독인가요?</summary><p>아니요. 한 번 구매하면 계속 쓰는 상품이고 자동 결제가 없어요.</p></details>
       <details class="rise"><summary>로그인이나 인터넷이 필요한가요?</summary><p>필요 없어요. 계정이 없고, 모든 콘텐츠가 앱 안에 있어 오프라인에서도 공부할 수 있어요. 광고와 사용 분석은 인터넷에 연결되어 있을 때만 동작해요.</p></details>
-      <details class="rise"><summary>어떤 앱부터 받으면 되나요?</summary><p>준비하는 면접 분야의 앱 하나로 시작하세요. Python 백엔드는 DevelUp 백엔드, LLM·AI 에이전트는 DevelUp LLM, Java·Spring은 DevelUp 서버, JavaScript·React는 DevelUp 프론트엔드, Swift·iOS는 DevelUp 모바일이에요.</p></details>
+      <details class="rise"><summary>어떤 앱부터 받으면 되나요?</summary><p>준비하는 면접 분야의 앱 하나로 시작하세요. Python 백엔드는 DevelUp 백엔드, LLM·AI 에이전트는 DevelUp LLM, Java·Spring은 DevelUp 서버, JavaScript·React는 DevelUp 프론트엔드, Swift·iOS는 DevelUp 모바일, 언어와 상관없는 CS 기초(운영체제·네트워크·DB·자료구조)는 DevelUp 기본이에요.</p></details>
       <details class="rise"><summary>기기를 바꾸면 학습 기록이 옮겨지나요?</summary><p>기록은 기기에만 저장돼요. 기기 백업(iCloud 백업 등)으로 새 기기를 복원하면 함께 옮겨지고, 새로 설치하면 처음부터 시작해요.</p></details>
       <details class="rise"><summary>AI가 코드를 써 주는데 기초를 꼭 공부해야 하나요?</summary><p>네. AI가 쓴 코드도 누군가는 읽고 맞는지 판단해야 해요. 경계값, 데이터 흐름, 메모리와 동시성 같은 기초를 알아야 그럴듯한 코드에서 틀린 줄을 찾을 수 있어요. DevelUp의 코드 읽기 문제와 개념 카드는 이 힘을 기르도록 만들었어요.</p></details>
       <details class="rise"><summary>앱은 계속 업데이트되나요?</summary><p>네. 카드와 문제를 계속 더하고 고쳐요. 공식 문서가 바뀌면 내용을 맞추고, 분야별 앱과 Android 앱도 차례로 늘려 갈 예정이에요.</p></details>
@@ -423,7 +432,7 @@ console.log(b.n);</code></pre>
   <div class="flinks"><a class="btn sm ghost" href="/develup/support.html">지원 · Support</a><a class="btn sm ghost" href="/develup/privacy.html">개인정보처리방침 · Privacy</a><a class="btn sm ghost" href="/develup/terms.html">이용약관 · Terms</a></div>
   <p class="big" aria-hidden="true">DevelUp<span>.</span></p>
   <p class="legal">DevelUp is a series of iPhone apps for developers preparing for interviews and day-to-day work, one app per field. Study offline with no account; free versions show ads and a one-time Premium purchase removes them. More fields and an Android version are on the way, and existing apps keep getting updated.</p>
-  <p class="legal">Swift는 Apple Inc.의, Python®은 Python Software Foundation의, Java와 JavaScript는 Oracle과 그 계열사의, Spring은 Broadcom과 그 계열사의, React는 Meta Platforms의, TypeScript는 Microsoft 그룹 회사의 상표이며, DevelUp은 이들과 제휴하거나 후원받지 않았어요. © AppBoong · 마지막 업데이트: 2026-12-09</p>
+  <p class="legal">Swift는 Apple Inc.의, Python®은 Python Software Foundation의, Java와 JavaScript는 Oracle과 그 계열사의, Spring은 Broadcom과 그 계열사의, React는 Meta Platforms의, TypeScript는 Microsoft 그룹 회사의, Linux는 Linus Torvalds의 상표이며, DevelUp은 이들과 제휴하거나 후원받지 않았어요. © AppBoong · 마지막 업데이트: 2026-12-10</p>
 </footer>
 
 <script>

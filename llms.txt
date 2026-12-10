@@ -1,6 +1,6 @@
 # AppBoong
 
-> AppBoong은 iPhone 앱을 만들고 App Store에서 운영해요(2026-12 기준 8개: PenTrip, ParkShot, 언더포켓, DevelUp 5종). 모든 앱은 계정 없이 써요. 대표 시리즈 DevelUp은 개발자가 면접과 실무를 하루 10분, 개념 카드와 문제로 준비하는 학습 앱이에요. 모든 DevelUp 앱은 로그인 없이 오프라인에서 쓰고, 무료로 시작하며, 프리미엄은 9,900원 1회 구매(구독 아님)예요.
+> AppBoong은 iPhone 앱을 만들고 App Store에서 운영해요(2026-12 기준 9개: PenTrip, ParkShot, 언더포켓, DevelUp 6종). 모든 앱은 계정 없이 써요. 대표 시리즈 DevelUp은 개발자가 면접과 실무를 하루 10분, 개념 카드와 문제로 준비하는 학습 앱이에요. 모든 DevelUp 앱은 로그인 없이 오프라인에서 쓰고, 무료로 시작하며, 프리미엄은 9,900원 1회 구매(구독 아님)예요.
 
 ## DevelUp 시리즈
 
@@ -11,6 +11,7 @@
 - [DevelUp 코테](https://appboong.github.io/develup/codingtest/): 코딩테스트 알고리즘 학습. App Store 이름 "DevelUp 코테: 알고리즘 딥다이브", 출시 예정, 패턴 23개·개념 카드 358장·문항 1,615개, 코드 언어 7개(Swift·Python·Java·JavaScript·C·C#·Kotlin).
 - [DevelUp 서버](https://appboong.github.io/develup/server/): Java·Spring 백엔드 개발자 면접·실무 학습. App Store 이름 "DevelUp 서버: Java 딥다이브", 2026-12-06 출시, [App Store](https://apps.apple.com/kr/app/id6842347266), 화면 20개 언어(카드와 문제는 한국어·영어), 28개 주제(Java 언어·JVM·동시성·Spring·JPA·트랜잭션·캐시·Kafka·장애 격리·배치·설계·테스트·운영)·개념 카드 719장·문제 1,504개.
 - [DevelUp 프론트엔드](https://appboong.github.io/develup/frontend/): JavaScript·React 프론트엔드 개발자 면접·실무 학습. App Store 이름 "DevelUp 프론트엔드: JS 딥다이브"(영어 "DevelUp Frontend: JS Deep Dive"), 2026-12-04 출시, [App Store](https://apps.apple.com/kr/app/id6842736523), 화면 20개 언어(카드와 문제는 한국어·영어), 28개 주제(JavaScript 언어·이벤트 루프·HTML·CSS·브라우저·웹 보안·React·TypeScript 기초·테스트·빌드·성능·운영)·개념 카드 718장·문제 1,980개.
+- [DevelUp 기본](https://appboong.github.io/develup/cs/): 언어와 상관없는 CS 기초(컴퓨터 구조·운영체제·네트워크·데이터베이스·자료구조와 알고리즘·소프트웨어 설계·보안과 분산 시스템) 개발자 면접·실무 학습. App Store 이름 "DevelUp 기본: CS 딥다이브", 2026-12-10 출시, 1.0.0, [App Store](https://apps.apple.com/kr/app/id6844862041), 화면 20개 언어(카드와 문제는 한국어·영어), 36개 주제·개념 카드 874장·문제 2,309개, 예시는 의사코드·SQL·셸 명령, iOS 18.0 이상.
 - [DevelUp LLM](https://appboong.github.io/develup/llm/): LLM·AI 에이전트 개발 면접·실무 학습. App Store 이름 "DevelUp LLM: AI 딥다이브"(영어 "DevelUp LLM: AI Deep Dive", 이전 가칭 DevelUp AI). 2026-12-01 출시, 1.0.0, 화면 20개 언어(카드와 문제는 한국어·영어), 23개 주제·개념 카드 587장·문제 1,629개, 단계는 입문·기본(무료)·실무(프리미엄), 광고는 1.0.1부터, iOS 18.0 이상. [App Store](https://apps.apple.com/kr/app/id6841515546)
 
 ## 공통 사실
