@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevelUp: developer interview prep on iPhone</title>
+<meta name="description" content="Short lessons and questions for developer interviews, ten minutes a day. JavaScript and React, LLMs, Java and Spring, Swift, CS basics. Free to start, works offline, no account.">
+<link rel="canonical" href="https://appboong.github.io/develup/en/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F6F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1012" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DevelUp: developer interview prep on iPhone">
+<meta property="og:description" content="Short lessons and questions for developer interviews, ten minutes a day. JavaScript and React, LLMs, Java and Spring, Swift, CS basics. Free to start, works offline, no account.">
+<meta property="og:url" content="https://appboong.github.io/develup/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://appboong.github.io/develup/en/img/js-quiz.jpg">
+<link rel="icon" href="/assets/develup-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/develup/en/style.css">
+<link rel="alternate" hreflang="en" href="https://appboong.github.io/develup/en/">
+<link rel="alternate" hreflang="ko" href="https://appboong.github.io/develup/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MobileApplication",
+   "name": "DevelUp Frontend: JS Deep Dive",
+   "operatingSystem": "iOS 18.0 or later",
+   "applicationCategory": "EducationalApplication",
+   "inLanguage": "en",
+   "url": "https://appboong.github.io/develup/en/",
+   "installUrl": "https://apps.apple.com/app/id6842736523",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "author": {
+    "@type": "Organization",
+    "name": "AppBoong",
+    "url": "https://appboong.github.io/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is it free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, to start. The Fundamentals and Practice lessons and questions are free. After your daily goal, a gauge that refills over time limits how many more you can solve, and you can watch an ad to fill it. Free users also see a banner ad."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Premium a subscription?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. You buy it once. It removes the ads and the gauge, and adds the Advanced lessons, unlimited mock exams and the full weak-spot analysis. The App Store shows the price in your currency."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What language are the questions in?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "English. The menus follow your iPhone language, including Japanese, Traditional Chinese and Portuguese, but the lessons and questions stay in English. On a Korean iPhone everything is in Korean."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there an Android app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not yet. The app needs an iPhone with iOS 18 or later. The 10-question quiz works in any browser."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need an account or a connection?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Neither. All the lessons and questions are inside the app, and your study history stays on your device."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which versions does DevelUp Frontend cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ECMAScript 2025, React 19, TypeScript 5.x and Node.js 24. Where behavior depends on the version, the lesson says which one."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/develup/en/" data-keep aria-label="DevelUp home"><svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" fill="#111418"/><g transform="translate(225 225) scale(19.1333)"><rect x="1" y="21" width="8" height="8" rx="2" fill="#6CC48B"/><rect x="11" y="21" width="8" height="8" rx="2" fill="#38A85F"/><rect x="11" y="11" width="8" height="8" rx="2" fill="#38A85F"/><rect x="21" y="21" width="8" height="8" rx="2" fill="#6FD493"/><rect x="21" y="11" width="8" height="8" rx="2" fill="#6FD493"/><clipPath id="dtop0"><rect x="21" y="1" width="8" height="8" rx="2"/></clipPath><g clip-path="url(#dtop0)"><rect x="21" y="1" width="1.7" height="8" fill="#A48BF0"/><rect x="22.6" y="1" width="1.7" height="8" fill="#4FC1B4"/><rect x="24.2" y="1" width="1.7" height="8" fill="#7BA7E8"/><rect x="25.8" y="1" width="1.7" height="8" fill="#F2B24C"/><rect x="27.4" y="1" width="1.6" height="8" fill="#FF7A50"/></g></g></svg>DevelUp</a>
+  <nav aria-label="On this page"><a href="#try">Try a question</a><a href="#apps">Apps</a><a href="#price">Price</a><a href="#faq">FAQ</a></nav>
+  <a class="btn sm" href="#apps">Get an app</a>
+</header>
+<main>
+<div class="wrap hero">
+  <div>
+    <h1>Read the code.<br>Predict the output.</h1>
+    <p class="lead">DevelUp is an iPhone app for developer interviews. Read a short lesson, answer a few questions, and stop after ten minutes.</p>
+    <div class="acts"><a class="btn accent" href="/develup/en/js-quiz/" data-keep>Try 10 JavaScript questions</a><a class="btn ghost" href="https://apps.apple.com/app/id6842736523">Get DevelUp Frontend</a></div>
+    <p class="note">The quiz runs in your browser. No sign-up.</p>
+  </div>
+  <div class="stage"><svg class="steps" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="21" width="8" height="8" rx="2" fill="#6CC48B"/><rect x="11" y="21" width="8" height="8" rx="2" fill="#38A85F"/><rect x="11" y="11" width="8" height="8" rx="2" fill="#38A85F"/><rect x="21" y="21" width="8" height="8" rx="2" fill="#6FD493"/><rect x="21" y="11" width="8" height="8" rx="2" fill="#6FD493"/><clipPath id="dtop1"><rect x="21" y="1" width="8" height="8" rx="2"/></clipPath><g clip-path="url(#dtop1)"><rect x="21" y="1" width="1.7" height="8" fill="#A48BF0"/><rect x="22.6" y="1" width="1.7" height="8" fill="#4FC1B4"/><rect x="24.2" y="1" width="1.7" height="8" fill="#7BA7E8"/><rect x="25.8" y="1" width="1.7" height="8" fill="#F2B24C"/><rect x="27.4" y="1" width="1.6" height="8" fill="#FF7A50"/></g></svg><img class="shot" src="img/js-home.jpg" width="600" height="1299" alt="DevelUp Frontend home screen: today's questions, the question of the day and the days studied this week" fetchpriority="high"></div>
+</div>
+
+<section id="try" class="wrap" aria-labelledby="try-h">
+  <h2 id="try-h">Here is one from the app</h2>
+  <p class="sub">Pick an answer and the explanation opens, as it does on the phone.</p>
+  <div class="two">
+    <div class="qbox" id="sample">
+      <p class="qmeta">JavaScript · Types</p>
+      <h3>What does this print?</h3>
+<pre tabindex="0" aria-label="Code"><code>console.log(<span class="kw">typeof</span> <span class="kw">null</span>);
+console.log(<span class="kw">typeof</span> []);
+console.log(<span class="kw">typeof</span> <span class="kw">class</span> {});</code></pre>
+      <div class="opts" role="group" aria-label="Answers">
+        <button class="opt" type="button" data-ok="0"><b>A</b><span><code>null, array, function</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>B</b><span><code>object, array, object</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>C</b><span><code>null, object, object</code></span></button>
+        <button class="opt" type="button" data-ok="1"><b>D</b><span><code>object, object, function</code></span></button>
+      </div>
+      <details class="why"><summary>Show the answer</summary>
+        <p class="verdict" aria-live="polite">Answer: D</p>
+        <p><code>typeof null</code> is <code>"object"</code>, a bug from the first version of JavaScript that is now part of the spec. Arrays are objects too, and a class is a function. Use <code>Array.isArray()</code> to check for an array.</p>
+      </details>
+      <a class="btn more" href="/develup/en/js-quiz/" data-keep>Try 10 more</a>
+    </div>
+    <img class="phone" src="img/js-quiz.jpg" width="600" height="1299" alt="The same question in the app, answered correctly, with the explanation below it" loading="lazy">
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="how-h">
+  <div class="two flip">
+    <img class="phone" src="img/js-card.jpg" width="600" height="1299" alt="A lesson card in DevelUp Frontend with a short explanation and a diagram" loading="lazy">
+    <div>
+      <h2 id="how-h">Read, answer, see it again later</h2>
+      <ol class="how">
+        <li><h3>Read one concept</h3><p>Each card covers one idea with a short explanation, code and often a diagram.</p></li>
+        <li><h3>Check that you got it</h3><p>Answer multiple choice, true or false, and ordering questions. The explanation opens right away.</p></li>
+        <li><h3>Meet your mistakes again</h3><p>Questions you miss come back on a spaced schedule. Mock exams show which topics are weak.</p></li>
+      </ol>
+      <p class="facts">DevelUp Frontend has 28 topics, 718 lesson cards and 1,980 questions, written from the official docs and standards.</p>
+    </div>
+  </div>
+</section>
+
+<section id="apps" class="wrap" aria-labelledby="apps-h">
+  <h2 id="apps-h">Pick the app for your interview</h2>
+  <p class="sub">Each field has its own app. They all work the same way.</p>
+  <ul class="apps">
+    <li class="app" data-k="js"><img src="/assets/develup/icon-js.png" alt="" width="64" height="64">
+      <div><h3>DevelUp Frontend</h3><p>JavaScript, the browser, React, TypeScript basics, performance</p></div>
+      <a class="btn sm" href="https://apps.apple.com/app/id6842736523" aria-label="DevelUp Frontend on the App Store">App Store</a></li>
+    <li class="app" data-k="llm"><img src="/assets/develup/icon-llm.png" alt="" width="64" height="64">
+      <div><h3>DevelUp AI</h3><p>LLM APIs, tool calling, RAG, MCP, evaluation, security</p></div>
+      <a class="btn sm ghost" href="https://apps.apple.com/app/id6841515546" aria-label="DevelUp AI on the App Store">App Store</a></li>
+    <li class="app" data-k="java"><img src="/assets/develup/icon-java.png" alt="" width="64" height="64">
+      <div><h3>DevelUp Server</h3><p>Java, the JVM, Spring, JPA, transactions</p></div>
+      <a class="btn sm ghost" href="https://apps.apple.com/app/id6842347266" aria-label="DevelUp Server on the App Store">App Store</a></li>
+    <li class="app" data-k="swift"><img src="/assets/develup/icon-swift.png" alt="" width="64" height="64">
+      <div><h3>DevelUp Mobile</h3><p>Swift, concurrency, SwiftUI, UIKit, app architecture</p></div>
+      <a class="btn sm ghost" href="https://apps.apple.com/app/id6839961903" aria-label="DevelUp Mobile on the App Store">App Store</a></li>
+    <li class="app" data-k="cs"><img src="/assets/develup/icon-cs.png" alt="" width="64" height="64">
+      <div><h3>DevelUp Basics</h3><p>Computer science for any language: operating systems, networking, databases, data structures</p></div>
+      <a class="btn sm ghost" href="https://apps.apple.com/app/id6844862041" aria-label="DevelUp Basics on the App Store">App Store</a></li>
+  </ul>
+</section>
+
+<section id="price" class="wrap" aria-labelledby="price-h">
+  <div class="field">
+    <h2 id="price-h">Start free. Pay once if you want more.</h2>
+    <div class="plans">
+      <div><h3>Free</h3><ul><li>Every Fundamentals and Practice lesson and question</li><li>One preview card per Advanced topic</li><li>A 10-question mock exam each week</li><li>Banner ad, and a gauge after your daily goal</li></ul></div>
+      <div><h3>Premium, one-time purchase</h3><ul><li>All Advanced lessons and questions</li><li>Unlimited questions and mock exams</li><li>Full weak-spot analysis</li><li>No ads and no gauge</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="wrap" aria-labelledby="faq-h">
+  <h2 id="faq-h">Questions people ask</h2>
+  <div class="faq">
+      <details><summary>Is it free?</summary><p>Yes, to start. The Fundamentals and Practice lessons and questions are free. After your daily goal, a gauge that refills over time limits how many more you can solve, and you can watch an ad to fill it. Free users also see a banner ad.</p></details>
+      <details><summary>Is Premium a subscription?</summary><p>No. You buy it once. It removes the ads and the gauge, and adds the Advanced lessons, unlimited mock exams and the full weak-spot analysis. The App Store shows the price in your currency.</p></details>
+      <details><summary>What language are the questions in?</summary><p>English. The menus follow your iPhone language, including Japanese, Traditional Chinese and Portuguese, but the lessons and questions stay in English. On a Korean iPhone everything is in Korean.</p></details>
+      <details><summary>Is there an Android app?</summary><p>Not yet. The app needs an iPhone with iOS 18 or later. The <a href="/develup/en/js-quiz/" data-keep>10-question quiz</a> works in any browser.</p></details>
+      <details><summary>Do I need an account or a connection?</summary><p>Neither. All the lessons and questions are inside the app, and your study history stays on your device.</p></details>
+      <details><summary>Which versions does DevelUp Frontend cover?</summary><p>ECMAScript 2025, React 19, TypeScript 5.x and Node.js 24. Where behavior depends on the version, the lesson says which one.</p></details>
+  </div>
+  <p class="sub after">Anything else? See the <a href="/develup/support.html">support page</a>.</p>
+</section>
+</main>
+<footer class="wrap">
+  <div class="flinks"><a class="btn sm ghost" href="/develup/support.html">Support</a><a class="btn sm ghost" href="/develup/privacy.html">Privacy</a><a class="btn sm ghost" href="/develup/terms.html">Terms</a><a class="btn sm ghost" href="/develup/" lang="ko" hreflang="ko">한국어</a></div>
+  <p class="legal">JavaScript is a trademark of Oracle and its affiliates. React is a trademark of Meta Platforms. DevelUp is not affiliated with or sponsored by these companies. © AppBoong</p>
+</footer>
+<script>
+(function(){
+  var box=document.getElementById('sample'),d=box.querySelector('.why'),done=false;
+  d.hidden=true;
+  box.querySelectorAll('.opt').forEach(function(b){b.addEventListener('click',function(){
+    if(done)return;done=true;
+    var ok=b.dataset.ok==='1',right=box.querySelector('.opt[data-ok="1"]');
+    box.querySelectorAll('.opt').forEach(function(o){o.disabled=true});
+    right.classList.add('right');if(!ok)b.classList.add('wrong');
+    d.hidden=false;d.open=true;d.classList.add(ok?'ok':'no');
+    d.querySelector('.verdict').textContent=ok?'Correct':'Not quite. The answer is '+right.querySelector('b').textContent+'.';
+  })});
+})();
+</script>
+<script>
+(function(){
+  var PT="";
+  var m=/[?&]from=([a-z0-9-]{1,30})(?:&|$)/.exec(location.search), from=m&&m[1];
+  document.querySelectorAll('a[href*="apps.apple.com/app/id"]').forEach(function(a){
+    if(PT)a.href+='?pt='+PT+'&ct='+(from||'web-en')+'&mt=8';
+  });
+  if(from)document.querySelectorAll('a[data-keep]').forEach(function(a){
+    var p=a.getAttribute('href').split('#');a.href=p[0]+'?from='+from+(p[1]?'#'+p[1]:'');
+  });
+})();
+</script>
+</body></html>

@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JavaScript output quiz: 10 snippets, what do they print?</title>
+<meta name="description" content="Ten short JavaScript snippets. Pick the output, then read why. Closures, prototypes, the event loop and promises. Free, no sign-up.">
+<link rel="canonical" href="https://appboong.github.io/develup/en/js-quiz/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F6F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1012" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="JavaScript output quiz: 10 snippets, what do they print?">
+<meta property="og:description" content="Ten short JavaScript snippets. Pick the output, then read why. Closures, prototypes, the event loop and promises. Free, no sign-up.">
+<meta property="og:url" content="https://appboong.github.io/develup/en/js-quiz/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://appboong.github.io/develup/en/img/js-quiz.jpg">
+<link rel="icon" href="/assets/develup-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/develup/en/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="quizpage">
+<header class="wrap bar">
+  <a class="brand" href="/develup/en/" data-keep aria-label="DevelUp home"><svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" fill="#111418"/><g transform="translate(225 225) scale(19.1333)"><rect x="1" y="21" width="8" height="8" rx="2" fill="#6CC48B"/><rect x="11" y="21" width="8" height="8" rx="2" fill="#38A85F"/><rect x="11" y="11" width="8" height="8" rx="2" fill="#38A85F"/><rect x="21" y="21" width="8" height="8" rx="2" fill="#6FD493"/><rect x="21" y="11" width="8" height="8" rx="2" fill="#6FD493"/><clipPath id="dtop0"><rect x="21" y="1" width="8" height="8" rx="2"/></clipPath><g clip-path="url(#dtop0)"><rect x="21" y="1" width="1.7" height="8" fill="#A48BF0"/><rect x="22.6" y="1" width="1.7" height="8" fill="#4FC1B4"/><rect x="24.2" y="1" width="1.7" height="8" fill="#7BA7E8"/><rect x="25.8" y="1" width="1.7" height="8" fill="#F2B24C"/><rect x="27.4" y="1" width="1.6" height="8" fill="#FF7A50"/></g></g></svg>DevelUp</a>
+  <a class="btn sm ghost" href="/develup/en/" data-keep>About the app</a>
+</header>
+<main class="wrap narrow">
+  <div class="intro">
+    <h1>What does this JavaScript print?</h1>
+    <p>Ten short snippets. Pick the output, then see why. No sign-up.</p>
+  </div>
+  <ol class="track" id="track" aria-hidden="true" hidden><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ol>
+  <div id="quiz">
+    <section class="q" id="q1" data-missed="Adding numbers and strings" aria-labelledby="q1-h">
+      <p class="qmeta">1 of 10 · Types</p>
+      <h2 id="q1-h" tabindex="-1">What does this print?</h2>
+<pre tabindex="0" aria-label="Code for question 1"><code>console.log(1 + 2 + <span class="st">"px"</span>);
+console.log(<span class="st">"px"</span> + 1 + 2);</code></pre>
+      <div class="opts" role="group" aria-label="Answers for question 1">
+        <button class="opt" type="button" data-ok="0"><b>A</b><span><code>12px, px12</code></span></button>
+        <button class="opt" type="button" data-ok="1"><b>B</b><span><code>3px, px12</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>C</b><span><code>3px, px3</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>D</b><span><code>12px, px3</code></span></button>
+      </div>
+      <details class="why"><summary>Show the answer</summary>
+        <p class="verdict" aria-live="polite">Answer: B</p>
+        <p><code>+</code> runs left to right. In the first line <code>1 + 2</code> is still number addition, so you get <code>3</code>, then <code>"3px"</code>. In the second line the string comes first, so <code>"px" + 1</code> is already <code>"px1"</code> and the <code>2</code> is joined to it.</p>
+        <p class="doc"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Addition" target="_blank" rel="noopener">MDN: Addition (+)</a></p>
+      </details>
+      <button class="btn next" type="button" hidden>Next question</button>
+    </section>
+    <section class="q" id="q2" data-missed="sort changes the original array" aria-labelledby="q2-h">
+      <p class="qmeta">2 of 10 · Arrays</p>
+      <h2 id="q2-h" tabindex="-1">What does this print?</h2>
+<pre tabindex="0" aria-label="Code for question 2"><code><span class="kw">const</span> a = [3, 1, 2];
+<span class="kw">const</span> s = a.sort();
+console.log(s === a, a[0]);</code></pre>
+      <div class="opts" role="group" aria-label="Answers for question 2">
+        <button class="opt" type="button" data-ok="0"><b>A</b><span><code>false 3</code></span></button>
+        <button class="opt" type="button" data-ok="1"><b>B</b><span><code>true 1</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>C</b><span><code>true 3</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>D</b><span><code>false 1</code></span></button>
+      </div>
+      <details class="why"><summary>Show the answer</summary>
+        <p class="verdict" aria-live="polite">Answer: B</p>
+        <p><code>sort</code> sorts the array in place and returns that same array. <code>s</code> and <code>a</code> are one array, so <code>s === a</code> is <code>true</code> and <code>a[0]</code> is now <code>1</code>. Use <code>toSorted</code> when you want to keep the original.</p>
+        <p class="doc"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort" target="_blank" rel="noopener">MDN: Array.prototype.sort()</a></p>
+      </details>
+      <button class="btn next" type="button" hidden>Next question</button>
+    </section>
+    <section class="q" id="q3" data-missed="Copied value or live getter" aria-labelledby="q3-h">
+      <p class="qmeta">3 of 10 · Closures</p>
+      <h2 id="q3-h" tabindex="-1">What does this print?</h2>
+<pre tabindex="0" aria-label="Code for question 3"><code><span class="kw">const</span> make = () =&gt; {
+  <span class="kw">let</span> n = 0;
+  <span class="kw">return</span> { n, add: () =&gt; { n++; },
+    <span class="kw">get</span> live() { <span class="kw">return</span> n; } };
+};
+<span class="kw">const</span> box = make();
+box.add();
+console.log(box.live);
+console.log(box.n);</code></pre>
+      <div class="opts" role="group" aria-label="Answers for question 3">
+        <button class="opt" type="button" data-ok="1"><b>A</b><span><code>1, 0</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>B</b><span><code>0, 0</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>C</b><span><code>0, 1</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>D</b><span><code>1, 1</code></span></button>
+      </div>
+      <details class="why"><summary>Show the answer</summary>
+        <p class="verdict" aria-live="polite">Answer: A</p>
+        <p><code>{ n }</code> copies the value of <code>n</code> when the object is created, so <code>box.n</code> stays <code>0</code>. <code>live</code> is a getter. It reads the variable every time you access it, so it sees the <code>1</code>.</p>
+        <p class="doc"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures" target="_blank" rel="noopener">MDN: Closures</a></p>
+      </details>
+      <button class="btn next" type="button" hidden>Next question</button>
+    </section>
+    <section class="q" id="q4" data-missed="Objects as object keys" aria-labelledby="q4-h">
+      <p class="qmeta">4 of 10 · Objects and prototypes</p>
+      <h2 id="q4-h" tabindex="-1">What does this print?</h2>
+<pre tabindex="0" aria-label="Code for question 4"><code><span class="kw">const</span> o = {};
+<span class="kw">const</span> a = { id: 1 };
+<span class="kw">const</span> b = { id: 2 };
+o[a] = 1;
+o[b] = 2;
+console.log(o[a], Object.keys(o).length);</code></pre>
+      <div class="opts" role="group" aria-label="Answers for question 4">
+        <button class="opt" type="button" data-ok="0"><b>A</b><span><code>1 1</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>B</b><span><code>1 2</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>C</b><span><code>2 2</code></span></button>
+        <button class="opt" type="button" data-ok="1"><b>D</b><span><code>2 1</code></span></button>
+      </div>
+      <details class="why"><summary>Show the answer</summary>
+        <p class="verdict" aria-live="polite">Answer: D</p>
+        <p>Plain object keys are strings or symbols. Both <code>a</code> and <code>b</code> turn into the string <code>"[object Object]"</code>, so the second write replaces the first. One key is left, with the value <code>2</code>. A <code>Map</code> would keep them apart.</p>
+        <p class="doc"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Property_accessors" target="_blank" rel="noopener">MDN: Property accessors</a></p>
+      </details>
+      <button class="btn next" type="button" hidden>Next question</button>
+    </section>
+    <section class="q" id="q5" data-missed="A global regex remembers its position" aria-labelledby="q5-h">
+      <p class="qmeta">5 of 10 · Types</p>
+      <h2 id="q5-h" tabindex="-1">What does this print?</h2>
+<pre tabindex="0" aria-label="Code for question 5"><code><span class="kw">const</span> re = <span class="st">/\d+/g</span>;
+console.log(re.test(<span class="st">"12"</span>));
+console.log(re.test(<span class="st">"12"</span>));
+console.log(re.test(<span class="st">"12"</span>));</code></pre>
+      <div class="opts" role="group" aria-label="Answers for question 5">
+        <button class="opt" type="button" data-ok="0"><b>A</b><span><code>true, false, false</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>B</b><span><code>false, true, false</code></span></button>
+        <button class="opt" type="button" data-ok="1"><b>C</b><span><code>true, false, true</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>D</b><span><code>true, true, true</code></span></button>
+      </div>
+      <details class="why"><summary>Show the answer</summary>
+        <p class="verdict" aria-live="polite">Answer: C</p>
+        <p>A regex with the <code>g</code> flag remembers where it stopped in <code>lastIndex</code>. The first <code>test</code> matches and moves it to 2. The second starts at 2, finds nothing, and resets it to 0. The third matches again.</p>
+        <p class="doc"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/lastIndex" target="_blank" rel="noopener">MDN: RegExp: lastIndex</a></p>
+      </details>
+      <button class="btn next" type="button" hidden>Next question</button>
+    </section>
+    <section class="q" id="q6" data-missed="arguments inside an arrow function" aria-labelledby="q6-h">
+      <p class="qmeta">6 of 10 · Functions</p>
+      <h2 id="q6-h" tabindex="-1">What does this print?</h2>
+<pre tabindex="0" aria-label="Code for question 6"><code><span class="kw">function</span> outer() {
+  <span class="kw">const</span> inner = () =&gt; arguments[0];
+  <span class="kw">return</span> inner(1);
+}
+console.log(outer(7));</code></pre>
+      <div class="opts" role="group" aria-label="Answers for question 6">
+        <button class="opt" type="button" data-ok="0"><b>A</b><span><code>1</code></span></button>
+        <button class="opt" type="button" data-ok="1"><b>B</b><span><code>7</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>C</b><span><code>undefined</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>D</b><span>It throws <code>ReferenceError</code></span></button>
+      </div>
+      <details class="why"><summary>Show the answer</summary>
+        <p class="verdict" aria-live="polite">Answer: B</p>
+        <p>Arrow functions have no <code>arguments</code> of their own. Inside <code>inner</code>, <code>arguments</code> belongs to <code>outer</code>, which was called with <code>7</code>. The <code>1</code> passed to the arrow is never read.</p>
+        <p class="doc"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions" target="_blank" rel="noopener">MDN: Arrow function expressions</a></p>
+      </details>
+      <button class="btn next" type="button" hidden>Next question</button>
+    </section>
+    <section class="q" id="q7" data-missed="Writing to a prototype property" aria-labelledby="q7-h">
+      <p class="qmeta">7 of 10 · Objects and prototypes</p>
+      <h2 id="q7-h" tabindex="-1">What does this print?</h2>
+<pre tabindex="0" aria-label="Code for question 7"><code><span class="kw">const</span> base = { n: 0, list: [] };
+<span class="kw">const</span> a = Object.create(base);
+<span class="kw">const</span> b = Object.create(base);
+a.n += 1;
+a.list.push(<span class="st">'water'</span>);
+console.log(a.n, b.n, b.list.length);</code></pre>
+      <div class="opts" role="group" aria-label="Answers for question 7">
+        <button class="opt" type="button" data-ok="0"><b>A</b><span><code>1 1 1</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>B</b><span><code>1 0 0</code></span></button>
+        <button class="opt" type="button" data-ok="1"><b>C</b><span><code>1 0 1</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>D</b><span><code>0 0 1</code></span></button>
+      </div>
+      <details class="why"><summary>Show the answer</summary>
+        <p class="verdict" aria-live="polite">Answer: C</p>
+        <p><code>a.n += 1</code> reads <code>0</code> from the prototype but writes a new <code>n</code> on <code>a</code>, so <code>b.n</code> is still <code>0</code>. <code>a.list.push()</code> writes nothing to <code>a</code>. It changes the one array that <code>a</code> and <code>b</code> share, so <code>b.list.length</code> is <code>1</code>.</p>
+        <p class="doc"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain" target="_blank" rel="noopener">MDN: Inheritance and the prototype chain</a></p>
+      </details>
+      <button class="btn next" type="button" hidden>Next question</button>
+    </section>
+    <section class="q" id="q8" data-missed="forEach with an async callback" aria-labelledby="q8-h">
+      <p class="qmeta">8 of 10 · Event loop</p>
+      <h2 id="q8-h" tabindex="-1">In what order does this print?</h2>
+<pre tabindex="0" aria-label="Code for question 8"><code><span class="kw">const</span> ids = [1, 2];
+<span class="kw">async</span> <span class="kw">function</span> load() {
+  ids.forEach(<span class="kw">async</span> (id) =&gt; {
+    <span class="kw">await</span> <span class="kw">null</span>;
+    console.log(<span class="st">'book '</span> + id);
+  });
+  console.log(<span class="st">'done'</span>);
+}
+load();</code></pre>
+      <div class="opts" role="group" aria-label="Answers for question 8">
+        <button class="opt" type="button" data-ok="0"><b>A</b><span><code>book 1, book 2, done</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>B</b><span><code>book 1, done, book 2</code></span></button>
+        <button class="opt" type="button" data-ok="1"><b>C</b><span><code>done, book 1, book 2</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>D</b><span><code>done, book 2, book 1</code></span></button>
+      </div>
+      <details class="why"><summary>Show the answer</summary>
+        <p class="verdict" aria-live="polite">Answer: C</p>
+        <p><code>forEach</code> ignores the promises its callback returns. Both callbacks pause at <code>await</code>, so <code>done</code> prints first, and then they resume in order. A <code>for...of</code> loop with <code>await</code> inside would print <code>done</code> last.</p>
+        <p class="doc"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach" target="_blank" rel="noopener">MDN: Array.prototype.forEach()</a></p>
+      </details>
+      <button class="btn next" type="button" hidden>Next question</button>
+    </section>
+    <section class="q" id="q9" data-missed="Microtasks between timers" aria-labelledby="q9-h">
+      <p class="qmeta">9 of 10 · Event loop</p>
+      <h2 id="q9-h" tabindex="-1">In what order does this print?</h2>
+<pre tabindex="0" aria-label="Code for question 9"><code>setTimeout(() =&gt; {
+  console.log(<span class="st">'A'</span>);
+  queueMicrotask(() =&gt; console.log(<span class="st">'C'</span>));
+}, 0);
+setTimeout(() =&gt; {
+  console.log(<span class="st">'B'</span>);
+  queueMicrotask(() =&gt; console.log(<span class="st">'D'</span>));
+}, 0);
+console.log(<span class="st">'E'</span>);</code></pre>
+      <div class="opts" role="group" aria-label="Answers for question 9">
+        <button class="opt" type="button" data-ok="0"><b>A</b><span><code>E, A, B, C, D</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>B</b><span><code>E, C, A, B, D</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>C</b><span><code>A, C, E, B, D</code></span></button>
+        <button class="opt" type="button" data-ok="1"><b>D</b><span><code>E, A, C, B, D</code></span></button>
+      </div>
+      <details class="why"><summary>Show the answer</summary>
+        <p class="verdict" aria-live="polite">Answer: D</p>
+        <p><code>E</code> is synchronous, so it comes first. Then the first timer prints <code>A</code> and queues a microtask. Microtasks are drained before the next timer runs, so <code>C</code> comes before <code>B</code>.</p>
+        <p class="doc"><a href="https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide" target="_blank" rel="noopener">MDN: Using microtasks in JavaScript</a></p>
+      </details>
+      <button class="btn next" type="button" hidden>Next question</button>
+    </section>
+    <section class="q" id="q10" data-missed="return without await in try" aria-labelledby="q10-h">
+      <p class="qmeta">10 of 10 · Promises</p>
+      <h2 id="q10-h" tabindex="-1">What does this print?</h2>
+<pre tabindex="0" aria-label="Code for question 10"><code><span class="kw">const</span> task = <span class="kw">async</span> () =&gt; {
+  console.log(<span class="st">'try'</span>);
+  <span class="kw">throw</span> <span class="st">'X'</span>;
+};
+<span class="kw">async</span> <span class="kw">function</span> retry() {
+  <span class="kw">for</span> (<span class="kw">let</span> n = 0; n &lt; 3; n += 1) {
+    <span class="kw">try</span> { <span class="kw">return</span> task(); } <span class="kw">catch</span> {}
+  }
+}
+retry()
+  .<span class="kw">catch</span>((e) =&gt; console.log(<span class="st">'end '</span> + e));</code></pre>
+      <div class="opts" role="group" aria-label="Answers for question 10">
+        <button class="opt" type="button" data-ok="0"><b>A</b><span><code>try, try, try, end X</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>B</b><span><code>try, try, end X</code></span></button>
+        <button class="opt" type="button" data-ok="0"><b>C</b><span><code>try, try, try</code></span></button>
+        <button class="opt" type="button" data-ok="1"><b>D</b><span><code>try, end X</code></span></button>
+      </div>
+      <details class="why"><summary>Show the answer</summary>
+        <p class="verdict" aria-live="polite">Answer: D</p>
+        <p><code>return task()</code> hands back the promise without waiting for it, so this <code>catch</code> never sees the rejection and the loop ends on the first try. <code>return await task()</code> would retry three times.</p>
+        <p class="doc"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function" target="_blank" rel="noopener">MDN: async function</a></p>
+      </details>
+      <button class="btn next" type="button" hidden>See my score</button>
+    </section>
+  </div>
+  <section class="result" id="result" aria-labelledby="score" hidden>
+    <p class="qmeta">Your score</p>
+    <h2 id="score" tabindex="-1"></h2>
+    <div id="missed"><p class="label">Worth another look</p><ul></ul></div>
+    <div class="acts"><button class="btn" type="button" id="copy">Copy my result</button><button class="btn ghost" type="button" id="again">Start over</button></div>
+    <p class="qmeta" id="copied" role="status"></p>
+  </section>
+  <aside class="appbox" aria-labelledby="app-h">
+    <img src="/assets/develup/icon-js.png" alt="" width="64" height="64">
+    <div><h2 id="app-h">These questions come from an app</h2>
+      <p>DevelUp Frontend has 1,980 of them, with short lessons on JavaScript, the browser, React and TypeScript basics. Free to start, works offline, no account. iPhone only, iOS 18 or later.</p>
+      <a class="btn accent" href="https://apps.apple.com/app/id6842736523">Get it on the App Store</a></div>
+  </aside>
+</main>
+<footer class="wrap">
+  <div class="flinks"><a class="btn sm ghost" href="/develup/support.html">Support</a><a class="btn sm ghost" href="/develup/privacy.html">Privacy</a><a class="btn sm ghost" href="/develup/terms.html">Terms</a><a class="btn sm ghost" href="/develup/" lang="ko" hreflang="ko">한국어</a></div>
+  <p class="legal">JavaScript is a trademark of Oracle and its affiliates. React is a trademark of Meta Platforms. DevelUp is not affiliated with or sponsored by these companies. © AppBoong</p>
+</footer>
+<script>
+(function(){
+  var qs=[].slice.call(document.querySelectorAll('.q')), marks=[].slice.call(document.querySelectorAll('#track li'));
+  var track=document.getElementById('track'), result=document.getElementById('result'), copied=document.getElementById('copied');
+  var got=[], now=0;
+  track.hidden=false;
+  function paint(){marks.forEach(function(m,i){m.className=got[i]===true?'ok':got[i]===false?'no':i===now?'now':''})}
+  function show(i,focus){
+    now=i;
+    qs.forEach(function(q,k){q.hidden=k!==i});
+    result.hidden=i<qs.length;
+    paint();
+    if(i===qs.length)score();
+    if(focus){var h=i<qs.length?qs[i].querySelector('h2'):document.getElementById('score');h.focus({preventScroll:true});track.scrollIntoView({block:'start'});}
+  }
+  function answer(q,i,b){
+    if(got[i]!==undefined)return;
+    var ok=b.dataset.ok==='1', d=q.querySelector('.why');
+    got[i]=ok;
+    q.querySelectorAll('.opt').forEach(function(o){o.disabled=true;if(o.dataset.ok==='1')o.classList.add('right')});
+    if(!ok)b.classList.add('wrong');
+    d.hidden=false;d.open=true;d.classList.add(ok?'ok':'no');
+    var right=q.querySelector('.opt[data-ok="1"] b').textContent;
+    q.querySelector('.verdict').textContent=ok?'Correct':'Not quite. The answer is '+right+'.';
+    q.querySelector('.next').hidden=false;
+    paint();
+  }
+  function score(){
+    var right=got.filter(Boolean).length, ul=document.querySelector('#missed ul');
+    document.getElementById('score').textContent=right+' out of '+qs.length;
+    ul.textContent='';
+    qs.forEach(function(q,i){
+      if(got[i])return;
+      var li=document.createElement('li'),a=document.createElement('button');
+      a.type='button';a.textContent=(i+1)+'. '+q.dataset.missed;
+      a.addEventListener('click',function(){show(i,true)});
+      li.appendChild(a);ul.appendChild(li);
+    });
+    document.getElementById('missed').hidden=right===qs.length;
+    copied.textContent='';
+  }
+  function reset(){
+    got=[];
+    qs.forEach(function(q){
+      q.querySelectorAll('.opt').forEach(function(o){o.disabled=false;o.classList.remove('right','wrong')});
+      var d=q.querySelector('.why');d.hidden=true;d.open=false;d.classList.remove('ok','no');
+      q.querySelector('.next').hidden=true;
+    });
+  }
+  qs.forEach(function(q,i){
+    q.querySelectorAll('.opt').forEach(function(b){b.addEventListener('click',function(){answer(q,i,b)})});
+    q.querySelector('.next').addEventListener('click',function(){
+      var k=i+1;while(k<qs.length&&got[k]!==undefined)k++;show(k,true);
+    });
+  });
+  document.getElementById('again').addEventListener('click',function(){reset();show(0,true)});
+  document.getElementById('copy').addEventListener('click',function(){
+    var text='JavaScript output quiz: '+got.filter(Boolean).length+'/'+qs.length+'\n'+got.map(function(g){return g?'\uD83D\uDFE9':'\uD83D\uDFE5'}).join('')+'\nhttps://appboong.github.io/develup/en/js-quiz/';
+    var done=function(){copied.textContent='Copied.'}, fail=function(){copied.textContent='Your browser blocked copying.'};
+    if(navigator.clipboard)navigator.clipboard.writeText(text).then(done,fail);else fail();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.ctrlKey||e.metaKey||e.altKey||now>=qs.length)return;
+    var i='abcd'.indexOf(e.key.toLowerCase());
+    if(i>=0&&e.key.length===1)answer(qs[now],now,qs[now].querySelectorAll('.opt')[i]);
+  });
+  reset();show(0,false);
+})();
+</script>
+<script>
+(function(){
+  var PT="";
+  var m=/[?&]from=([a-z0-9-]{1,30})(?:&|$)/.exec(location.search), from=m&&m[1];
+  document.querySelectorAll('a[href*="apps.apple.com/app/id"]').forEach(function(a){
+    if(PT)a.href+='?pt='+PT+'&ct='+(from||'web-en')+'&mt=8';
+  });
+  if(from)document.querySelectorAll('a[data-keep]').forEach(function(a){
+    var p=a.getAttribute('href').split('#');a.href=p[0]+'?from='+from+(p[1]?'#'+p[1]:'');
+  });
+})();
+</script>
+</body></html>
