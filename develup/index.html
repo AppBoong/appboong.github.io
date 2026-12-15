@@ -120,7 +120,8 @@ h2{font-size:clamp(30px,4.4vw,56px);line-height:1.08;letter-spacing:-.03em;margi
   .tile{width:64px;height:64px}
   .app .row{grid-column:auto;flex-direction:column;align-items:stretch}
   .app .thumb{display:block;width:150px;height:150px;object-fit:cover;object-position:50% 34%;border-radius:12px;background:var(--surface)}
-  .apps li:nth-child(1){margin-right:20%}.apps li:nth-child(2){margin:0 16% 0 4%}.apps li:nth-child(3){margin:0 12% 0 8%}.apps li:nth-child(4){margin:0 8% 0 12%}.apps li:nth-child(5){margin:0 4% 0 16%}.apps li:nth-child(6){margin-left:20%}
+  /* staircase: steps right up to the 6th card, then back left one step per card (repeats every 10) */
+  .apps li:nth-child(10n+1){margin-right:20%}.apps li:nth-child(10n+2),.apps li:nth-child(10n){margin:0 16% 0 4%}.apps li:nth-child(10n+3),.apps li:nth-child(10n+9){margin:0 12% 0 8%}.apps li:nth-child(10n+4),.apps li:nth-child(10n+8){margin:0 8% 0 12%}.apps li:nth-child(10n+5),.apps li:nth-child(10n+7){margin:0 4% 0 16%}.apps li:nth-child(10n+6){margin-left:20%}
 }
 .soon{margin:28px 0 0;color:var(--ink2);font-size:16px}
 
