@@ -31,6 +31,7 @@
 <tr><td>DevelUp 서버 (Java·Spring·iOS)</td><td>iOS (출시 예정)</td><td>사용</td><td>사용</td><td>사용 (무료 사용자만)</td></tr>
 <tr><td>DevelUp 프론트엔드 (JavaScript·React·iOS)</td><td>iOS (출시 예정)</td><td>사용</td><td>사용</td><td>사용 (무료 사용자만)</td></tr>
 <tr><td>DevelUp 기본 (CS·iOS)</td><td>iOS (출시 예정)</td><td>사용</td><td>사용</td><td>사용 (무료 사용자만)</td></tr>
+<tr><td>DevelUp 기본 (CS·Android)</td><td>Android (출시 예정)</td><td>사용</td><td>사용</td><td>사용 (무료 사용자만)</td></tr>
 <tr><td>DevelUp 시스템 (Rust·iOS)</td><td>iOS (출시 예정)</td><td>사용</td><td>사용</td><td>사용 (무료 사용자만)</td></tr>
 <tr><td>DevelUp 클라이언트 (C#·iOS)</td><td>iOS (출시 예정)</td><td>사용</td><td>사용</td><td>사용 (무료 사용자만)</td></tr>
 <tr><td>DevelUp 임베디드 (C·iOS)</td><td>iOS (출시 예정)</td><td>사용</td><td>사용</td><td>사용 (무료 사용자만)</td></tr>
@@ -52,7 +53,7 @@
 <p>적용 앱: DevelUp 모바일, DevelUp 백엔드, DevelUp 코테, DevelUp 서버, DevelUp 프론트엔드, DevelUp 기본, DevelUp 시스템, DevelUp 클라이언트, DevelUp 임베디드, DevelUp 코틀린, DevelUp LLM(1.0.1부터). 앱을 고치고 구매 흐름을 개선하기 위해 아래 사용 기록만 보냅니다.</p>
 <ul>
 <li><strong>이벤트</strong>: 온보딩 화면 표시와 완료, 하루 목표 달성, 연속 학습 달성, 학습 세션 완료, 레벨 업, 승격 심사 결과, 결제 화면 열람, 결제 시작, 구매와 구매 실패, 구매 복원, 모의고사 완료, 집중 타이머 사용, 게이지 소진과 충전, 평가 요청, 앱 안내(코치 투어) 진행. 결제 관련 이벤트에는 상품 ID, 가격과 통화, 거래 ID, 결제 화면을 연 곳이 함께 들어갈 수 있고, DevelUp 백엔드(Python·iOS), DevelUp 코테, DevelUp 서버, DevelUp 프론트엔드, DevelUp 기본, DevelUp LLM은 첫 실행 뒤 지난 날수도 넣습니다.</li>
-<li><strong>사용자 속성</strong>: 프리미엄 구매 여부, 하루 목표, 고른 코딩 언어(DevelUp 코테), 설치 경로(App Store 설치인지 여부)</li>
+<li><strong>사용자 속성</strong>: 프리미엄 구매 여부, 하루 목표, 고른 코딩 언어(DevelUp 코테), 설치 경로(App Store 또는 Google Play 설치인지 여부)</li>
 <li><strong>Firebase가 함께 수집하는 정보</strong>: 앱 인스턴스 ID, 기기 모델, OS 버전, 앱 버전, IP 주소로 추정한 대략적인 지역, 세션 정보</li>
 </ul>
 <p>문제의 답, 검색어, 자유 입력 글은 보내지 않습니다.</p>
@@ -69,6 +70,7 @@
 <ul>
 <li>AdMob은 광고를 보여 주고 측정하기 위해 IP 주소, 기기 정보, 광고 노출과 클릭 기록을 사용할 수 있습니다.</li>
 <li>광고 식별자(IDFA)는 사용자가 Apple의 앱 추적 투명성(ATT) 요청에서 추적을 허용한 경우에만 사용됩니다. 허용하지 않아도 앱의 모든 기능을 쓸 수 있습니다.</li>
+<li>Android 앱은 광고와 분석에 기기의 광고 ID를 씁니다. 광고 ID는 Android 설정에서 재설정하거나 삭제할 수 있고, 삭제해도 앱의 모든 기능을 쓸 수 있습니다.</li>
 <li>유럽 경제 지역(EEA), 영국 등 동의가 필요한 지역에서는 Google의 동의 메시지(UMP)를 먼저 보여 주고, 사용자가 선택한 뒤에만 광고를 요청합니다.</li>
 </ul>
 <h2>6. 제3자 서비스와 정책</h2>
@@ -81,6 +83,7 @@
 <h2>7. 선택하고 끄는 방법</h2>
 <ul>
 <li><strong>추적 허용</strong>: iOS 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 앱별로 끄거나 켤 수 있습니다.</li>
+<li><strong>광고 ID (Android)</strong>: Android 설정 &gt; 개인정보 보호 &gt; 광고에서 광고 ID를 재설정하거나 삭제할 수 있습니다. 메뉴 이름은 기기마다 조금 다를 수 있습니다.</li>
 <li><strong>광고 동의</strong>: 동의가 필요한 지역에서는 앱의 나 탭 &gt; 설정 &gt; 정보 &gt; "광고 개인정보 설정"에서 선택을 다시 할 수 있습니다. 이 메뉴는 해당 지역에서만 보입니다.</li>
 <li><strong>광고 제거</strong>: 프리미엄(1회 구매)을 구매하면 모든 광고가 사라집니다.</li>
 </ul>
@@ -91,11 +94,11 @@
 <li><strong>분석과 광고</strong>: Google의 보존 정책과 개발자의 Google 서비스 설정에 따릅니다.</li>
 </ul>
 <h2>9. 구매</h2>
-<p>프리미엄(1회 구매)의 결제는 App Store가 처리합니다. 개발자는 이름, 결제 수단 같은 결제 정보를 받지 않습니다. 앱은 구매했는지 여부를 기기에서 확인하며, 3~4항에 적은 대로 구매 여부와 구매 관련 이벤트를 분석·오류 보고에 함께 보냅니다.</p>
+<p>프리미엄(1회 구매)의 결제는 App Store(iOS) 또는 Google Play(Android)가 처리합니다. 개발자는 이름, 결제 수단 같은 결제 정보를 받지 않습니다. 앱은 구매했는지 여부를 기기에서 확인하며, 3~4항에 적은 대로 구매 여부와 구매 관련 이벤트를 분석·오류 보고에 함께 보냅니다.</p>
 <h2>10. 권한</h2>
 <ul>
 <li><strong>알림</strong>: 학습 알림과 오늘의 문제 알림을 기기 안에서 예약합니다. 허용하지 않아도 앱의 모든 기능을 쓸 수 있고, 기기 설정에서 언제든 끌 수 있습니다.</li>
-<li><strong>추적(ATT)</strong>: DevelUp 모바일, DevelUp 백엔드, DevelUp 코테, DevelUp 서버, DevelUp 프론트엔드, DevelUp 기본, DevelUp 시스템, DevelUp 클라이언트, DevelUp 임베디드, DevelUp 코틀린, DevelUp LLM(1.0.1부터)은 온보딩을 마친 뒤 추적 허용 여부를 묻습니다. 5항과 7항을 참고해 주세요.</li>
+<li><strong>추적(ATT)</strong>: DevelUp 모바일, DevelUp 백엔드, DevelUp 코테, DevelUp 서버, DevelUp 프론트엔드, DevelUp 기본, DevelUp 시스템, DevelUp 클라이언트, DevelUp 임베디드, DevelUp 코틀린, DevelUp LLM(1.0.1부터)은 온보딩을 마친 뒤 추적 허용 여부를 묻습니다. Android 앱에는 이 요청이 없습니다. 5항과 7항을 참고해 주세요.</li>
 </ul>
 <p>앱은 다른 권한(위치, 사진, 카메라, 연락처 등)을 요청하지 않습니다.</p>
 <h2>11. 문의 메일</h2>
@@ -120,6 +123,7 @@
 <tr><td>DevelUp Server (Java·Spring·iOS)</td><td>iOS (coming soon)</td><td>Yes</td><td>Yes</td><td>Yes (free users only)</td></tr>
 <tr><td>DevelUp Frontend (JavaScript·React·iOS)</td><td>iOS (coming soon)</td><td>Yes</td><td>Yes</td><td>Yes (free users only)</td></tr>
 <tr><td>DevelUp Basics (CS·iOS)</td><td>iOS (coming soon)</td><td>Yes</td><td>Yes</td><td>Yes (free users only)</td></tr>
+<tr><td>DevelUp Basics (CS·Android)</td><td>Android (coming soon)</td><td>Yes</td><td>Yes</td><td>Yes (free users only)</td></tr>
 <tr><td>DevelUp System (Rust·iOS)</td><td>iOS (coming soon)</td><td>Yes</td><td>Yes</td><td>Yes (free users only)</td></tr>
 <tr><td>DevelUp Client (C#·iOS)</td><td>iOS (coming soon)</td><td>Yes</td><td>Yes</td><td>Yes (free users only)</td></tr>
 <tr><td>DevelUp Embedded (C·iOS)</td><td>iOS (coming soon)</td><td>Yes</td><td>Yes</td><td>Yes (free users only)</td></tr>
@@ -141,7 +145,7 @@
 <p>Applies to: DevelUp Mobile, DevelUp 백엔드, DevelUp Coding, DevelUp Server, DevelUp Frontend, DevelUp Basics, DevelUp System, DevelUp Client, DevelUp Embedded, DevelUp Kotlin and DevelUp LLM (from 1.0.1). To improve the app and its purchase flow, only the following usage data is sent.</p>
 <ul>
 <li><strong>Events</strong>: onboarding screens shown and completed, daily goal reached, streak milestone, study session completed, level up, promotion review result, paywall viewed, checkout started, purchase and failed purchase, restore, mock exam completed, focus timer use, gauge emptied and refilled, rating request, coach tour actions. Purchase-related events may include the product ID, price and currency, transaction ID and where the paywall was opened; DevelUp Backend (Python·iOS), DevelUp Coding, DevelUp Server, DevelUp Frontend, DevelUp Basics and DevelUp LLM also include the number of days since the first launch.</li>
-<li><strong>User properties</strong>: whether Premium is purchased, daily goal, the chosen coding language (DevelUp Coding), install source (whether it came from the App Store)</li>
+<li><strong>User properties</strong>: whether Premium is purchased, daily goal, the chosen coding language (DevelUp Coding), install source (whether it came from the App Store or Google Play)</li>
 <li><strong>Collected by Firebase</strong>: app instance ID, device model, OS version, app version, approximate region derived from the IP address, session information</li>
 </ul>
 <p>Your answers, search terms and free text are never sent.</p>
@@ -158,6 +162,7 @@
 <ul>
 <li>AdMob may use your IP address, device information and ad impressions and clicks to serve and measure ads.</li>
 <li>The advertising identifier (IDFA) is used only if you allow tracking in Apple's App Tracking Transparency (ATT) prompt. Every feature works if you do not allow it.</li>
+<li>Android apps use the device's advertising ID for ads and analytics. You can reset or delete it in Android settings; every feature works if you delete it.</li>
 <li>In regions that require consent, such as the European Economic Area (EEA) and the UK, Google's consent message (UMP) is shown first, and ads are requested only after you make a choice.</li>
 </ul>
 <h2>6. Third-party services and policies</h2>
@@ -170,6 +175,7 @@
 <h2>7. Your choices</h2>
 <ul>
 <li><strong>Tracking</strong>: turn tracking on or off per app in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+<li><strong>Advertising ID (Android)</strong>: reset or delete it in Android Settings &gt; Privacy &gt; Ads. Menu names can differ slightly between devices.</li>
 <li><strong>Ad consent</strong>: in regions that require consent, you can change your choice in the app's Me tab &gt; Settings &gt; Info &gt; "Ad privacy settings". This item appears only in those regions.</li>
 <li><strong>Removing ads</strong>: buying Premium (a one-time purchase) removes all ads.</li>
 </ul>
@@ -180,11 +186,11 @@
 <li><strong>Analytics and ads</strong>: retained according to Google's retention policies and the developer's Google service settings.</li>
 </ul>
 <h2>9. Purchases</h2>
-<p>Payment for Premium (a one-time purchase) is handled by the App Store. The developer does not receive payment details such as your name or payment method. The app checks on the device whether the purchase was made and, as described in sections 3 and 4, includes the purchase status and purchase events in analytics and crash reports.</p>
+<p>Payment for Premium (a one-time purchase) is handled by the App Store (iOS) or Google Play (Android). The developer does not receive payment details such as your name or payment method. The app checks on the device whether the purchase was made and, as described in sections 3 and 4, includes the purchase status and purchase events in analytics and crash reports.</p>
 <h2>10. Permissions</h2>
 <ul>
 <li><strong>Notifications</strong>: study reminders and the daily question are scheduled on the device. Every feature works without them, and you can turn them off in device settings at any time.</li>
-<li><strong>Tracking (ATT)</strong>: DevelUp Mobile, DevelUp 백엔드, DevelUp Coding, DevelUp Server, DevelUp Frontend, DevelUp Basics, DevelUp System, DevelUp Client, DevelUp Embedded, DevelUp Kotlin and DevelUp LLM (from 1.0.1) ask whether to allow tracking after onboarding. See sections 5 and 7.</li>
+<li><strong>Tracking (ATT)</strong>: DevelUp Mobile, DevelUp 백엔드, DevelUp Coding, DevelUp Server, DevelUp Frontend, DevelUp Basics, DevelUp System, DevelUp Client, DevelUp Embedded, DevelUp Kotlin and DevelUp LLM (from 1.0.1) ask whether to allow tracking after onboarding. Android apps do not show this prompt. See sections 5 and 7.</li>
 </ul>
 <p>The apps ask for no other permissions (location, photos, camera, contacts and so on).</p>
 <h2>11. Contact emails</h2>
