@@ -15,61 +15,134 @@
 <link rel="icon" href="/assets/pentrip-icon.png" type="image/png">
 <link rel="stylesheet" href="/assets/apps.css">
 <style>
+/* 메인: 한 사람이 만든 iPhone 앱 모음. 색은 앱 화면이 맡고, 나머지는 종이와 잉크 톤으로 조용히 둔다.
+   버전과 날짜는 작업노트처럼 mono로 적는다. */
 :root{
-  --bg:#F4F3EF;--card:#FFFFFF;--surface:#E8E6E0;--ink:#151513;--ink2:#4B4A45;--faint:#6D6B64;
-  --accent:#E8492A;--onAccent:#FFFFFF;--stage:#151513;
-  --block:#151513;--blockInk:#F4F3EF;--blockInk2:#B9B7AF;--blockCard:#22221F;
-  --pentrip:#E4405F;--parkshot:#F5B800;--under:#3C8577;--develup:#1F7A45;
+  --bg:#F4F3EF;--card:#FBFAF7;--surface:#E9E7E1;--line:rgba(21,21,19,.1);
+  --ink:#151513;--ink2:#4B4A45;--faint:#6D6B64;
+  --accent:#C23A1C;--onAccent:#FFFFFF;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 }
 @media (prefers-color-scheme:dark){:root{
-  --bg:#0F0F0E;--card:#191917;--surface:#262623;--ink:#F1F0EB;--ink2:#BEBCB4;--faint:#8F8D86;
-  --accent:#FF7350;--onAccent:#0F0F0E;--stage:#191917;--block:#191917;--blockCard:#262623;
-  --pentrip:#FF7A90;--parkshot:#FFC629;--under:#6BB5A4;--develup:#5BD38A;
+  --bg:#0F0F0E;--card:#181816;--surface:#262623;--line:rgba(241,240,235,.1);
+  --ink:#F1F0EB;--ink2:#BEBCB4;--faint:#8F8D86;
+  --accent:#FF7350;--onAccent:#0F0F0E;
 }}
-.hero h1{font-size:clamp(44px,11vw,96px)}
-@media (min-width:960px){.hero h1{font-size:clamp(56px,6vw,92px)}}
-.stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin:32px 0 0;padding:0;list-style:none}
-.stats li{font-size:15px;color:var(--ink2)}
-.stats b{display:block;font-size:34px;line-height:1.1;color:var(--ink);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+h1,h2,h3{font-weight:600}
+a{text-underline-offset:3px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
 
-.mosaic{background:var(--stage);border-radius:22px;padding:28px;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;align-content:center;min-height:380px}
-.mosaic a{display:block;text-decoration:none;border-radius:24%;overflow:hidden;transition:transform .25s ease-out;aspect-ratio:1;background:var(--blockCard)}
-.mosaic a:hover{transform:translateY(-4px) rotate(-2deg)}
-.mosaic img{width:100%;height:100%;object-fit:cover}
-@media (min-width:960px){.mosaic{min-height:560px;padding:48px;gap:24px}}
+/* top bar */
+.bar .btn{min-height:40px;padding:0 16px;font-size:14px}
 
-.prods{list-style:none;margin:0;padding:0;display:grid;gap:16px}
-.prod{--c:var(--accent);background:var(--card);border-radius:24px;padding:24px;display:grid;gap:20px;position:relative;overflow:hidden}
-.prod::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--c)}
-.prod[data-k=pentrip]{--c:var(--pentrip)}.prod[data-k=parkshot]{--c:var(--parkshot)}.prod[data-k=under]{--c:var(--under)}.prod[data-k=develup]{--c:var(--develup)}
-.prod .body{display:grid;gap:16px}
-.prod .head{display:flex;gap:16px;align-items:center}
-.prod .head img{width:72px;height:72px;border-radius:17px;flex:none}
-.prod h3{font-size:28px;line-height:1.2;margin:0;letter-spacing:-.03em}
-.prod .store{margin:2px 0 0;color:var(--faint);font-size:14px}
-.prod .what{margin:0;font-size:18px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
-.tags li{padding:4px 12px;border-radius:999px;background:var(--surface);color:var(--ink2);font-size:13px;font-weight:600}
-.prod .acts{display:flex;flex-wrap:wrap;gap:8px}
-.prod .shots{display:none}
-.series{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
-.series a{color:inherit;display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:999px;background:var(--surface);text-decoration:none;font-size:14px;font-weight:600}
-.series img{width:24px;height:24px;border-radius:7px}
-@media (min-width:960px){
-  .prod{grid-template-columns:1fr 330px;padding:36px 40px;gap:24px 48px;align-items:center}
-  .prod .shots{display:flex;gap:10px;justify-content:flex-end}
-  .prod .shots img{width:160px;border-radius:14px}
-  .prod .shots img+img{margin-top:28px}
+/* hero */
+.hero{display:grid;gap:48px;padding-top:48px;padding-bottom:96px;align-items:center}
+.hero h1{font-size:clamp(44px,10vw,80px);line-height:1.08;letter-spacing:-.035em;font-weight:600;margin:0}
+.hero .lead{font-size:19px;line-height:1.65;color:var(--ink2);max-width:30em;margin:24px 0 0}
+.hero .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.hero .note{font:13px/1.6 var(--mono);color:var(--faint);margin:20px 0 0}
+@media (min-width:960px){.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;min-height:calc(100svh - 68px);padding-top:32px}}
+
+/* 작업노트 */
+.log{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 24px 12px}
+.log header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;padding-bottom:12px}
+.log h2{font-size:16px;letter-spacing:0;margin:0}
+.log header p{margin:0;font:12px/1.5 var(--mono);color:var(--faint)}
+.log ol{list-style:none;margin:0;padding:0}
+.log li{display:grid;grid-template-columns:44px 20px minmax(0,1fr);align-items:center;gap:4px 12px;padding:12px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.4}
+.log time{font:13px/1.4 var(--mono);color:var(--faint);font-variant-numeric:tabular-nums}
+.log li img{width:20px;height:20px;border-radius:5px}
+.log li span{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px}
+.log li b{font-weight:500}
+.log li i{font:13px/1.4 var(--mono);font-style:normal;color:var(--ink2)}
+.log li.origin{color:var(--ink2)}
+.log li.origin time{color:var(--ink2)}
+.log li .gap{grid-column:1/-1;font:12px/1 var(--mono);color:var(--faint);letter-spacing:.2em}
+
+/* sections */
+.sec{padding-top:96px}
+.sec>h2,.sec .h2{font-size:clamp(30px,5vw,40px);line-height:1.2;letter-spacing:-.025em;margin:0}
+.sec .sub{font-size:18px;color:var(--ink2);margin:12px 0 0;max-width:34em}
+
+/* 앱 한 개 */
+.apps{list-style:none;margin:40px 0 0;padding:0}
+.app{display:grid;gap:32px;padding:48px 0;border-top:1px solid var(--line)}
+.app .id{display:flex;gap:16px;align-items:center}
+.app .id img{width:56px;height:56px;border-radius:13px;flex:none}
+.app h3{font-size:26px;line-height:1.25;letter-spacing:-.02em;margin:0}
+.app .store{margin:2px 0 0;font-size:14px;color:var(--faint)}
+.app .ver{margin:16px 0 0;font:13px/1.6 var(--mono);color:var(--faint);font-variant-numeric:tabular-nums}
+.story{margin:28px 0 0;max-width:34em}
+.story dt{font:13px/1.5 var(--mono);color:var(--faint)}
+.story dd{margin:4px 0 20px}
+.story dd.why{font-size:20px;line-height:1.6;color:var(--ink)}
+.story dd.what{font-size:17px;color:var(--ink2)}
+.app .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.shot{margin:0;justify-self:center;width:min(260px,72%)}
+.shot img{width:100%;border-radius:20px;border:1px solid var(--line)}
+@media (min-width:900px){
+  .app{grid-template-columns:minmax(0,1fr) 280px;gap:64px;padding:64px 0;align-items:start}
+  .shot{width:100%}
 }
 
-.soon{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.soon li{border:2px dashed var(--surface);border-radius:20px;padding:22px;display:flex;gap:16px;align-items:center}
-.soon img{width:56px;height:56px;border-radius:14px;flex:none;filter:grayscale(.3)}
-.soon .tile{width:56px;height:56px;border-radius:14px;flex:none;border:2px dashed var(--faint);display:grid;place-items:center;color:var(--ink2);font-weight:800;font-size:14px}
-.soon h3{margin:0;font-size:20px;letter-spacing:-.02em}
-.soon p{margin:2px 0 0;color:var(--ink2)}
-.soon .tag{display:inline-block;margin-left:8px;padding:2px 10px;border-radius:999px;background:var(--surface);color:var(--ink2);font-size:13px;font-weight:600;vertical-align:middle}
-@media (min-width:760px){.soon{grid-template-columns:1fr 1fr}}
+/* DevelUp 작업노트 표 */
+.series{width:100%;max-width:560px;border-collapse:collapse;margin:8px 0 24px;font-size:15px}
+.series caption{text-align:left;font:13px/1.5 var(--mono);color:var(--faint);padding-bottom:8px}
+.series th{font:12px/1.5 var(--mono);color:var(--faint);font-weight:400;text-align:left;padding:0 0 8px}
+.series td{border-top:1px solid var(--line);padding:8px 0;vertical-align:middle}
+.series td+td,.series th+th{padding-left:16px}
+.series a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:500}
+.series a:hover{text-decoration:underline}
+.series img{width:24px;height:24px;border-radius:6px}
+.series .f{color:var(--ink2)}
+.series .v,.series .d{font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.series .d{color:var(--faint)}
+@media (max-width:560px){.series .f{display:none}}
+
+/* 준비 중 */
+.soon{list-style:none;margin:32px 0 0;padding:0;border-bottom:1px solid var(--line)}
+.soon li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;padding:20px 0;border-top:1px solid var(--line)}
+.soon h3{font-size:19px;margin:0}
+.soon p{margin:4px 0 0;color:var(--ink2);max-width:40em}
+.soon .st{font:13px/1.9 var(--mono);color:var(--faint);white-space:nowrap}
+
+/* 만드는 방식 */
+.how{display:grid;gap:48px;margin-top:40px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:16px}
+.steps li::before{content:counter(s,decimal-leading-zero);font:13px/1.6 var(--mono);color:var(--faint);padding-top:1px}
+.steps .who{font:13px/1.6 var(--mono);color:var(--faint);padding-top:1px}
+.steps .who.me{color:var(--ink)}
+.how .cap{font-size:14px;color:var(--faint);margin:12px 0 0}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0}
+.trio img{border-radius:12px;border:1px solid var(--line)}
+.rules{display:grid;gap:24px;margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
+.rules h3{font-size:17px;margin:0}
+.rules p{margin:4px 0 0;color:var(--ink2);font-size:16px}
+@media (min-width:900px){.how{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}.rules{grid-template-columns:repeat(3,1fr);gap:32px}}
+
+/* 공부한 것을 나눠요 */
+.share{display:grid;gap:40px;margin-top:40px}
+.frames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.frames figure{margin:0}
+.frames img{border-radius:12px;border:1px solid var(--line);aspect-ratio:9/16;object-fit:cover;width:100%}
+.frames figcaption{font-size:14px;color:var(--ink2);margin-top:8px;line-height:1.45}
+.frames figcaption span{display:block;font:12px/1.5 var(--mono);color:var(--faint)}
+.chans{list-style:none;margin:24px 0 0;padding:0;max-width:420px}
+.chans a{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line);text-decoration:none;font-size:16px;transition:color .15s ease-out}
+.chans a:hover{color:var(--accent)}
+.chans .mono{font-size:14px;color:var(--ink2)}
+.chans a:hover .mono{color:inherit}
+@media (min-width:900px){.share{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:start}.frames{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* 만든 사람 */
+.maker{max-width:36em}
+.maker p{font-size:19px;line-height:1.7;margin:20px 0 0}
+.maker .acts{margin-top:28px}
+
+footer{margin-top:120px}
+footer .flinks{padding-top:40px;border-top:1px solid var(--line)}
+footer .big{font-weight:600;letter-spacing:-.05em}
 </style>
 <script type="application/ld+json">
 {
@@ -94,108 +167,169 @@
 <body>
 <header class="wrap bar">
   <a class="brand" href="/" aria-label="AppBoong 홈">AppBoong</a>
-  <nav aria-label="페이지 안 이동"><a href="#apps">운영 중인 앱</a><a href="#next">준비 중</a><a href="#how">만드는 방식</a></nav>
-  <a class="btn sm" href="#apps">앱 보기</a>
+  <nav aria-label="페이지 안 이동"><a href="#apps">앱</a><a href="#how">만드는 방식</a><a href="#maker">만든 사람</a></nav>
+  <a class="btn" href="https://apps.apple.com/kr/developer/jaeyeol-lee/id1516136296">App Store</a>
 </header>
 
 <main>
 <div class="wrap hero">
   <div>
-    <h1 class="rise">작게 만들고,<br><span style="color:var(--accent)">오래 고쳐요</span></h1>
-    <p class="lead rise" style="--d:80ms"><strong>AppBoong은 iPhone 앱을 만들고 App Store에서 직접 운영해요.</strong> 여행지 뽑기, 주차 위치 기록, 사진 금고, 개발자 학습까지. 하나씩 내놓고, 쓰는 사람의 이야기를 들으며 계속 고쳐요.</p>
-    <div class="acts rise" style="--d:160ms"><a class="btn accent" href="#apps">운영 중인 앱 보기</a><a class="btn ghost" href="#how">만드는 방식</a></div>
-    <ul class="stats rise" style="--d:220ms">
-      <li><b>13개</b>App Store 운영 중</li>
-      <li><b>4가지</b>여행·주차·보안·학습</li>
-      <li><b>0개</b>가입이 필요한 앱</li>
-    </ul>
+    <h1 class="rise">작게 만들고,<br>오래 고쳐요</h1>
+    <p class="lead rise" style="--d:80ms">AppBoong은 한 사람이 만들고 App Store에서 직접 운영하는 iPhone 앱이에요. 여행지를 못 정할 때, 지하주차장에서 차를 찾을 때, 사진을 보여 주기 망설여질 때처럼 불편 하나에서 앱 하나를 시작해요. 내놓은 뒤에도 계속 고쳐요.</p>
+    <div class="acts rise" style="--d:160ms"><a class="btn accent" href="#apps">앱 보기</a><a class="btn ghost" href="#how">만드는 방식</a></div>
+    <p class="note rise" style="--d:200ms">지금은 iPhone 앱이에요 · Android 버전 출시 예정</p>
   </div>
-  <div class="mosaic rise" style="--d:120ms" aria-label="앱 아이콘 모음">
-    <a href="/pentrip/" aria-label="PenTrip"><img src="/assets/pentrip-icon.png" alt="" width="512" height="512"></a>
-    <a href="/parkshot/" aria-label="ParkShot"><img src="/assets/parkshot-icon.png" alt="" width="512" height="512"></a>
-    <a href="/underpocket/" aria-label="언더포켓"><img src="/assets/underpocket-icon.png" alt="" width="512" height="512"></a>
-    <a href="/develup/" aria-label="DevelUp"><img src="/assets/develup-icon.svg" alt="" width="512" height="512"></a>
-    <a href="/develup/backend/" aria-label="DevelUp 백엔드"><img src="/assets/develup/icon-py.png" alt="" width="256" height="256"></a>
-    <a href="/develup/llm/" aria-label="DevelUp LLM"><img src="/assets/develup/icon-llm.png" alt="" width="256" height="256"></a>
-    <a href="/develup/server/" aria-label="DevelUp 서버"><img src="/assets/develup/icon-java.png" alt="" width="256" height="256"></a>
-    <a href="/develup/frontend/" aria-label="DevelUp 프론트엔드"><img src="/assets/develup/icon-js.png" alt="" width="256" height="256"></a>
-    <a href="/develup/ios/" aria-label="DevelUp 모바일"><img src="/assets/develup/icon-swift.png" alt="" width="256" height="256"></a>
-    <a href="/develup/cs/" aria-label="DevelUp 기본"><img src="/assets/develup/icon-cs.png" alt="" width="256" height="256"></a>
-  </div>
+  <section class="log rise" style="--d:120ms" aria-labelledby="log-h">
+    <header><h2 id="log-h">작업노트</h2><p>App Store 기준 · 2026-12-18</p></header>
+    <ol>
+      <li><time datetime="2026-12-17">12-17</time><img src="/assets/develup/icon-c.png" alt="" width="20" height="20"><span><b>DevelUp 임베디드·클라이언트</b><i>1.0.0 첫 출시</i></span></li>
+      <li><time datetime="2026-12-17">12-17</time><img src="/assets/parkshot-icon.png" alt="" width="20" height="20"><span><b>ParkShot</b><i>1.1.3 업데이트</i></span></li>
+      <li><time datetime="2026-12-17">12-17</time><img src="/assets/underpocket-icon.png" alt="" width="20" height="20"><span><b>언더포켓</b><i>1.1.1 업데이트</i></span></li>
+      <li><time datetime="2026-12-15">12-15</time><img src="/assets/pentrip-icon.png" alt="" width="20" height="20"><span><b>PenTrip</b><i>1.1.0 업데이트</i></span></li>
+      <li><time datetime="2026-12-15">12-15</time><img src="/assets/develup/icon-ct.png" alt="" width="20" height="20"><span><b>DevelUp 코테</b><i>1.0.0 첫 출시</i></span></li>
+      <li><time datetime="2026-12-14">12-14</time><img src="/assets/develup/icon-rust.png" alt="" width="20" height="20"><span><b>DevelUp 시스템</b><i>1.0.0 첫 출시</i></span></li>
+      <li class="origin"><span class="gap" aria-hidden="true">⋮</span></li>
+      <li class="origin"><time datetime="2026-10-14">10-14</time><img src="/assets/pentrip-icon.png" alt="" width="20" height="20"><span><b>PenTrip</b><i>첫 앱 출시</i></span></li>
+    </ol>
+  </section>
 </div>
 
-<section id="apps" class="wrap" aria-labelledby="apps-h">
-  <h2 id="apps-h" class="rise">App Store에서 운영 중인 앱</h2>
+<section id="apps" class="wrap sec" aria-labelledby="apps-h">
+  <h2 id="apps-h" class="rise">불편 하나에서 시작한 앱</h2>
   <p class="sub rise">모두 무료로 시작하고, 계정 없이 써요. 앱마다 자세한 소개 페이지가 있어요.</p>
-  <ul class="prods">
-    <li class="rise"><article class="prod" data-k="pentrip">
-      <div class="body">
-        <div class="head"><img src="/assets/pentrip-icon.png" alt="" width="72" height="72"><div><h3>PenTrip</h3><p class="store">App Store 「PenTrip: 여행지 랜덤 뽑기」 · 2026년 10월 출시</p></div></div>
-        <p class="what">움직이는 지도에 펜을 던져 다음 여행지를 뽑는 게임이에요. 친구와 돌아가며 던지고, 뽑은 곳과 다녀온 곳을 한 장의 정복지도로 모아요.</p>
-        <ul class="tags"><li>여행</li><li>친구와 함께</li><li>전국 시·군·구 도장</li><li>세계 176개 나라·지역</li></ul>
-        <div class="acts"><a class="btn sm accent" href="/pentrip/">소개 보기</a><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6818127558">App Store</a></div>
+  <ul class="apps">
+    <li><article class="app rise">
+      <div>
+        <div class="id"><img src="/assets/pentrip-icon.png" alt="" width="56" height="56"><div><h3>PenTrip</h3><p class="store">App Store 「PenTrip: 여행지 랜덤 뽑기」</p></div></div>
+        <p class="ver">v1.1.0 · 2026-12-15 업데이트 · 첫 출시 2026-10-14</p>
+        <dl class="story">
+          <dt>만든 이유</dt><dd class="why">어디 갈지 모를 때, 여행지를 고르는 순간을 친구들과 하는 게임으로 바꾸려고 만들었어요.</dd>
+          <dt>하는 일</dt><dd class="what">움직이는 지도에 펜을 던져 여행지를 뽑아요. 최대 10명이 휴대폰 한 대로 돌아가며 던지고, 다녀온 곳은 정복지도와 도장으로 모여요.</dd>
+        </dl>
+        <div class="acts"><a class="btn sm" href="/pentrip/">소개 보기</a><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6818127558">App Store</a></div>
       </div>
-      <div class="shots"><img src="/assets/pentrip/shot-1.jpg" width="598" height="1300" alt="PenTrip 화면" loading="lazy"><img src="/assets/pentrip/shot-5.jpg" width="598" height="1300" alt="PenTrip 정복지도 화면" loading="lazy"></div>
+      <figure class="shot"><img src="/assets/pentrip/shot-1.jpg" width="598" height="1300" alt="PenTrip: 친구들과 돌아가며 지도에 펜을 던지는 화면" loading="lazy"></figure>
     </article></li>
-    <li class="rise"><article class="prod" data-k="parkshot">
-      <div class="body">
-        <div class="head"><img src="/assets/parkshot-icon.png" alt="" width="72" height="72"><div><h3>ParkShot</h3><p class="store">App Store 「파크샷 ParkShot: 내 차 찾기」 · 2026년 11월 출시</p></div></div>
-        <p class="what">주차할 때 사진 한 장으로 위치와 층수, 차까지 돌아가는 길을 기억해요. GPS가 끊기는 지하주차장에서도 기압계로 층수를 계산해요.</p>
-        <ul class="tags"><li>주차</li><li>지하 층수 감지</li><li>기둥 번호 자동 인식</li><li>Apple Watch</li></ul>
-        <div class="acts"><a class="btn sm accent" href="/parkshot/" style="color:#141414">소개 보기</a><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6813750141">App Store</a></div>
+    <li><article class="app rise">
+      <div>
+        <div class="id"><img src="/assets/parkshot-icon.png" alt="" width="56" height="56"><div><h3>ParkShot</h3><p class="store">App Store 「파크샷 ParkShot: 내 차 찾기」</p></div></div>
+        <p class="ver">v1.1.3 · 2026-12-17 업데이트 · 첫 출시 2026-11-06</p>
+        <dl class="story">
+          <dt>만든 이유</dt><dd class="why">지하주차장에서는 GPS가 끊겨서 대부분의 앱이 차 위치를 잡지 못해요. 바로 그 자리에서 쓰려고 만들었어요.</dd>
+          <dt>하는 일</dt><dd class="what">사진 한 장으로 위치와 층수, 돌아가는 길을 기억해요. 지하 층수는 기압계로 계산하고, 기둥 번호는 기기 안에서 읽어요.</dd>
+        </dl>
+        <div class="acts"><a class="btn sm" href="/parkshot/">소개 보기</a><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6813750141">App Store</a></div>
       </div>
-      <div class="shots"><img src="/assets/parkshot/shot-1.jpg" width="598" height="1300" alt="ParkShot 화면" loading="lazy"><img src="/assets/parkshot/shot-3.jpg" width="598" height="1300" alt="ParkShot 잠금화면 타이머" loading="lazy"></div>
+      <figure class="shot"><img src="/assets/parkshot/shot-1.jpg" width="598" height="1300" alt="ParkShot: 주차 사진과 B2 층수가 기록된 화면" loading="lazy"></figure>
     </article></li>
-    <li class="rise"><article class="prod" data-k="under">
-      <div class="body">
-        <div class="head"><img src="/assets/underpocket-icon.png" alt="" width="72" height="72"><div><h3>언더포켓 Underpocket</h3><p class="store">App Store 「언더포켓: 사진,자료 숨기기」 · 2026년 12월 출시</p></div></div>
-        <p class="what">실제로 쓸 수 있는 메모장·할 일·타이머 같은 위장 화면 뒤에 사진·영상·문서를 암호화해 둬요. 계정·서버·광고·추적이 없어요.</p>
-        <ul class="tags"><li>보안</li><li>AES-256-GCM</li><li>위장 화면 5종</li><li>19개 언어</li></ul>
-        <div class="acts"><a class="btn sm accent" href="/underpocket/">소개 보기</a><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6841391355">App Store</a></div>
+    <li><article class="app rise">
+      <div>
+        <div class="id"><img src="/assets/underpocket-icon.png" alt="" width="56" height="56"><div><h3>언더포켓 Underpocket</h3><p class="store">App Store 「언더포켓: 사진,자료 숨기기」</p></div></div>
+        <p class="ver">v1.1.1 · 2026-12-17 업데이트 · 첫 출시 2026-12-01</p>
+        <dl class="story">
+          <dt>만든 이유</dt><dd class="why">사진 한 장 보여 주려고 폰을 건넬 때, 나머지는 보이지 않았으면 했어요. iPhone 숨김 앨범은 잠겨 있어도 사진 앱 안에 그대로 있어서, 아예 다른 앱처럼 보이는 금고를 만들었어요.</dd>
+          <dt>하는 일</dt><dd class="what">실제로 쓸 수 있는 메모장·할 일 같은 위장 화면 뒤에, 제스처와 PIN으로만 열리는 금고를 둬요. 파일은 하나씩 다른 키로 AES-256-GCM 암호화하고, 계정·서버·광고·추적이 없어요.</dd>
+        </dl>
+        <div class="acts"><a class="btn sm" href="/underpocket/">소개 보기</a><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6841391355">App Store</a></div>
       </div>
-      <div class="shots"><img src="/assets/underpocket/shot-2.jpg" width="598" height="1300" alt="언더포켓 메모장 위장 화면" loading="lazy"><img src="/assets/underpocket/shot-1.jpg" width="598" height="1300" alt="언더포켓 금고 화면" loading="lazy"></div>
+      <figure class="shot"><img src="/assets/underpocket/shot-2.jpg" width="598" height="1300" alt="언더포켓: 남이 보면 평범한 메모장인 위장 화면" loading="lazy"></figure>
     </article></li>
-    <li class="rise"><article class="prod" data-k="develup">
-      <div class="body">
-        <div class="head"><img src="/assets/develup-icon.svg" alt="" width="72" height="72"><div><h3>DevelUp 시리즈</h3><p class="store">분야별 앱 10개 · 2026년 11–12월 출시</p></div></div>
-        <p class="what">하루 10분, 개념 카드와 문제로 개발자 면접과 실무를 준비하는 학습 앱 시리즈예요. 분야마다 앱이 하나씩 있고 오프라인에서 써요.</p>
-        <ul class="series">
-          <li><a href="/develup/backend/"><img src="/assets/develup/icon-py.png" alt="" width="24" height="24">백엔드</a></li>
-          <li><a href="/develup/llm/"><img src="/assets/develup/icon-llm.png" alt="" width="24" height="24">LLM</a></li>
-          <li><a href="/develup/server/"><img src="/assets/develup/icon-java.png" alt="" width="24" height="24">서버</a></li>
-          <li><a href="/develup/frontend/"><img src="/assets/develup/icon-js.png" alt="" width="24" height="24">프론트엔드</a></li>
-          <li><a href="/develup/ios/"><img src="/assets/develup/icon-swift.png" alt="" width="24" height="24">모바일</a></li>
-          <li><a href="/develup/cs/"><img src="/assets/develup/icon-cs.png" alt="" width="24" height="24">CS 기초</a></li>
-          <li><a href="/develup/codingtest/"><img src="/assets/develup/icon-ct.png" alt="" width="24" height="24">코테</a></li>
-          <li><a href="/develup/system/"><img src="/assets/develup/icon-rust.png" alt="" width="24" height="24">시스템</a></li>
-          <li><a href="/develup/embedded/"><img src="/assets/develup/icon-c.png" alt="" width="24" height="24">임베디드</a></li>
-          <li><a href="/develup/client/"><img src="/assets/develup/icon-csharp.png" alt="" width="24" height="24">클라이언트</a></li>
-        </ul>
-        <div class="acts"><a class="btn sm accent" href="/develup/">시리즈 소개 보기</a></div>
+    <li><article class="app rise">
+      <div>
+        <div class="id"><img src="/assets/develup-icon.svg" alt="" width="56" height="56"><div><h3>DevelUp 시리즈</h3><p class="store">분야별 학습 앱 10개</p></div></div>
+        <p class="ver">앱 10개 · 2026-12-17 업데이트 · 첫 출시 2026-11-30</p>
+        <dl class="story">
+          <dt>만든 이유</dt><dd class="why">AI가 코드를 빨리 써 줄수록, 개발자의 일은 읽고 판단하는 쪽으로 옮겨 가요. 그 판단력은 기초에서 나오니까, 기초를 하루 10분씩 다지는 앱을 만들었어요.</dd>
+          <dt>하는 일</dt><dd class="what">분야마다 앱이 하나씩 있어요. 개념 카드와 코드 읽기 문제로 공부하고, 잊을 즈음 다시 꺼내 봐요. 로그인 없이 오프라인에서 써요.</dd>
+        </dl>
+        <table class="series">
+          <caption>분야별 앱 · 버전 · 첫 출시</caption>
+          <thead><tr><th scope="col">앱</th><th scope="col" class="f">분야</th><th scope="col">버전</th><th scope="col">첫 출시</th></tr></thead>
+          <tbody>
+            <tr><td><a href="/develup/backend/"><img src="/assets/develup/icon-py.png" alt="" width="24" height="24">백엔드</a></td><td class="f">Python</td><td class="v">1.0.4</td><td class="d">2026-12-03</td></tr>
+            <tr><td><a href="/develup/llm/"><img src="/assets/develup/icon-llm.png" alt="" width="24" height="24">LLM</a></td><td class="f">AI 에이전트</td><td class="v">1.0.4</td><td class="d">2026-12-01</td></tr>
+            <tr><td><a href="/develup/server/"><img src="/assets/develup/icon-java.png" alt="" width="24" height="24">서버</a></td><td class="f">Java·Spring</td><td class="v">1.0.2</td><td class="d">2026-12-06</td></tr>
+            <tr><td><a href="/develup/frontend/"><img src="/assets/develup/icon-js.png" alt="" width="24" height="24">프론트엔드</a></td><td class="f">JavaScript</td><td class="v">1.0.2</td><td class="d">2026-12-04</td></tr>
+            <tr><td><a href="/develup/ios/"><img src="/assets/develup/icon-swift.png" alt="" width="24" height="24">모바일</a></td><td class="f">Swift·iOS</td><td class="v">1.0.5</td><td class="d">2026-11-30</td></tr>
+            <tr><td><a href="/develup/cs/"><img src="/assets/develup/icon-cs.png" alt="" width="24" height="24">기본</a></td><td class="f">CS 기초</td><td class="v">1.0.1</td><td class="d">2026-12-10</td></tr>
+            <tr><td><a href="/develup/codingtest/"><img src="/assets/develup/icon-ct.png" alt="" width="24" height="24">코테</a></td><td class="f">알고리즘</td><td class="v">1.0.0</td><td class="d">2026-12-15</td></tr>
+            <tr><td><a href="/develup/system/"><img src="/assets/develup/icon-rust.png" alt="" width="24" height="24">시스템</a></td><td class="f">Rust</td><td class="v">1.0.0</td><td class="d">2026-12-14</td></tr>
+            <tr><td><a href="/develup/embedded/"><img src="/assets/develup/icon-c.png" alt="" width="24" height="24">임베디드</a></td><td class="f">C</td><td class="v">1.0.0</td><td class="d">2026-12-17</td></tr>
+            <tr><td><a href="/develup/client/"><img src="/assets/develup/icon-csharp.png" alt="" width="24" height="24">클라이언트</a></td><td class="f">C#·Unity</td><td class="v">1.0.0</td><td class="d">2026-12-17</td></tr>
+          </tbody>
+        </table>
+        <div class="acts"><a class="btn sm" href="/develup/">시리즈 소개 보기</a></div>
       </div>
-      <div class="shots"><img src="/assets/develup/js-home.jpg" width="506" height="1100" alt="DevelUp 프론트엔드 오늘 화면" loading="lazy"><img src="/assets/develup/js-card.jpg" width="506" height="1100" alt="DevelUp 개념 카드 화면" loading="lazy"></div>
+      <figure class="shot"><img src="/assets/develup/js-card.jpg" width="506" height="1100" alt="DevelUp 프론트엔드: 도식과 함께 읽는 개념 카드 화면" loading="lazy"></figure>
     </article></li>
   </ul>
 </section>
 
-<section id="next" class="wrap" aria-labelledby="next-h">
-  <h2 id="next-h" class="rise">준비 중인 앱</h2>
-  <p class="sub rise">다음 차례로 다듬고 있는 앱이에요.</p>
-  <ul class="soon">
-    <li class="rise"><img src="/assets/couplequest-icon.png" alt="" width="56" height="56"><div><h3>네일내일<span class="tag">출시 예정</span></h3><p>둘이 함께 정한 집안일을 나눠 하고, 서로 확인하며 고마움을 전해요. <a href="/couplequest/">미리 보기</a></p></div></li>
-    <li class="rise" style="--d:80ms"><div class="tile" aria-hidden="true">+1</div><div><h3>DevelUp 새 분야<span class="tag">출시 예정</span></h3><p>Kotlin 모바일 앱을 DevelUp 시리즈에 더해요.</p></div></li>
+<section id="next" class="wrap sec" aria-labelledby="next-h">
+  <h2 id="next-h" class="rise">준비 중</h2>
+  <ul class="soon rise">
+    <li><div><h3>네일내일</h3><p>둘이 사는 집의 집안일을 한쪽이 정하지 않고, 둘이 함께 정하고 서로 확인하도록 만들고 있어요. <a href="/couplequest/">미리 보기</a></p></div><span class="st">출시 예정</span></li>
+    <li><div><h3>DevelUp 새 분야</h3><p>Kotlin 모바일 앱을 DevelUp 시리즈에 더해요.</p></div><span class="st">출시 예정</span></li>
+    <li><div><h3>Android 버전</h3><p>지금은 iPhone 앱뿐이에요. Android에서도 쓸 수 있도록 준비하고 있어요.</p></div><span class="st">출시 예정</span></li>
   </ul>
 </section>
 
-<section id="how" class="wrap" aria-labelledby="how-h">
-  <div class="field">
-    <h2 id="how-h" class="rise">이렇게 만들어요</h2>
-    <p class="sub rise">앱마다 하는 일은 다르지만, 지키는 것은 같아요.</p>
-    <div class="plans" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
-      <div class="plan rise"><h3>가입 없이 바로</h3><p style="color:var(--blockInk2)">계정을 만들지 않아도 설치하자마자 써요. 기록은 기본적으로 내 기기에 남아요.</p></div>
-      <div class="plan rise" style="--d:60ms"><h3>무료로 충분히</h3><p style="color:var(--blockInk2)">핵심 기능은 무료로 열어 두고, 더 깊이 쓰는 분을 위한 기능만 유료로 둬요.</p></div>
-      <div class="plan rise" style="--d:120ms"><h3>내놓은 뒤가 시작</h3><p style="color:var(--blockInk2)">출시 후에도 업데이트를 이어 가요. 지원 페이지와 앱 안 문의로 보내 주신 의견을 다음 버전에 반영해요.</p></div>
+<section id="how" class="wrap sec" aria-labelledby="how-h">
+  <h2 id="how-h" class="rise">만드는 방식</h2>
+  <p class="sub rise">앱, 영상, 지표 수집을 각각 하나의 흐름으로 묶었어요. 흐름은 Claude Code 스킬로 직접 만들었고, 사람이 확인하는 곳을 정해 두었어요.</p>
+  <div class="how">
+    <div class="rise">
+      <ol class="steps" aria-label="DevelUp 앱 하나가 나오는 순서">
+        <li>분야와 대상을 정해요<span class="who me">사람</span></li>
+        <li>공용 템플릿에서 앱을 만들어요<span class="who">자동</span></li>
+        <li>커리큘럼과 카드, 문제를 써요<span class="who">자동</span></li>
+        <li>내용을 검수하고, 승인된 카드만 써요<span class="who me">사람</span></li>
+        <li>빌드, 스크린샷, 스토어 문구를 준비해요<span class="who">자동</span></li>
+        <li>심사 제출은 직접 해요<span class="who me">사람</span></li>
+      </ol>
     </div>
+    <figure class="rise" style="--d:80ms;margin:0">
+      <div class="trio">
+        <img src="/assets/develup/swift-home.jpg" width="506" height="1100" alt="DevelUp 모바일 오늘 화면" loading="lazy">
+        <img src="/assets/develup/python-home.jpg" width="506" height="1100" alt="DevelUp 백엔드 오늘 화면" loading="lazy">
+        <img src="/assets/develup/ct-home.jpg" width="506" height="1100" alt="DevelUp 코테 오늘 화면" loading="lazy">
+      </div>
+      <figcaption class="cap">같은 템플릿에서 나온 세 앱의 오늘 화면</figcaption>
+    </figure>
+  </div>
+  <div class="rules">
+    <div class="rise"><h3>가입 없이 바로</h3><p>계정을 만들지 않아도 설치하자마자 써요. 기록은 기본적으로 내 기기에 남아요.</p></div>
+    <div class="rise" style="--d:60ms"><h3>무료로 충분히</h3><p>핵심 기능은 무료로 열어 두고, 더 깊이 쓰는 분을 위한 기능만 유료로 둬요.</p></div>
+    <div class="rise" style="--d:120ms"><h3>내놓은 뒤가 시작</h3><p>출시 후에도 업데이트를 이어 가요. 지원 페이지와 앱 안 문의로 보내 주신 의견을 다음 버전에 반영해요.</p></div>
+  </div>
+</section>
+
+<section id="share" class="wrap sec" aria-labelledby="share-h">
+  <div class="share">
+    <div class="rise">
+      <h2 id="share-h" class="h2">공부한 것을 나눠요</h2>
+      <p class="sub">면접에서 자주 막히는 개념을 1분 영상과 글로 풀어요. 앱 커리큘럼 순서 그대로 올려서, 재생목록 처음부터 따라 보면 돼요.</p>
+      <ul class="chans">
+        <li><a href="https://www.youtube.com/@develupp"><span>YouTube</span><span class="mono">@develupp</span></a></li>
+        <li><a href="https://www.instagram.com/develup_deepdive/"><span>Instagram</span><span class="mono">@develup_deepdive</span></a></li>
+        <li><a href="https://www.threads.com/@develup_deepdive"><span>Threads</span><span class="mono">@develup_deepdive</span></a></li>
+        <li><a href="https://velog.io/@powerhotdog"><span>velog</span><span class="mono">@powerhotdog</span></a></li>
+      </ul>
+    </div>
+    <ul class="frames rise" style="--d:80ms">
+      <li><figure><img src="/assets/home/v-hook.jpg" width="540" height="960" alt="" loading="lazy"><figcaption><span>Swift</span>클로저는 참조 타입</figcaption></figure></li>
+      <li><figure><img src="/assets/home/v-js.jpg" width="540" height="960" alt="" loading="lazy"><figcaption><span>JavaScript</span>반복문 속 클로저</figcaption></figure></li>
+      <li><figure><img src="/assets/home/v-llm.jpg" width="540" height="960" alt="" loading="lazy"><figcaption><span>LLM</span>스트리밍 응답</figcaption></figure></li>
+      <li><figure><img src="/assets/home/v-java.jpg" width="540" height="960" alt="" loading="lazy"><figcaption><span>Java</span>한 줄의 NPE</figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+
+<section id="maker" class="wrap sec" aria-labelledby="maker-h">
+  <div class="maker rise">
+    <h2 id="maker-h" class="h2">만든 사람</h2>
+    <p>iOS 개발자로 5년 일했어요. 지금은 혼자 앱을 기획하고, AI 워크플로우로 만들고, 숫자를 보고 다음 할 일을 정해요. 결과가 아직 작을 때도 무엇을 재고 왜 그렇게 정했는지 남겨요.</p>
+    <div class="acts"><a class="btn sm ghost" href="https://apps.apple.com/kr/developer/jaeyeol-lee/id1516136296">App Store 개발자 페이지</a></div>
   </div>
 </section>
 </main>
@@ -204,7 +338,7 @@
   <div class="flinks"><a class="btn sm ghost" href="/pentrip/support.html">PenTrip 지원</a><a class="btn sm ghost" href="/parkshot/support.html">ParkShot 지원</a><a class="btn sm ghost" href="/underpocket/support.html">언더포켓 지원</a><a class="btn sm ghost" href="/develup/support.html">DevelUp 지원</a></div>
   <p class="big" aria-hidden="true">AppBoong<span>.</span></p>
   <p class="legal">AppBoong makes iPhone apps and runs them on the App Store: PenTrip (pick your next trip by throwing a pen at a map), ParkShot (find your car with one photo, even underground), Underpocket (an encrypted photo vault behind a working disguise app) and the DevelUp series (developer interview and on-the-job study apps). None of them needs an account.</p>
-  <p class="legal">App Store와 iPhone은 Apple Inc.의 상표예요. © AppBoong · 마지막 업데이트: 2026-12-10</p>
+  <p class="legal">App Store와 iPhone은 Apple Inc.의 상표예요. © AppBoong · 마지막 업데이트: 2026-12-18</p>
 </footer>
 <script src="/assets/apps.js"></script>
 </body></html>
