@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevelUp 임베디드 — C언어·펌웨어 개발자 면접·실무 학습 앱</title>
+<meta name="description" content="C 포인터와 정의되지 않은 동작부터 volatile, 인터럽트, RTOS, 부트로더까지 하루 10분, 개념 카드와 코드 읽기 문제로 준비하는 iPhone 앱. 27개 주제, 로그인 없이 오프라인 학습.">
+<link rel="canonical" href="https://appboong.github.io/develup/embedded/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DevelUp 임베디드 — C언어·펌웨어 개발자 면접·실무 학습 앱">
+<meta property="og:description" content="C 포인터부터 인터럽트, RTOS, 부트로더까지 하루 10분, 개념 카드와 코드 읽기 문제로 준비해요.">
+<meta property="og:url" content="https://appboong.github.io/develup/embedded/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://appboong.github.io/assets/develup/c-home.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://appboong.github.io/develup/embedded/#app",
+      "name": "DevelUp 임베디드: C언어 딥다이브",
+      "alternateName": ["DevelUp 임베디드", "DevelUp Embedded: C Deep Dive"],
+      "downloadUrl": "https://apps.apple.com/kr/app/id6846905246",
+      "installUrl": "https://apps.apple.com/kr/app/id6846905246",
+      "softwareVersion": "1.0.0",
+      "description": "C언어와 임베디드 펌웨어를 개발자 면접 기본기부터 실무 심화까지 하루 10분, 개념 카드와 코드 읽기 문제로 공부하는 iPhone 학습 앱. 포인터와 메모리, 정의되지 않은 동작, const·volatile, 컴파일과 링크, 레지스터와 인터럽트, GPIO·타이머·DMA, 통신 버스, RTOS, POSIX와 리눅스 드라이버, 부트로더와 임베디드 보안까지 27개 주제를 다룬다.",
+      "url": "https://appboong.github.io/develup/embedded/",
+      "operatingSystem": "iOS 18.0 이상",
+      "applicationCategory": "EducationalApplication",
+      "inLanguage": ["ko", "en"],
+      "isAccessibleForFree": true,
+      "offers": [
+        {"@type": "Offer", "name": "무료", "price": "0", "priceCurrency": "KRW"},
+        {"@type": "Offer", "name": "프리미엄 평생 이용권 (1회 구매)", "price": "9900", "priceCurrency": "KRW"}
+      ],
+      "publisher": {"@id": "https://appboong.github.io/#org"}
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://appboong.github.io/#org",
+      "name": "AppBoong",
+      "url": "https://appboong.github.io/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "DevelUp 임베디드는 어디서 받나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "2026년 12월 17일에 App Store에 나왔어요. App Store에서 'DevelUp 임베디드'를 찾아 무료로 받을 수 있어요."}},
+        {"@type": "Question", "name": "어떤 내용을 배우나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "C 언어 핵심, 메모리와 동작 원리, 하드웨어 제어, RTOS와 시스템, 품질과 보안, CS 기본까지 6개 묶음 27개 주제예요. 포인터와 구조체 배치, 정의되지 않은 동작, volatile부터 링커 스크립트, 인터럽트, GPIO·DMA, I2C·SPI·UART, RTOS 스케줄링과 동기화, 리눅스 드라이버, 부트로더와 보안까지 다뤄요."}},
+        {"@type": "Question", "name": "보드가 없어도 공부할 수 있나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "네. 개념 카드와 코드 읽기 문제로 공부해서 보드나 개발 환경이 없어도 돼요. 레지스터, 메모리 배치, 인터럽트 흐름은 앱이 그리는 도식으로 봐요."}},
+        {"@type": "Question", "name": "무료인가요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "무료로 기본기와 실무 깊이의 카드와 문제를 모두 볼 수 있어요. 하루 목표를 넘겨 풀 때는 게이지가 필요해요. 프리미엄은 9,900원 1회 구매이고 구독이 아니에요. 사면 광고와 게이지가 없어지고 심화 깊이, 무제한 모의고사, 전체 약점 분석이 열려요."}},
+        {"@type": "Question", "name": "인터넷이나 로그인이 필요한가요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "아니요. 모든 콘텐츠가 앱 안에 있어 오프라인에서 학습할 수 있고, 계정이 없어요. 학습 기록은 기기에만 저장돼요."}},
+        {"@type": "Question", "name": "내용의 근거는 어디서 오나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "C 표준 초안(N1570, N3220), GCC·Clang·Binutils 문서, Arm 아키텍처 문서, CMSIS, FreeRTOS와 리눅스 커널 문서로 사실을 확인하고, 문장과 예제는 새로 썼어요."}}
+      ]
+    }
+  ]
+}
+</script>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/assets/develup/icon-c.png" type="image/png">
+<link rel="stylesheet" href="/assets/apps.css">
+<style>
+:root{--bg:#F5F6F7;--card:#FFFFFF;--surface:#ECEEF0;--ink:#111418;--ink2:#4A4F57;--faint:#6B717B;--accent:#62680F;--onAccent:#FFFFFF;--stage:#111418;--block:#111418;--blockCard:#1D2125}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1012;--card:#16191C;--surface:#1D2125;--ink:#ECEDEF;--ink2:#AEB3BA;--faint:#858B94;--accent:#CDD35A;--onAccent:#0E1012;--stage:#1A1D21;--block:#1A1D21}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/develup/" aria-label="DevelUp 시리즈"><img src="/assets/develup-icon.svg" alt="" width="32" height="32">DevelUp</a>
+  <a class="crumb" href="/">AppBoong</a>
+  <nav aria-label="페이지 안 이동"><a href="#learn">무엇을 배우나요</a><a href="#how">어떻게 배우나요</a><a href="#price">무료와 프리미엄</a><a href="#faq">자주 묻는 질문</a></nav>
+  <a class="btn sm" href="https://apps.apple.com/kr/app/id6846905246">App Store</a>
+</header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <p class="eyebrow rise"><span class="ftile" aria-hidden="true">C</span>App Store 이름: DevelUp 임베디드: C언어 딥다이브 · 2026-12-17 출시</p>
+    <h1 class="rise">DevelUp 임베디드</h1>
+    <p class="lead rise" style="--d:80ms"><strong>DevelUp 임베디드는 C언어와 펌웨어를 하루 10분, 개념 카드와 코드 읽기 문제로 준비하는 iPhone 학습 앱이에요.</strong> 포인터와 정의되지 않은 동작부터 volatile, 인터럽트, RTOS, 부트로더까지 임베디드 면접에서 막히는 지점을 차근차근 풀어요. 보드 없이, 로그인 없이 오프라인에서 쓰며 무료로 시작해요.</p>
+    <div class="acts rise" style="--d:160ms"><a class="btn accent" href="https://apps.apple.com/kr/app/id6846905246">App Store에서 무료로 받기</a><a class="btn ghost" href="/develup/">DevelUp 시리즈 보기</a></div>
+    <p class="note rise" style="--d:220ms">iPhone · 로그인 없이 오프라인 · 무료로 시작 · 프리미엄 9,900원 1회 구매</p>
+  </div>
+  <div class="stage rise" style="--d:120ms">
+    <img class="shot front" src="/assets/develup/c-home.jpg" width="506" height="1100" alt="DevelUp 임베디드 앱의 오늘 화면" fetchpriority="high">
+  </div>
+</div>
+
+<section id="learn" class="wrap" aria-labelledby="learn-h">
+  <h2 id="learn-h" class="rise">무엇을 배우나요</h2>
+  <p class="sub rise">27개 주제, 개념 카드 792장, 문제 1,654개를 6개 묶음으로 나눠, 포인터 같은 면접 단골 질문부터 링커 스크립트와 RTOS 동기화 같은 실무 심화까지 다뤄요.</p>
+  <div class="tablewrap rise"><table class="facts cmp">
+<thead><tr><th>묶음</th><th>주제</th></tr></thead>
+<tr><td>C 언어 핵심</td><td>값과 타입·비트, 함수·스코프·오류 처리, 포인터, 배열과 문자열, 구조체와 데이터 배치, 전처리기</td></tr>
+<tr><td>메모리와 동작 원리</td><td>컴파일과 링크, 메모리 배치와 동적 할당, 정의되지 않은 동작, const·volatile·restrict, 스레드와 원자 연산, ABI·어셈블리·최적화</td></tr>
+<tr><td>하드웨어 제어</td><td>레지스터와 메모리 맵, 시작 코드와 링커 스크립트, 인터럽트와 예외, GPIO·타이머·DMA, 통신 버스, 클록과 저전력</td></tr>
+<tr><td>RTOS와 시스템</td><td>RTOS 태스크와 스케줄링, RTOS 동기화와 통신, POSIX 시스템 프로그래밍, 리눅스 드라이버 기초</td></tr>
+<tr><td>품질과 보안</td><td>테스트와 디버깅, 빌드·표준·정적 분석, 부트로더와 펌웨어 업데이트, 임베디드 보안</td></tr>
+<tr><td>CS 기본</td><td>자료구조, 운영체제, 네트워크, 보안</td></tr>
+</table></div>
+</section>
+<section id="how" class="wrap" aria-labelledby="how-h">
+  <h2 id="how-h" class="rise">어떻게 배우나요</h2>
+  <ul class="checks">
+    <li class="rise">주제마다 기본기, 실무, 심화 3단계 깊이</li>
+    <li class="rise">"이 코드는 무엇을 출력할까?"처럼 코드를 읽고 답하는 문제</li>
+    <li class="rise">메모리 배치와 인터럽트 흐름을 앱이 직접 그리는 도식으로</li>
+    <li class="rise">틀린 문제는 간격 반복으로 다시 나와요</li>
+    <li class="rise">모의고사와 약점 분석(무료는 주 1회 체험)</li>
+    <li class="rise">연속 학습일, 잔디, 홈 화면·잠금 화면 위젯과 알림</li>
+  </ul>
+</section>
+<section id="price" class="wrap" aria-labelledby="price-h">
+  <h2 id="price-h" class="rise">무료와 프리미엄</h2>
+  <div class="tablewrap rise"><table class="facts cmp">
+<thead><tr><th></th><th>무료</th><th>프리미엄 (9,900원, 1회 구매)</th></tr></thead>
+<tr><td>기본기·실무 깊이 카드와 문제, 복습, 오늘의 문제</td><td>전부</td><td>전부</td></tr>
+<tr><td>하루 문제 수</td><td>오늘 목표까지 무료, 그 뒤 게이지(충전·보상형 광고)</td><td>무제한</td></tr>
+<tr><td>심화 깊이</td><td>주제마다 카드 1장 미리보기</td><td>전부</td></tr>
+<tr><td>모의고사</td><td>주 1회 10문제 체험</td><td>무제한, 범위·문항 수·시간 선택</td></tr>
+<tr><td>약점 분석</td><td>1위만</td><td>전부</td></tr>
+<tr><td>광고</td><td>탭 아래 배너</td><td>없음</td></tr>
+</table></div>
+</section>
+<section id="faq" class="wrap" aria-labelledby="faq-h">
+  <div class="faq-grid">
+    <div><h2 id="faq-h" class="rise">자주 묻는 질문</h2><p class="sub rise">더 궁금한 점은 <a href="/develup/support.html">지원 페이지</a>에 있어요.</p></div>
+    <div class="faq">
+      <details class="rise"><summary>DevelUp 임베디드는 어디서 받나요?</summary><p>2026년 12월 17일에 App Store에 나왔어요. <a href="https://apps.apple.com/kr/app/id6846905246">App Store</a>에서 무료로 받을 수 있어요.</p></details>
+      <details class="rise"><summary>어떤 내용을 배우나요?</summary><p>C 언어 핵심, 메모리와 동작 원리, 하드웨어 제어, RTOS와 시스템, 품질과 보안, CS 기본까지 6개 묶음 27개 주제예요. 포인터와 구조체 배치, 정의되지 않은 동작, volatile부터 링커 스크립트, 인터럽트, GPIO·DMA, I2C·SPI·UART, RTOS 스케줄링과 동기화, 리눅스 드라이버, 부트로더와 보안까지 다뤄요.</p></details>
+      <details class="rise"><summary>보드가 없어도 공부할 수 있나요?</summary><p>네. 개념 카드와 코드 읽기 문제로 공부해서 보드나 개발 환경이 없어도 돼요. 레지스터, 메모리 배치, 인터럽트 흐름은 앱이 그리는 도식으로 봐요.</p></details>
+      <details class="rise"><summary>무료인가요?</summary><p>무료로 기본기와 실무 깊이의 카드와 문제를 모두 볼 수 있어요. 하루 목표를 넘겨 풀 때는 게이지가 필요해요. 프리미엄은 9,900원 1회 구매이고 구독이 아니에요. 사면 광고와 게이지가 없어지고 심화 깊이, 무제한 모의고사, 전체 약점 분석이 열려요.</p></details>
+      <details class="rise"><summary>인터넷이나 로그인이 필요한가요?</summary><p>아니요. 모든 콘텐츠가 앱 안에 있어 오프라인에서 학습할 수 있고, 계정이 없어요. 학습 기록은 기기에만 저장돼요.</p></details>
+      <details class="rise"><summary>내용의 근거는 어디서 오나요?</summary><p>C 표준 초안(N1570, N3220), GCC·Clang·Binutils 문서, Arm 아키텍처 문서, CMSIS, FreeRTOS와 리눅스 커널 문서로 사실을 확인하고, 문장과 예제는 새로 썼어요.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="more-h">
+  <h2 id="more-h" class="rise" style="font-size:clamp(24px,3vw,34px)">DevelUp 다른 분야</h2>
+  <ul class="others">
+    <li class="rise"><a href="/develup/backend/"><span class="ftile" style="background:#6B4FBB;color:#fff">Py</span><div><strong>DevelUp 백엔드</strong><span>Python 백엔드</span></div></a></li>
+    <li class="rise"><a href="/develup/llm/"><span class="ftile" style="background:#13897C;color:#fff">LLM</span><div><strong>DevelUp LLM</strong><span>LLM·AI 에이전트</span></div></a></li>
+    <li class="rise"><a href="/develup/server/"><span class="ftile" style="background:#3567B5;color:#fff">Java</span><div><strong>DevelUp 서버</strong><span>Java·Spring 백엔드</span></div></a></li>
+    <li class="rise"><a href="/develup/frontend/"><span class="ftile" style="background:#986000;color:#fff">JS</span><div><strong>DevelUp 프론트엔드</strong><span>JavaScript·React</span></div></a></li>
+    <li class="rise"><a href="/develup/ios/"><span class="ftile" style="background:#C9461F;color:#fff">Swift</span><div><strong>DevelUp 모바일</strong><span>Swift·iOS</span></div></a></li>
+    <li class="rise"><a href="/develup/cs/"><span class="ftile" style="background:#A8306F;color:#fff">CS</span><div><strong>DevelUp 기본</strong><span>CS 기초 (운영체제·네트워크·DB)</span></div></a></li>
+    <li class="rise"><a href="/develup/codingtest/"><span class="ftile" style="background:#4F46E5;color:#fff">코테</span><div><strong>DevelUp 코테</strong><span>코딩테스트 알고리즘</span></div></a></li>
+    <li class="rise"><a href="/develup/system/"><span class="ftile" style="background:#8F4A36;color:#fff">Rust</span><div><strong>DevelUp 시스템</strong><span>Rust·Tokio</span></div></a></li>
+    <li class="rise"><a href="/develup/client/"><span class="ftile" style="background:#0B6E99;color:#fff">C#</span><div><strong>DevelUp 클라이언트</strong><span>C#·Unity 게임 클라이언트</span></div></a></li>
+  </ul>
+</section>
+</main>
+
+<footer class="wrap">
+  <div class="flinks"><a class="btn sm ghost" href="/develup/support.html">지원 · Support</a><a class="btn sm ghost" href="/develup/privacy.html">개인정보처리방침 · Privacy</a><a class="btn sm ghost" href="/develup/terms.html">이용약관 · Terms</a></div>
+  <p class="big" aria-hidden="true">DevelUp<span>.</span></p>
+  <p class="legal">Arm은 Arm Limited(또는 그 자회사)의, FreeRTOS는 Amazon Web Services의, Linux는 Linus Torvalds의 상표예요. 그 밖의 회사·제품 이름도 각 소유자의 상표이며, 이 앱은 해당 회사·단체와 제휴하거나 후원받지 않았어요. © AppBoong</p>
+  <p class="legal">마지막 업데이트: 2026-12-18</p>
+</footer>
+<script src="/assets/apps.js"></script>
+<script src="/assets/develup/from.js" data-ct="web-ko"></script>
+</body></html>

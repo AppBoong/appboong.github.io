@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevelUp 클라이언트 — C#·Unity 게임 클라이언트 개발자 면접·실무 학습 앱</title>
+<meta name="description" content="C# 값 형식과 GC부터 async, Unity 생명주기, 물리, 렌더링, 최적화, 네트워크 동기화까지 하루 10분, 개념 카드와 코드 읽기 문제로 준비하는 iPhone 앱. 28개 주제, 로그인 없이 오프라인 학습.">
+<link rel="canonical" href="https://appboong.github.io/develup/client/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DevelUp 클라이언트 — C#·Unity 게임 클라이언트 개발자 면접·실무 학습 앱">
+<meta property="og:description" content="C# 기본기부터 Unity, 렌더링, 최적화까지 하루 10분, 개념 카드와 코드 읽기 문제로 준비해요.">
+<meta property="og:url" content="https://appboong.github.io/develup/client/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://appboong.github.io/assets/develup/csharp-home.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://appboong.github.io/develup/client/#app",
+      "name": "DevelUp 클라이언트: C# 딥다이브",
+      "alternateName": ["DevelUp 클라이언트", "DevelUp Client: C# Deep Dive"],
+      "downloadUrl": "https://apps.apple.com/kr/app/id6846916444",
+      "installUrl": "https://apps.apple.com/kr/app/id6846916444",
+      "softwareVersion": "1.0.0",
+      "description": "C#과 Unity 게임 클라이언트 개발을 개발자 면접 기본기부터 실무 심화까지 하루 10분, 개념 카드와 코드 읽기 문제로 공부하는 iPhone 학습 앱. 값 형식과 참조 형식, 제네릭, LINQ, async와 await, 가비지 컬렉션과 Span, Unity 생명주기와 코루틴, 물리와 애니메이션, 게임 수학, 렌더링과 셰이더, 프로파일링, 잡·Burst·ECS, Addressables, IL2CPP, 네트워크 동기화까지 28개 주제를 다룬다.",
+      "url": "https://appboong.github.io/develup/client/",
+      "operatingSystem": "iOS 18.0 이상",
+      "applicationCategory": "EducationalApplication",
+      "inLanguage": ["ko", "en"],
+      "isAccessibleForFree": true,
+      "offers": [
+        {"@type": "Offer", "name": "무료", "price": "0", "priceCurrency": "KRW"},
+        {"@type": "Offer", "name": "프리미엄 평생 이용권 (1회 구매)", "price": "9900", "priceCurrency": "KRW"}
+      ],
+      "publisher": {"@id": "https://appboong.github.io/#org"}
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://appboong.github.io/#org",
+      "name": "AppBoong",
+      "url": "https://appboong.github.io/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "DevelUp 클라이언트는 어디서 받나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "2026년 12월 17일에 App Store에 나왔어요. App Store에서 'DevelUp 클라이언트'를 찾아 무료로 받을 수 있어요."}},
+        {"@type": "Question", "name": "어떤 내용을 배우나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "C# 언어 핵심, 런타임과 성능, Unity 핵심, 그래픽과 수학, 최적화와 제작, CS 기본까지 6개 묶음 28개 주제예요. 박싱과 제네릭, 대리자와 LINQ, async와 GC부터 MonoBehaviour 생명주기, 코루틴, 물리, 렌더링과 셰이더, 드로우 콜과 할당 줄이기, 잡·Burst·ECS, Addressables, IL2CPP, 네트워크 동기화까지 다뤄요."}},
+        {"@type": "Question", "name": "Unity를 몰라도 되나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "네. C# 언어와 런타임을 먼저 다지고 Unity로 넘어가요. 주제마다 기본기, 실무, 심화 세 단계가 있어서 처음 보는 주제도 기본기부터 시작할 수 있어요."}},
+        {"@type": "Question", "name": "무료인가요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "무료로 기본기와 실무 깊이의 카드와 문제를 모두 볼 수 있어요. 하루 목표를 넘겨 풀 때는 게이지가 필요해요. 프리미엄은 9,900원 1회 구매이고 구독이 아니에요. 사면 광고와 게이지가 없어지고 심화 깊이, 무제한 모의고사, 전체 약점 분석이 열려요."}},
+        {"@type": "Question", "name": "인터넷이나 로그인이 필요한가요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "아니요. 모든 콘텐츠가 앱 안에 있어 오프라인에서 학습할 수 있고, 계정이 없어요. 학습 기록은 기기에만 저장돼요."}},
+        {"@type": "Question", "name": "내용의 근거는 어디서 오나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "C# 언어 명세와 레퍼런스, .NET 문서와 런타임 설계 문서, Unity 매뉴얼과 스크립팅 API, 각 패키지의 공식 문서로 사실을 확인하고, 문장과 예제는 새로 썼어요."}}
+      ]
+    }
+  ]
+}
+</script>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/assets/develup/icon-csharp.png" type="image/png">
+<link rel="stylesheet" href="/assets/apps.css">
+<style>
+:root{--bg:#F5F6F7;--card:#FFFFFF;--surface:#ECEEF0;--ink:#111418;--ink2:#4A4F57;--faint:#6B717B;--accent:#0B6E99;--onAccent:#FFFFFF;--stage:#111418;--block:#111418;--blockCard:#1D2125}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1012;--card:#16191C;--surface:#1D2125;--ink:#ECEDEF;--ink2:#AEB3BA;--faint:#858B94;--accent:#5CCBF0;--onAccent:#0E1012;--stage:#1A1D21;--block:#1A1D21}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/develup/" aria-label="DevelUp 시리즈"><img src="/assets/develup-icon.svg" alt="" width="32" height="32">DevelUp</a>
+  <a class="crumb" href="/">AppBoong</a>
+  <nav aria-label="페이지 안 이동"><a href="#learn">무엇을 배우나요</a><a href="#how">어떻게 배우나요</a><a href="#price">무료와 프리미엄</a><a href="#faq">자주 묻는 질문</a></nav>
+  <a class="btn sm" href="https://apps.apple.com/kr/app/id6846916444">App Store</a>
+</header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <p class="eyebrow rise"><span class="ftile" aria-hidden="true">C#</span>App Store 이름: DevelUp 클라이언트: C# 딥다이브 · 2026-12-17 출시</p>
+    <h1 class="rise">DevelUp 클라이언트</h1>
+    <p class="lead rise" style="--d:80ms"><strong>DevelUp 클라이언트는 C#과 Unity 게임 개발을 하루 10분, 개념 카드와 코드 읽기 문제로 준비하는 iPhone 학습 앱이에요.</strong> 박싱과 GC부터 코루틴, 물리, 드로우 콜, Addressables, 네트워크 동기화까지 게임 클라이언트 면접에서 막히는 지점을 차근차근 풀어요. 로그인 없이 오프라인에서 쓰며 무료로 시작해요.</p>
+    <div class="acts rise" style="--d:160ms"><a class="btn accent" href="https://apps.apple.com/kr/app/id6846916444">App Store에서 무료로 받기</a><a class="btn ghost" href="/develup/">DevelUp 시리즈 보기</a></div>
+    <p class="note rise" style="--d:220ms">iPhone · 로그인 없이 오프라인 · 무료로 시작 · 프리미엄 9,900원 1회 구매</p>
+  </div>
+  <div class="stage rise" style="--d:120ms">
+    <img class="shot front" src="/assets/develup/csharp-home.jpg" width="506" height="1100" alt="DevelUp 클라이언트 앱의 오늘 화면" fetchpriority="high">
+  </div>
+</div>
+
+<section id="learn" class="wrap" aria-labelledby="learn-h">
+  <h2 id="learn-h" class="rise">무엇을 배우나요</h2>
+  <p class="sub rise">28개 주제, 개념 카드 824장, 문제 1,707개를 6개 묶음으로 나눠, 값 형식과 참조 형식 같은 면접 단골 질문부터 GC 할당 줄이기와 네트워크 동기화 같은 실무 심화까지 다뤄요.</p>
+  <div class="tablewrap rise"><table class="facts cmp">
+<thead><tr><th>묶음</th><th>주제</th></tr></thead>
+<tr><td>C# 언어 핵심</td><td>값 형식과 참조 형식, 클래스·레코드·패턴, 제네릭, 대리자·이벤트·람다, 컬렉션, LINQ와 반복기, null·예외·자원 정리</td></tr>
+<tr><td>런타임과 성능</td><td>async와 await, 스레드와 동기화, 가비지 컬렉션, Span과 저수준 메모리, 리플렉션과 소스 생성기</td></tr>
+<tr><td>Unity 핵심</td><td>생명주기와 게임 루프, 컴포넌트와 프리팹, 코루틴과 Awaitable, 입력과 UI, 물리, 애니메이션</td></tr>
+<tr><td>그래픽과 수학</td><td>게임 수학, 렌더링, 셰이더 기초</td></tr>
+<tr><td>최적화와 제작</td><td>프로파일링과 할당 줄이기, 잡·Burst·ECS, 에셋과 Addressables, IL2CPP·빌드·테스트, 게임 구조와 디자인 패턴, 네트워크 동기화</td></tr>
+<tr><td>CS 기본</td><td>자료구조, 운영체제, 네트워크, 보안</td></tr>
+</table></div>
+</section>
+<section id="how" class="wrap" aria-labelledby="how-h">
+  <h2 id="how-h" class="rise">어떻게 배우나요</h2>
+  <ul class="checks">
+    <li class="rise">주제마다 기본기, 실무, 심화 3단계 깊이</li>
+    <li class="rise">"이 코드는 매 프레임 할당이 생길까?"처럼 코드를 읽고 답하는 문제</li>
+    <li class="rise">메모리 배치와 프레임 흐름을 앱이 직접 그리는 도식으로</li>
+    <li class="rise">틀린 문제는 간격 반복으로 다시 나와요</li>
+    <li class="rise">모의고사와 약점 분석(무료는 주 1회 체험)</li>
+    <li class="rise">연속 학습일, 잔디, 홈 화면·잠금 화면 위젯과 알림</li>
+  </ul>
+</section>
+<section id="price" class="wrap" aria-labelledby="price-h">
+  <h2 id="price-h" class="rise">무료와 프리미엄</h2>
+  <div class="tablewrap rise"><table class="facts cmp">
+<thead><tr><th></th><th>무료</th><th>프리미엄 (9,900원, 1회 구매)</th></tr></thead>
+<tr><td>기본기·실무 깊이 카드와 문제, 복습, 오늘의 문제</td><td>전부</td><td>전부</td></tr>
+<tr><td>하루 문제 수</td><td>오늘 목표까지 무료, 그 뒤 게이지(충전·보상형 광고)</td><td>무제한</td></tr>
+<tr><td>심화 깊이</td><td>주제마다 카드 1장 미리보기</td><td>전부</td></tr>
+<tr><td>모의고사</td><td>주 1회 10문제 체험</td><td>무제한, 범위·문항 수·시간 선택</td></tr>
+<tr><td>약점 분석</td><td>1위만</td><td>전부</td></tr>
+<tr><td>광고</td><td>탭 아래 배너</td><td>없음</td></tr>
+</table></div>
+</section>
+<section id="faq" class="wrap" aria-labelledby="faq-h">
+  <div class="faq-grid">
+    <div><h2 id="faq-h" class="rise">자주 묻는 질문</h2><p class="sub rise">더 궁금한 점은 <a href="/develup/support.html">지원 페이지</a>에 있어요.</p></div>
+    <div class="faq">
+      <details class="rise"><summary>DevelUp 클라이언트는 어디서 받나요?</summary><p>2026년 12월 17일에 App Store에 나왔어요. <a href="https://apps.apple.com/kr/app/id6846916444">App Store</a>에서 무료로 받을 수 있어요.</p></details>
+      <details class="rise"><summary>어떤 내용을 배우나요?</summary><p>C# 언어 핵심, 런타임과 성능, Unity 핵심, 그래픽과 수학, 최적화와 제작, CS 기본까지 6개 묶음 28개 주제예요. 박싱과 제네릭, 대리자와 LINQ, async와 GC부터 MonoBehaviour 생명주기, 코루틴, 물리, 렌더링과 셰이더, 드로우 콜과 할당 줄이기, 잡·Burst·ECS, Addressables, IL2CPP, 네트워크 동기화까지 다뤄요.</p></details>
+      <details class="rise"><summary>Unity를 몰라도 되나요?</summary><p>네. C# 언어와 런타임을 먼저 다지고 Unity로 넘어가요. 주제마다 기본기, 실무, 심화 세 단계가 있어서 처음 보는 주제도 기본기부터 시작할 수 있어요.</p></details>
+      <details class="rise"><summary>무료인가요?</summary><p>무료로 기본기와 실무 깊이의 카드와 문제를 모두 볼 수 있어요. 하루 목표를 넘겨 풀 때는 게이지가 필요해요. 프리미엄은 9,900원 1회 구매이고 구독이 아니에요. 사면 광고와 게이지가 없어지고 심화 깊이, 무제한 모의고사, 전체 약점 분석이 열려요.</p></details>
+      <details class="rise"><summary>인터넷이나 로그인이 필요한가요?</summary><p>아니요. 모든 콘텐츠가 앱 안에 있어 오프라인에서 학습할 수 있고, 계정이 없어요. 학습 기록은 기기에만 저장돼요.</p></details>
+      <details class="rise"><summary>내용의 근거는 어디서 오나요?</summary><p>C# 언어 명세와 레퍼런스, .NET 문서와 런타임 설계 문서, Unity 매뉴얼과 스크립팅 API, 각 패키지의 공식 문서로 사실을 확인하고, 문장과 예제는 새로 썼어요.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="more-h">
+  <h2 id="more-h" class="rise" style="font-size:clamp(24px,3vw,34px)">DevelUp 다른 분야</h2>
+  <ul class="others">
+    <li class="rise"><a href="/develup/backend/"><span class="ftile" style="background:#6B4FBB;color:#fff">Py</span><div><strong>DevelUp 백엔드</strong><span>Python 백엔드</span></div></a></li>
+    <li class="rise"><a href="/develup/llm/"><span class="ftile" style="background:#13897C;color:#fff">LLM</span><div><strong>DevelUp LLM</strong><span>LLM·AI 에이전트</span></div></a></li>
+    <li class="rise"><a href="/develup/server/"><span class="ftile" style="background:#3567B5;color:#fff">Java</span><div><strong>DevelUp 서버</strong><span>Java·Spring 백엔드</span></div></a></li>
+    <li class="rise"><a href="/develup/frontend/"><span class="ftile" style="background:#986000;color:#fff">JS</span><div><strong>DevelUp 프론트엔드</strong><span>JavaScript·React</span></div></a></li>
+    <li class="rise"><a href="/develup/ios/"><span class="ftile" style="background:#C9461F;color:#fff">Swift</span><div><strong>DevelUp 모바일</strong><span>Swift·iOS</span></div></a></li>
+    <li class="rise"><a href="/develup/cs/"><span class="ftile" style="background:#A8306F;color:#fff">CS</span><div><strong>DevelUp 기본</strong><span>CS 기초 (운영체제·네트워크·DB)</span></div></a></li>
+    <li class="rise"><a href="/develup/codingtest/"><span class="ftile" style="background:#4F46E5;color:#fff">코테</span><div><strong>DevelUp 코테</strong><span>코딩테스트 알고리즘</span></div></a></li>
+    <li class="rise"><a href="/develup/system/"><span class="ftile" style="background:#8F4A36;color:#fff">Rust</span><div><strong>DevelUp 시스템</strong><span>Rust·Tokio</span></div></a></li>
+    <li class="rise"><a href="/develup/embedded/"><span class="ftile" style="background:#62680F;color:#fff">C</span><div><strong>DevelUp 임베디드</strong><span>C언어·펌웨어·RTOS</span></div></a></li>
+  </ul>
+</section>
+</main>
+
+<footer class="wrap">
+  <div class="flinks"><a class="btn sm ghost" href="/develup/support.html">지원 · Support</a><a class="btn sm ghost" href="/develup/privacy.html">개인정보처리방침 · Privacy</a><a class="btn sm ghost" href="/develup/terms.html">이용약관 · Terms</a></div>
+  <p class="big" aria-hidden="true">DevelUp<span>.</span></p>
+  <p class="legal">Unity는 Unity Technologies 또는 그 계열사의, .NET은 Microsoft 그룹 회사의 상표예요. 그 밖의 회사·제품 이름도 각 소유자의 상표이며, 이 앱은 해당 회사·단체와 제휴하거나 후원받지 않았어요. © AppBoong</p>
+  <p class="legal">마지막 업데이트: 2026-12-18</p>
+</footer>
+<script src="/assets/apps.js"></script>
+<script src="/assets/develup/from.js" data-ct="web-ko"></script>
+</body></html>
