@@ -4,8 +4,8 @@
 <meta name="description" content="언더포켓(Underpocket): 메모장·할 일·단위 변환기·타이머·일기장 화면 뒤에 사진·영상·문서를 암호화해 두는 아이폰 보관 앱. 계정·서버·광고·추적 없음. Encrypted iPhone vault behind a working disguise app.">
 <link rel="canonical" href="https://appboong.github.io/underpocket/">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F4F6F2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111A18" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F4F3EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F0F0E" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Underpocket 언더포켓 — 남이 보면 메모장, 나만 여는 금고">
 <meta property="og:description" content="Underpocket is an iPhone vault for private photos, videos and documents. It looks and works like an ordinary notes, to-do, unit converter, timer or diary app; the vault opens only with your secret gesture and PIN.">
@@ -16,16 +16,9 @@
 <link rel="apple-touch-icon" href="/assets/underpocket-icon.png">
 <link rel="stylesheet" href="/assets/apps.css">
 <style>
-:root{
-  --bg:#F4F6F2;--card:#FFFFFF;--surface:#DFEAE5;--ink:#14231F;--ink2:#50625B;--faint:#5C6F67;
-  --accent:#1F5F54;--onAccent:#FFFFFF;--stage:#1F5F54;
-  --block:#111A18;--blockInk:#E9F2EE;--blockInk2:#A4B7AF;--blockCard:#25342F;--accentOnBlock:#8ECDBD;
-}
-@media (prefers-color-scheme:dark){:root{
-  --bg:#111A18;--card:#1A2623;--surface:#25342F;--ink:#E9F2EE;--ink2:#A4B7AF;--faint:#8BA097;
-  --accent:#8ECDBD;--onAccent:#111A18;--stage:#25342F;
-  --block:#1A2623;--blockCard:#25342F;
-}}
+/* 언더포켓: 공용 종이·잉크 톤 위에 앱의 초록 하나만 accent로 둔다. */
+:root{--accent:#1F5F54;--onAccent:#FFFFFF}
+@media (prefers-color-scheme:dark){:root{--accent:#8ECDBD;--onAccent:#0F0F0E}}
 </style>
 <script type="application/ld+json">
 {
@@ -79,13 +72,15 @@
     <p class="lead rise" style="--d:80ms"><strong>언더포켓은 아이폰용 사진·영상·문서 비밀 보관 앱이에요.</strong> 실제로 쓸 수 있는 위장 화면 뒤에 금고가 숨어 있고, 정해 둔 제스처와 PIN으로만 열려요. 모든 파일은 기기 안에서 AES-256-GCM으로 암호화되고, 계정·서버·광고·추적이 없어요.</p>
     <div class="acts rise" style="--d:160ms"><a class="btn accent" href="https://apps.apple.com/kr/app/id6841391355">App Store에서 무료로 받기</a><a class="btn ghost" href="#how">어떻게 여나요?</a></div>
     <p class="note rise" style="--d:220ms">iPhone · iOS 18.0 이상 · 19개 언어 · 무료 · Premium은 월간·연간 구독(2주 무료 체험)</p>
+    <p class="ver rise" style="--d:220ms">v1.1.1 · 2026-12-17 업데이트 · 첫 출시 2026-12-01</p>
   </div>
-  <div class="stage rise" style="--d:120ms">
-    <img class="shot back l" src="/assets/underpocket/shot-2.jpg" width="598" height="1300" alt="" loading="lazy">
-    <img class="shot back r" src="/assets/underpocket/shot-4.jpg" width="598" height="1300" alt="" loading="lazy">
-    <img class="shot front" src="/assets/underpocket/shot-1.jpg" width="598" height="1300" alt="언더포켓 금고 홈 화면: 저장 공간, 사진·비디오·문서·메모 개수와 최근 사진" fetchpriority="high">
-  </div>
+  <figure class="shot rise" style="--d:120ms"><img src="/assets/underpocket/shot-1.jpg" width="598" height="1300" alt="언더포켓 금고 홈 화면: 저장 공간, 사진·비디오·문서·메모 개수와 최근 사진" fetchpriority="high"></figure>
 </div>
+
+<section class="wrap reason" aria-labelledby="reason-h">
+  <h2 id="reason-h" class="rise">만든 이유</h2>
+  <p class="rise" style="--d:60ms">사진 한 장 보여 주려고 폰을 건넬 때, 나머지는 보이지 않았으면 했어요. iPhone 숨김 앨범은 잠겨 있어도 사진 앱 안에 그대로 있어서, 아예 다른 앱처럼 보이는 금고를 만들었어요.</p>
+</section>
 
 <section id="how" class="wrap" aria-labelledby="how-h">
   <div class="split">

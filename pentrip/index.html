@@ -4,8 +4,8 @@
 <meta name="description" content="PenTrip(펜트립)은 움직이는 지도에 펜을 던져 다음 여행지를 뽑는 iPhone 앱이에요. 친구와 돌아가며 던지고, 뽑은 곳과 다녀온 곳을 정복지도와 도장으로 모아요. 계정 없이 무료로 시작해요.">
 <link rel="canonical" href="https://appboong.github.io/pentrip/">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#FFF4E6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#17131F" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F4F3EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F0F0E" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:title" content="PenTrip — 지도에 펜을 던져 여행지를 뽑아요">
 <meta property="og:description" content="뽑은 곳, 다녀온 곳을 한 장의 지도로. 친구들과 펜 한 번 던져서 여행지를 정해요.">
@@ -16,16 +16,9 @@
 <link rel="apple-touch-icon" href="/assets/pentrip-icon.png">
 <link rel="stylesheet" href="/assets/apps.css">
 <style>
-:root{
-  --bg:#FFF4E6;--card:#FFFFFF;--surface:#F6E6D2;--ink:#2B2340;--ink2:#564E6B;--faint:#736B88;
-  --accent:#E4405F;--onAccent:#FFFFFF;--stage:#CFE8FF;
-  --block:#2B2340;--blockInk:#FFF4E6;--blockInk2:#D3CBE0;--blockCard:#3A3152;--accentOnBlock:#FF8FA3;
-}
-@media (prefers-color-scheme:dark){:root{
-  --bg:#17131F;--card:#221C2E;--surface:#2E2740;--ink:#F3EEF9;--ink2:#C3BBD3;--faint:#9A92AB;
-  --accent:#FF7A90;--onAccent:#17131F;--stage:#22324A;
-  --block:#221C2E;--blockCard:#2E2740;
-}}
+/* PenTrip: 공용 종이·잉크 톤 위에 앱의 색 하나만 accent로 둔다. */
+:root{--accent:#CC2F50;--onAccent:#FFFFFF}
+@media (prefers-color-scheme:dark){:root{--accent:#FF7A90;--onAccent:#0F0F0E}}
 </style>
 <script type="application/ld+json">
 {
@@ -61,13 +54,15 @@
     <p class="lead rise" style="--d:80ms"><strong>PenTrip은 움직이는 지도에 펜을 던져 다음 여행지를 뽑는 게임이에요.</strong> 휴대폰 한 대를 돌려 가며 친구들과 던지고, 뽑은 곳과 다녀온 곳은 한 장의 정복지도로 모여요.</p>
     <div class="acts rise" style="--d:160ms"><a class="btn accent" href="https://apps.apple.com/kr/app/id6818127558">App Store에서 무료로 받기</a><a class="btn ghost" href="#how">어떻게 노나요?</a></div>
     <p class="note rise" style="--d:220ms">iPhone · iOS 16.0 이상 · 무료 · PRO는 한 번 구매(구독 아님)</p>
+    <p class="ver rise" style="--d:220ms">v1.1.0 · 2026-12-15 업데이트 · 첫 출시 2026-10-14</p>
   </div>
-  <div class="stage rise" style="--d:120ms">
-    <img class="shot back l" src="/assets/pentrip/shot-2.jpg" width="598" height="1300" alt="" loading="lazy">
-    <img class="shot back r" src="/assets/pentrip/shot-5.jpg" width="598" height="1300" alt="" loading="lazy">
-    <img class="shot front" src="/assets/pentrip/shot-1.jpg" width="598" height="1300" alt="PenTrip 화면: 친구들과 돌아가며 던진 펜이 대한민국 지도의 청주시에 꽂힌 모습" fetchpriority="high">
-  </div>
+  <figure class="shot rise" style="--d:120ms"><img src="/assets/pentrip/shot-1.jpg" width="598" height="1300" alt="PenTrip 화면: 친구들과 돌아가며 던진 펜이 대한민국 지도의 청주시에 꽂힌 모습" fetchpriority="high"></figure>
 </div>
+
+<section class="wrap reason" aria-labelledby="reason-h">
+  <h2 id="reason-h" class="rise">만든 이유</h2>
+  <p class="rise" style="--d:60ms">어디 갈지 모를 때, 여행지를 고르는 순간을 친구들과 하는 게임으로 바꾸려고 만들었어요.</p>
+</section>
 
 <section id="how" class="wrap" aria-labelledby="how-h">
   <div class="split">

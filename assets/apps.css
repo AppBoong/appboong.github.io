@@ -206,3 +206,7 @@ footer>.flinks:first-child{padding-top:40px;border-top:1px solid var(--line)}
 .doc tr:last-child td{border-bottom:1px solid var(--line)}
 .doc th{font:13px/1.5 var(--mono);color:var(--faint);font-weight:400;border-top:0}
 .doc [lang-block]>h1:first-child{margin-top:0}
+
+/* 만든 이유 (앱 소개 페이지, 메인과 같은 문장) */
+.reason h2{font:13px/1.5 var(--mono);color:var(--faint);letter-spacing:0;margin:0 0 12px}
+.reason p{font-size:clamp(20px,2.4vw,26px);line-height:1.55;letter-spacing:-.01em;max-width:30em;margin:0}
