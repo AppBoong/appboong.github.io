@@ -53,4 +53,3 @@
 ## 준비 중
 
 - [네일내일: 커플 집안일 분담](https://appboong.github.io/couplequest/): 두 사람이 집안일을 함께 정하고, 서로 확인하고, 둘이 정한 쿠폰으로 보상하는 앱. 출시 예정.
-- [GreenCheck: 물주기 기록](https://appboong.github.io/greencheck/): 식물 물주기를 한 번에 기록하는 앱. 출시 예정.
