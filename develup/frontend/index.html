@@ -131,10 +131,6 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="/assets/develup/icon-js.png" type="image/png">
 <link rel="stylesheet" href="/assets/apps.css">
-<style>
-:root{--bg:#F5F6F7;--card:#FFFFFF;--surface:#ECEEF0;--ink:#111418;--ink2:#4A4F57;--faint:#6B717B;--accent:#986000;--onAccent:#FFFFFF;--stage:#111418;--block:#111418;--blockCard:#1D2125}
-@media (prefers-color-scheme:dark){:root{--bg:#0E1012;--card:#16191C;--surface:#1D2125;--ink:#ECEDEF;--ink2:#AEB3BA;--faint:#858B94;--accent:#F2B24C;--onAccent:#0E1012;--stage:#1A1D21;--block:#1A1D21}}
-</style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -148,15 +144,14 @@
 <main>
 <div class="wrap hero">
   <div>
-    <p class="eyebrow rise"><span class="ftile" aria-hidden="true">JS</span>App Store 이름: DevelUp 프론트엔드: JS 딥다이브</p>
+    <p class="eyebrow rise"><img src="/assets/develup/icon-js.png" alt="" width="48" height="48">App Store 이름: DevelUp 프론트엔드: JS 딥다이브</p>
     <h1 class="rise">DevelUp 프론트엔드</h1>
     <p class="lead rise" style="--d:80ms"><strong>DevelUp 프론트엔드는 JavaScript와 React로 화면을 만드는 프론트엔드 개발자가 면접과 실무를 하루 10분, 개념 카드와 문제로 준비하는 iPhone 학습 앱이에요.</strong> 로그인 없이 오프라인에서 쓰고, 무료로 시작해요.</p>
     <div class="acts rise" style="--d:160ms"><a class="btn accent" href="https://apps.apple.com/kr/app/id6842736523">App Store에서 무료로 받기</a><a class="btn ghost" href="/develup/">DevelUp 시리즈 보기</a></div>
     <p class="note rise" style="--d:220ms">iPhone · 로그인 없이 오프라인 · 무료로 시작 · 프리미엄 9,900원 1회 구매</p>
+    <p class="ver rise" style="--d:220ms">v1.0.2 · 첫 출시 <time datetime="2026-12-04">2026-12-04</time></p>
   </div>
-  <div class="stage rise" style="--d:120ms">
-    <img class="shot front" src="/assets/develup/js-home.jpg" width="506" height="1100" alt="DevelUp 프론트엔드 앱의 오늘 화면" fetchpriority="high">
-  </div>
+  <figure class="shot rise" style="--d:120ms"><img src="/assets/develup/js-home.jpg" width="506" height="1100" alt="DevelUp 프론트엔드 앱의 오늘 화면" fetchpriority="high"></figure>
 </div>
 
 <section id="learn" class="wrap" aria-labelledby="learn-h">
@@ -215,15 +210,15 @@
 <section class="wrap" aria-labelledby="more-h">
   <h2 id="more-h" class="rise" style="font-size:clamp(24px,3vw,34px)">DevelUp 다른 분야</h2>
   <ul class="others">
-    <li class="rise"><a href="/develup/backend/"><span class="ftile" style="background:#6B4FBB;color:#fff">Py</span><div><strong>DevelUp 백엔드</strong><span>Python 백엔드</span></div></a></li>
-    <li class="rise"><a href="/develup/llm/"><span class="ftile" style="background:#13897C;color:#fff">LLM</span><div><strong>DevelUp LLM</strong><span>LLM·AI 에이전트</span></div></a></li>
-    <li class="rise"><a href="/develup/server/"><span class="ftile" style="background:#3567B5;color:#fff">Java</span><div><strong>DevelUp 서버</strong><span>Java·Spring 백엔드</span></div></a></li>
-    <li class="rise"><a href="/develup/ios/"><span class="ftile" style="background:#C9461F;color:#fff">Swift</span><div><strong>DevelUp 모바일</strong><span>Swift·iOS</span></div></a></li>
-    <li class="rise"><a href="/develup/cs/"><span class="ftile" style="background:#A8306F;color:#fff">CS</span><div><strong>DevelUp 기본</strong><span>CS 기초 (운영체제·네트워크·DB)</span></div></a></li>
-    <li class="rise"><a href="/develup/codingtest/"><span class="ftile" style="background:#4F46E5;color:#fff">코테</span><div><strong>DevelUp 코테</strong><span>코딩테스트 알고리즘</span></div></a></li>
-    <li class="rise"><a href="/develup/system/"><span class="ftile" style="background:#8F4A36;color:#fff">Rust</span><div><strong>DevelUp 시스템</strong><span>Rust·Tokio</span></div></a></li>
-    <li class="rise"><a href="/develup/embedded/"><span class="ftile" style="background:#62680F;color:#fff">C</span><div><strong>DevelUp 임베디드</strong><span>C언어·펌웨어·RTOS</span></div></a></li>
-    <li class="rise"><a href="/develup/client/"><span class="ftile" style="background:#0B6E99;color:#fff">C#</span><div><strong>DevelUp 클라이언트</strong><span>C#·Unity 게임 클라이언트</span></div></a></li>
+    <li class="rise"><a href="/develup/backend/"><img src="/assets/develup/icon-py.png" alt="" width="40" height="40" loading="lazy"><div><strong>DevelUp 백엔드</strong><span>Python 백엔드</span></div></a></li>
+    <li class="rise"><a href="/develup/llm/"><img src="/assets/develup/icon-llm.png" alt="" width="40" height="40" loading="lazy"><div><strong>DevelUp LLM</strong><span>LLM·AI 에이전트</span></div></a></li>
+    <li class="rise"><a href="/develup/server/"><img src="/assets/develup/icon-java.png" alt="" width="40" height="40" loading="lazy"><div><strong>DevelUp 서버</strong><span>Java·Spring 백엔드</span></div></a></li>
+    <li class="rise"><a href="/develup/ios/"><img src="/assets/develup/icon-swift.png" alt="" width="40" height="40" loading="lazy"><div><strong>DevelUp 모바일</strong><span>Swift·iOS</span></div></a></li>
+    <li class="rise"><a href="/develup/cs/"><img src="/assets/develup/icon-cs.png" alt="" width="40" height="40" loading="lazy"><div><strong>DevelUp 기본</strong><span>CS 기초 (운영체제·네트워크·DB)</span></div></a></li>
+    <li class="rise"><a href="/develup/codingtest/"><img src="/assets/develup/icon-ct.png" alt="" width="40" height="40" loading="lazy"><div><strong>DevelUp 코테</strong><span>코딩테스트 알고리즘</span></div></a></li>
+    <li class="rise"><a href="/develup/system/"><img src="/assets/develup/icon-rust.png" alt="" width="40" height="40" loading="lazy"><div><strong>DevelUp 시스템</strong><span>Rust·Tokio</span></div></a></li>
+    <li class="rise"><a href="/develup/embedded/"><img src="/assets/develup/icon-c.png" alt="" width="40" height="40" loading="lazy"><div><strong>DevelUp 임베디드</strong><span>C언어·펌웨어·RTOS</span></div></a></li>
+    <li class="rise"><a href="/develup/client/"><img src="/assets/develup/icon-csharp.png" alt="" width="40" height="40" loading="lazy"><div><strong>DevelUp 클라이언트</strong><span>C#·Unity 게임 클라이언트</span></div></a></li>
   </ul>
 </section>
 </main>
