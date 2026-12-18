@@ -1,6 +1,6 @@
 # AppBoong
 
-> AppBoong은 iPhone 앱을 만들고 App Store에서 운영해요(2026-12 기준 13개: PenTrip, ParkShot, 언더포켓, DevelUp 10종). 모든 앱은 계정 없이 써요. 대표 시리즈 DevelUp은 개발자가 면접과 실무를 하루 10분, 개념 카드와 문제로 준비하는 학습 앱이에요. 모든 DevelUp 앱은 로그인 없이 오프라인에서 쓰고, 무료로 시작하며, 프리미엄은 9,900원 1회 구매(구독 아님)예요.
+> AppBoong은 iPhone 앱을 만들고 App Store에서 운영해요(2026-12 기준 14개: PenTrip, ParkShot, 언더포켓, DevelUp 11종). 모든 앱은 계정 없이 써요. 대표 시리즈 DevelUp은 개발자가 면접과 실무를 하루 10분, 개념 카드와 문제로 준비하는 학습 앱이에요. 모든 DevelUp 앱은 로그인 없이 오프라인에서 쓰고, 무료로 시작하며, 프리미엄은 9,900원 1회 구매(구독 아님)예요.
 
 ## DevelUp 시리즈
 
@@ -17,7 +17,7 @@
 - [DevelUp 시스템](https://appboong.github.io/develup/system/): Rust 개발자 면접·실무 학습. App Store 이름 "DevelUp 시스템: Rust 딥다이브"(영어 "DevelUp System: Rust Deep Dive"), 2026-12-14 출시, 1.0.0, [App Store](https://apps.apple.com/kr/app/id6846869440), 화면 20개 언어(카드와 문제는 한국어·영어), 27개 주제(소유권·빌림과 수명·트레잇·unsafe·원자 연산·async와 Tokio·Axum·Cargo와 테스트)·개념 카드 808장·문제 1,662개, iOS 18.0 이상.
 - [DevelUp 임베디드](https://appboong.github.io/develup/embedded/): C언어·임베디드 펌웨어 개발자 면접·실무 학습. App Store 이름 "DevelUp 임베디드: C언어 딥다이브"(영어 "DevelUp Embedded: C Deep Dive"), 2026-12-17 출시, 1.0.0, [App Store](https://apps.apple.com/kr/app/id6846905246), 화면 20개 언어(카드와 문제는 한국어·영어), 27개 주제(포인터·정의되지 않은 동작·volatile·컴파일과 링크·레지스터와 인터럽트·GPIO·DMA·통신 버스·RTOS·리눅스 드라이버·부트로더·임베디드 보안)·개념 카드 792장·문제 1,654개, iOS 18.0 이상.
 - [DevelUp 클라이언트](https://appboong.github.io/develup/client/): C#·Unity 게임 클라이언트 개발자 면접·실무 학습. App Store 이름 "DevelUp 클라이언트: C# 딥다이브"(영어 "DevelUp Client: C# Deep Dive"), 2026-12-17 출시, 1.0.0, [App Store](https://apps.apple.com/kr/app/id6846916444), 화면 20개 언어(카드와 문제는 한국어·영어), 28개 주제(값 형식과 참조 형식·제네릭·LINQ·async·GC와 Span·Unity 생명주기·코루틴·물리·렌더링과 셰이더·프로파일링·잡과 Burst·Addressables·IL2CPP·네트워크 동기화)·개념 카드 824장·문제 1,707개, iOS 18.0 이상.
-- 출시 예정: DevelUp 코틀린(Kotlin).
+- [DevelUp 코틀린](https://appboong.github.io/develup/kotlin/): Kotlin 앱 개발자 면접·실무 학습. App Store 이름 "DevelUp 모바일: Kotlin 딥다이브"(영어 "DevelUp App: Kotlin Deep Dive"), 홈 화면 이름 DevelUp 코틀린. 2026-12-18 출시, 1.0.0, [App Store](https://apps.apple.com/kr/app/id6847421824), 화면 20개 언어(카드와 문제는 한국어·영어), 28개 주제(널 안전성·제네릭과 변성·코루틴과 구조화된 동시성·Flow와 StateFlow·Compose와 리컴포지션·앱 아키텍처와 ViewModel·의존성 주입·Room과 DataStore·테스트·Gradle 빌드와 모듈화·Kotlin Multiplatform)·개념 카드 805장·문제 1,711개, iOS 18.0 이상.
 
 ## 공통 사실
 
