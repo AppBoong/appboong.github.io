@@ -65,13 +65,14 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="/assets/develup/icon-swift.png" type="image/png">
 <link rel="stylesheet" href="/assets/apps.css">
+<link rel="stylesheet" href="/assets/develup/quiz.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <header class="wrap bar">
   <a class="brand" href="/develup/" aria-label="DevelUp 시리즈"><img src="/assets/develup-icon.svg" alt="" width="32" height="32">DevelUp</a>
   <a class="crumb" href="/">AppBoong</a>
-  <nav aria-label="페이지 안 이동"><a href="#learn">무엇을 배우나요</a><a href="#how">어떻게 배우나요</a><a href="#price">무료와 프리미엄</a><a href="#faq">자주 묻는 질문</a></nav>
+  <nav aria-label="페이지 안 이동"><a href="#quiz">한 문제 풀기</a><a href="#learn">무엇을 배우나요</a><a href="#how">어떻게 배우나요</a><a href="#price">무료와 프리미엄</a><a href="#faq">자주 묻는 질문</a></nav>
   <a class="btn sm" href="https://apps.apple.com/kr/app/id6839961903">App Store</a>
 </header>
 
@@ -80,6 +81,7 @@
   <div>
     <p class="eyebrow rise"><img src="/assets/develup/icon-swift.png" alt="" width="48" height="48">App Store 이름: DevelUp 모바일: iOS 딥다이브 · 20개 언어</p>
     <h1 class="rise">DevelUp 모바일 (Swift·iOS)</h1>
+    <p class="promise rise" style="--d:60ms">AI가 쓴 코드도 판단하는 개발 기본기</p>
     <p class="lead rise" style="--d:80ms"><strong>DevelUp (Swift·iOS)는 Swift로 앱을 만드는 iOS 개발자가 면접과 실무를 하루 10분, 개념 카드와 문제로 준비하는 iPhone 학습 앱이에요.</strong> 로그인 없이 오프라인에서 쓰고, 무료로 시작해요.</p>
     <div class="acts rise" style="--d:160ms"><a class="btn accent" href="https://apps.apple.com/kr/app/id6839961903">App Store에서 무료로 받기</a><a class="btn ghost" href="/develup/">DevelUp 시리즈 보기</a></div>
     <p class="note rise" style="--d:220ms">iPhone · 로그인 없이 오프라인 · 무료로 시작 · 프리미엄 9,900원 1회 구매</p>
@@ -87,6 +89,29 @@
   </div>
   <figure class="shot rise" style="--d:120ms"><img src="/assets/develup/swift-home.jpg" width="506" height="1100" alt="DevelUp (Swift·iOS) 앱의 오늘 화면" fetchpriority="high"></figure>
 </div>
+
+<section id="quiz" class="wrap" aria-labelledby="quiz-h">
+  <h2 id="quiz-h" class="rise">앱에 있는 문제, 하나 풀어 보세요</h2>
+  <p class="sub rise">「값 타입과 참조 타입」 주제의 첫 단계 문제예요. 고르면 바로 해설이 나와요.</p>
+  <div class="qbox rise" id="qbox">
+    <p class="qmeta">Swift · 코드 읽기</p>
+    <h3>이 코드의 출력은?</h3>
+<pre><code>struct Goal { var minutes = 0 }
+var a = Goal()
+var b = a
+b.minutes = 10
+print(a.minutes)</code></pre>
+      <div class="opts" role="group" aria-label="보기">
+        <button class="opt" type="button" data-ok="1"><b>A</b><span><code>0</code></span></button>
+        <button class="opt" type="button"><b>B</b><span><code>10</code></span></button>
+        <button class="opt" type="button"><b>C</b><span>컴파일 오류</span></button>
+        <button class="opt" type="button"><b>D</b><span><code>nil</code></span></button>
+      </div>
+    <div class="why" hidden aria-live="polite"><strong></strong><p>struct는 값 타입이라 <code>var b = a</code>에서 값이 복사돼요. <code>b</code>를 바꿔도 <code>a</code>는 0 그대로예요. <code>Goal</code>이 class였다면 10이 나와요.</p></div>
+    <a class="btn accent qnext" href="https://apps.apple.com/kr/app/id6839961903">App Store에서 받고 이어서 풀기</a>
+    <details class="nojs-answer"><summary>정답 보기</summary><p>A. struct는 값 타입이라 <code>var b = a</code>에서 값이 복사돼요. <code>b</code>를 바꿔도 <code>a</code>는 0 그대로예요. <code>Goal</code>이 class였다면 10이 나와요.</p></details>
+  </div>
+</section>
 
 <section id="nums" class="wrap" aria-labelledby="nums-h">
   <h2 id="nums-h" class="rise">숫자로 보면</h2>
@@ -165,8 +190,9 @@
   <nav class="flinks" aria-label="DevelUp 채널"><a class="btn sm ghost" href="https://www.youtube.com/@develupp" rel="me noopener" target="_blank">유튜브</a><a class="btn sm ghost" href="https://www.instagram.com/develup_deepdive/" rel="me noopener" target="_blank">인스타그램</a><a class="btn sm ghost" href="https://www.threads.com/@develup_deepdive" rel="me noopener" target="_blank">스레드</a><a class="btn sm ghost" href="https://velog.io/@powerhotdog" rel="me noopener" target="_blank">velog</a></nav>
   <p class="big" aria-hidden="true">DevelUp<span>.</span></p>
   <p class="legal">Swift, Xcode, iOS는 Apple Inc.의 상표이며, 이 앱은 Apple과 제휴하거나 후원받지 않았어요. © AppBoong</p>
-  <p class="legal">마지막 업데이트: 2026-12-01</p>
+  <p class="legal">마지막 업데이트: 2026-12-23</p>
 </footer>
 <script src="/assets/apps.js"></script>
+<script src="/assets/develup/quiz.js"></script>
 <script src="/assets/develup/from.js" data-ct="web-ko"></script>
 </body></html>
