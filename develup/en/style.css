@@ -44,6 +44,7 @@ h2[tabindex="-1"]:focus{outline:none}
 .hero{display:grid;gap:48px;padding-top:48px;padding-bottom:32px;align-items:center}
 .hero h1{font-size:clamp(36px,9.6vw,72px);line-height:1.1;letter-spacing:-.035em;margin:0}
 .lead{font-size:19px;line-height:1.65;color:var(--ink2);max-width:30em;margin:24px 0 0}
+.kicker{font:13px/1.5 var(--mono);color:var(--faint);margin:0 0 12px}
 .note{font:13px/1.7 var(--mono);color:var(--faint);margin:20px 0 0}
 .hero .shot{margin:0;justify-self:center;width:min(300px,72%)}
 .hero .shot img{width:100%;border-radius:20px;border:1px solid var(--line)}
