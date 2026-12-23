@@ -37,16 +37,16 @@
       "name": "DevelUp 앱 시리즈",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "url": "https://appboong.github.io/develup/backend/", "name": "DevelUp 백엔드 — Python 백엔드 개발자 면접·실무 학습"},
-        {"@type": "ListItem", "position": 2, "url": "https://appboong.github.io/develup/llm/", "name": "DevelUp AI — LLM·AI 에이전트 면접·실무 학습"},
-        {"@type": "ListItem", "position": 3, "url": "https://appboong.github.io/develup/server/", "name": "DevelUp 서버 — Java·Spring 백엔드 개발자 면접·실무 학습"},
-        {"@type": "ListItem", "position": 4, "url": "https://appboong.github.io/develup/frontend/", "name": "DevelUp 프론트엔드 — JavaScript·React 프론트엔드 개발자 면접·실무 학습"},
-        {"@type": "ListItem", "position": 5, "url": "https://appboong.github.io/develup/ios/", "name": "DevelUp (Swift·iOS) — iOS 개발자 면접·실무 학습"},
-        {"@type": "ListItem", "position": 6, "url": "https://appboong.github.io/develup/cs/", "name": "DevelUp 기본 — CS 기초(운영체제·네트워크·DB·자료구조) 면접·실무 학습"},
-        {"@type": "ListItem", "position": 7, "url": "https://appboong.github.io/develup/codingtest/", "name": "DevelUp 코테 — 코딩테스트 알고리즘 학습"},
+        {"@type": "ListItem", "position": 2, "url": "https://appboong.github.io/develup/server/", "name": "DevelUp 서버 — Java·Spring 백엔드 개발자 면접·실무 학습"},
+        {"@type": "ListItem", "position": 3, "url": "https://appboong.github.io/develup/frontend/", "name": "DevelUp 프론트엔드 — JavaScript·React 프론트엔드 개발자 면접·실무 학습"},
+        {"@type": "ListItem", "position": 4, "url": "https://appboong.github.io/develup/ios/", "name": "DevelUp (Swift·iOS) — iOS 개발자 면접·실무 학습"},
+        {"@type": "ListItem", "position": 5, "url": "https://appboong.github.io/develup/kotlin/", "name": "DevelUp 코틀린 — Kotlin 앱 개발자 면접·실무 학습"},
+        {"@type": "ListItem", "position": 6, "url": "https://appboong.github.io/develup/client/", "name": "DevelUp 클라이언트 — C#·Unity 게임 클라이언트 개발자 면접·실무 학습"},
+        {"@type": "ListItem", "position": 7, "url": "https://appboong.github.io/develup/llm/", "name": "DevelUp AI — LLM·AI 에이전트 면접·실무 학습"},
         {"@type": "ListItem", "position": 8, "url": "https://appboong.github.io/develup/system/", "name": "DevelUp 시스템 — Rust 개발자 면접·실무 학습"},
         {"@type": "ListItem", "position": 9, "url": "https://appboong.github.io/develup/embedded/", "name": "DevelUp 임베디드 — C언어·펌웨어 개발자 면접·실무 학습"},
-        {"@type": "ListItem", "position": 10, "url": "https://appboong.github.io/develup/client/", "name": "DevelUp 클라이언트 — C#·Unity 게임 클라이언트 개발자 면접·실무 학습"},
-        {"@type": "ListItem", "position": 11, "url": "https://appboong.github.io/develup/kotlin/", "name": "DevelUp 코틀린 — Kotlin 앱 개발자 면접·실무 학습"}
+        {"@type": "ListItem", "position": 10, "url": "https://appboong.github.io/develup/cs/", "name": "DevelUp 기본 — CS 기초(운영체제·네트워크·DB·자료구조) 면접·실무 학습"},
+        {"@type": "ListItem", "position": 11, "url": "https://appboong.github.io/develup/codingtest/", "name": "DevelUp 코테 — 코딩테스트 알고리즘 학습"}
       ]
     }
   ]
@@ -141,7 +141,8 @@ code{font:14px/1.65 var(--mono)}
 .why.ok strong{color:var(--ok)}.why.no strong{color:var(--bad)}
 .why p{margin:0;color:var(--ink2);font-size:16px}
 .js .edge[hidden],#edgeBtn[hidden]{display:none}
-#edgeBtn{margin-top:16px}
+#edgeBtn,#quizNext{margin-top:16px}
+#quizNext[hidden]{display:none}
 .habits,.loop ol{list-style:none;margin:0;padding:0;counter-reset:n}
 .habits li,.loop li{counter-increment:n;display:grid;grid-template-columns:32px minmax(0,1fr);gap:4px 12px;padding:20px 0;border-top:1px solid var(--line)}
 .habits li::before,.loop li::before{content:counter(n,decimal-leading-zero);grid-row:span 2;font:13px/1.9 var(--mono);color:var(--faint)}
@@ -153,10 +154,12 @@ code{font:14px/1.65 var(--mono)}
 @media (min-width:960px){.basics{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px}.rbox,.qbox{padding:32px}.habits li:first-child{border-top:0;padding-top:4px}}
 
 /* 앱 시리즈 */
-.apps{list-style:none;margin:40px 0 0;padding:0;border-bottom:1px solid var(--line)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.grp{font-size:20px;line-height:1.4;letter-spacing:-.01em;margin:48px 0 0;scroll-margin-top:24px}
+.apps{list-style:none;margin:16px 0 0;padding:0;border-bottom:1px solid var(--line)}
 .app{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;padding:24px 0;border-top:1px solid var(--line)}
 .app .icon{width:48px;height:48px;border-radius:11px}
-.app h3{font-size:21px;line-height:1.3;letter-spacing:-.015em;margin:0}
+.app h4{font-weight:600;font-size:21px;line-height:1.3;letter-spacing:-.015em;margin:0}
 .app .store{margin:2px 0 0;font-size:14px;color:var(--faint)}
 .app .what{margin:8px 0 0;color:var(--ink2);max-width:36em}
 .app .nums{margin:8px 0 0;font-size:15px;color:var(--ink2);font-variant-numeric:tabular-nums}
@@ -238,7 +241,7 @@ footer>.flinks:first-child{padding-top:40px;border-top:1px solid var(--line)}
     <svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" fill="#111418"/><g transform="translate(225 225) scale(19.1333)"><rect x="1" y="21" width="8" height="8" rx="2" fill="#6CC48B"/><rect x="11" y="21" width="8" height="8" rx="2" fill="#38A85F"/><rect x="11" y="11" width="8" height="8" rx="2" fill="#38A85F"/><rect x="21" y="21" width="8" height="8" rx="2" fill="#6FD493"/><rect x="21" y="11" width="8" height="8" rx="2" fill="#6FD493"/><clipPath id="dtop0"><rect x="21" y="1" width="8" height="8" rx="2"/></clipPath><g clip-path="url(#dtop0)"><rect x="21" y="1" width="1.7" height="8" fill="#A48BF0"/><rect x="22.6" y="1" width="1.7" height="8" fill="#4FC1B4"/><rect x="24.2" y="1" width="1.7" height="8" fill="#7BA7E8"/><rect x="25.8" y="1" width="1.7" height="8" fill="#F2B24C"/><rect x="27.4" y="1" width="1.6" height="8" fill="#FF7A50"/></g></g></svg>
     DevelUp
   </a>
-  <nav aria-label="페이지 안 이동"><a href="#basics">왜 기초인가</a><a href="#apps">앱 시리즈</a><a href="#next">앞으로 나올 앱</a><a href="#quiz">한 문제 풀기</a><a href="#price">무료와 프리미엄</a><a href="#faq">자주 묻는 질문</a></nav>
+  <nav aria-label="페이지 안 이동"><a href="#basics">왜 기초인가</a><a href="#quiz">한 문제 풀기</a><a href="#apps">앱 시리즈</a><a href="#price">무료와 프리미엄</a><a href="#next">앞으로 나올 앱</a><a href="#faq">자주 묻는 질문</a></nav>
   <a class="btn sm" href="#apps">앱 고르기</a>
 </header>
 
@@ -297,111 +300,6 @@ footer>.flinks:first-child{padding-top:40px;border-top:1px solid var(--line)}
   <p class="tie rise"><b>DevelUp은 이 판단력을 기르는 곳이에요.</b> 코드 읽기 문제로 실행 결과를 직접 따라가고, 개념 카드로 왜 그렇게 되는지 이해하고, 잊을 즈음 다시 꺼내 봐요. <a href="#quiz">한 문제 풀어 보기</a></p>
 </section>
 
-<section id="apps" class="wrap" aria-labelledby="apps-h">
-  <h2 id="apps-h" class="rise">분야마다 앱이 하나씩</h2>
-  <p class="sub rise">준비하는 면접에 맞는 앱 하나를 골라 시작하세요. 모든 앱이 같은 방식으로 공부해요.</p>
-  <ul class="apps">
-    <li class="rise"><article class="app">
-      <img class="icon" src="/assets/develup/icon-py.png" alt="" width="64" height="64">
-      <div><h3>DevelUp 백엔드</h3><p class="store">App Store 이름 「DevelUp 백엔드: Python 딥다이브」</p>
-        <p class="what">Python 객체 모델부터 asyncio, Django·FastAPI, DB, 배포와 운영까지</p>
-        <p class="nums">23개 주제 · 개념 카드 708장 · 문제 1,591개</p>
-        <p class="ver">v1.0.4 · 첫 출시 <time datetime="2026-12-03">2026-12-03</time></p></div>
-      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6840980829?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/backend/">자세히 보기</a></div>
-    </article></li>
-    <li class="rise"><article class="app">
-      <img class="icon" src="/assets/develup/icon-llm.png" alt="" width="64" height="64">
-      <div><h3>DevelUp AI</h3><p class="store">App Store 이름 「DevelUp AI: LLM 딥다이브」</p>
-        <p class="what">LLM, 도구 호출, RAG, MCP, 평가와 운영까지</p>
-        <p class="nums">23개 주제 · 개념 카드 626장 · 문제 1,742개</p>
-        <p class="ver">v1.0.4 · 첫 출시 <time datetime="2026-12-01">2026-12-01</time></p></div>
-      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6841515546?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/llm/">자세히 보기</a></div>
-    </article></li>
-    <li class="rise"><article class="app">
-      <img class="icon" src="/assets/develup/icon-java.png" alt="" width="64" height="64">
-      <div><h3>DevelUp 서버</h3><p class="store">App Store 이름 「DevelUp 서버: Java 딥다이브」</p>
-        <p class="what">Java 언어와 JVM부터 Spring, JPA, 트랜잭션, 운영까지</p>
-        <p class="nums">28개 주제 · 개념 카드 758장 · 문제 1,611개</p>
-        <p class="ver">v1.0.2 · 첫 출시 <time datetime="2026-12-06">2026-12-06</time></p></div>
-      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6842347266?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/server/">자세히 보기</a></div>
-    </article></li>
-    <li class="rise"><article class="app">
-      <img class="icon" src="/assets/develup/icon-js.png" alt="" width="64" height="64">
-      <div><h3>DevelUp 프론트엔드</h3><p class="store">App Store 이름 「DevelUp 프론트엔드: JS 딥다이브」</p>
-        <p class="what">JavaScript 언어와 이벤트 루프부터 브라우저, React, 성능, 운영까지</p>
-        <p class="nums">28개 주제 · 개념 카드 758장 · 문제 2,097개</p>
-        <p class="ver">v1.0.2 · 첫 출시 <time datetime="2026-12-04">2026-12-04</time></p></div>
-      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6842736523?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/frontend/">자세히 보기</a></div>
-    </article></li>
-    <li class="rise"><article class="app">
-      <img class="icon" src="/assets/develup/icon-swift.png" alt="" width="64" height="64">
-      <div><h3>DevelUp 모바일</h3><p class="store">App Store 이름 「DevelUp 모바일: iOS 딥다이브」</p>
-        <p class="what">Swift 기본기부터 동시성, SwiftUI, 아키텍처, 배포까지</p>
-        <p class="nums">27개 주제 · 개념 카드 840장 · 문제 1,884개</p>
-        <p class="ver">v1.0.5 · 첫 출시 <time datetime="2026-11-30">2026-11-30</time></p></div>
-      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6839961903?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/ios/">자세히 보기</a></div>
-    </article></li>
-    <li class="rise"><article class="app">
-      <img class="icon" src="/assets/develup/icon-cs.png" alt="" width="64" height="64">
-      <div><h3>DevelUp 기본</h3><p class="store">App Store 이름 「DevelUp 기본: CS 딥다이브」</p>
-        <p class="what">컴퓨터 구조, 운영체제, 네트워크, DB, 자료구조부터 시스템 설계까지. 언어와 상관없는 CS 기초</p>
-        <p class="nums">36개 주제 · 개념 카드 912장 · 문제 2,418개</p>
-        <p class="ver">v1.0.1 · 첫 출시 <time datetime="2026-12-10">2026-12-10</time></p></div>
-      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6844862041?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/cs/">자세히 보기</a></div>
-    </article></li>
-    <li class="rise"><article class="app">
-      <img class="icon" src="/assets/develup/icon-ct.png" alt="" width="64" height="64">
-      <div><h3>DevelUp 코테</h3><p class="store">App Store 이름 「DevelUp 코테: 알고리즘 딥다이브」</p>
-        <p class="what">투 포인터, BFS·DFS, 동적 계획법까지 코딩테스트 패턴을 단계로 쪼개 풀어요. 코드는 지원하는 언어 중 고른 언어로</p>
-        <p class="nums">패턴 23개 · 개념 카드 358장 · 문항 1,615개</p>
-        <p class="ver">v1.0.0 · 첫 출시 <time datetime="2026-12-15">2026-12-15</time></p></div>
-      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6841912177?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/codingtest/">자세히 보기</a></div>
-    </article></li>
-    <li class="rise"><article class="app">
-      <img class="icon" src="/assets/develup/icon-rust.png" alt="" width="64" height="64">
-      <div><h3>DevelUp 시스템</h3><p class="store">App Store 이름 「DevelUp 시스템: Rust 딥다이브」</p>
-        <p class="what">Rust 소유권과 수명부터 트레잇, unsafe, 원자 연산, async와 Tokio까지</p>
-        <p class="nums">27개 주제 · 개념 카드 808장 · 문제 1,662개</p>
-        <p class="ver">v1.0.0 · 첫 출시 <time datetime="2026-12-14">2026-12-14</time></p></div>
-      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6846869440?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/system/">자세히 보기</a></div>
-    </article></li>
-    <li class="rise"><article class="app">
-      <img class="icon" src="/assets/develup/icon-c.png" alt="" width="64" height="64">
-      <div><h3>DevelUp 임베디드</h3><p class="store">App Store 이름 「DevelUp 임베디드: C언어 딥다이브」</p>
-        <p class="what">C 포인터와 정의되지 않은 동작부터 volatile, 인터럽트, RTOS, 부트로더까지</p>
-        <p class="nums">27개 주제 · 개념 카드 792장 · 문제 1,654개</p>
-        <p class="ver">v1.0.0 · 첫 출시 <time datetime="2026-12-17">2026-12-17</time></p></div>
-      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6846905246?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/embedded/">자세히 보기</a></div>
-    </article></li>
-    <li class="rise"><article class="app">
-      <img class="icon" src="/assets/develup/icon-csharp.png" alt="" width="64" height="64">
-      <div><h3>DevelUp 클라이언트</h3><p class="store">App Store 이름 「DevelUp 클라이언트: C# 딥다이브」</p>
-        <p class="what">C# 값 형식과 GC부터 Unity 생명주기, 물리, 렌더링, 최적화, 네트워크 동기화까지</p>
-        <p class="nums">28개 주제 · 개념 카드 824장 · 문제 1,707개</p>
-        <p class="ver">v1.0.0 · 첫 출시 <time datetime="2026-12-17">2026-12-17</time></p></div>
-      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6846916444?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/client/">자세히 보기</a></div>
-    </article></li>
-    <li class="rise"><article class="app">
-      <img class="icon" src="/assets/develup/icon-kotlin.png" alt="" width="64" height="64">
-      <div><h3>DevelUp 코틀린</h3><p class="store">App Store 이름 「DevelUp 모바일: Kotlin 딥다이브」</p>
-        <p class="what">Kotlin 널 안전성과 코루틴부터 Flow, Compose, 앱 아키텍처, 빌드와 출시까지</p>
-        <p class="nums">28개 주제 · 개념 카드 805장 · 문제 1,711개</p>
-        <p class="ver">v1.0.0 · 첫 출시 <time datetime="2026-12-18">2026-12-18</time></p></div>
-      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6847421824?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/kotlin/">자세히 보기</a></div>
-    </article></li>
-  </ul>
-</section>
-
-<section id="next" class="wrap" aria-labelledby="next-h">
-  <h2 id="next-h" class="rise">앱도, 내용도 계속 늘어나요</h2>
-  <p class="sub rise">DevelUp은 한 번 내놓고 끝나는 앱이 아니에요. 분야별 앱을 하나씩 더하고, 이미 나온 앱의 카드와 문제도 계속 고치고 채워요.</p>
-  <ul class="soon rise">
-    <li><div><h3>더 많은 분야</h3><p>면접과 실무에서 자주 묻는 분야를 골라 앱을 하나씩 늘려 가요.</p></div><span class="st">준비 중</span></li>
-    <li><div><h3>Android 앱</h3><p>지금은 iPhone 앱이에요. Android에서도 같은 공부를 할 수 있도록 준비하고 있어요.</p></div><span class="st">출시 예정</span></li>
-  </ul>
-  <p class="upd rise"><span><b>꾸준히 업데이트해요.</b> 공식 문서가 바뀌면 카드와 해설을 맞추고, 오류 신고는 확인한 뒤 다음 업데이트에 반영해요.</span><span class="mono">마지막 업데이트 <time datetime="2026-12-19">2026-12-19</time></span></p>
-</section>
-
 <section id="quiz" class="wrap" aria-labelledby="quiz-h">
   <h2 id="quiz-h" class="rise">앱에 있는 문제, 하나 풀어 보세요</h2>
   <p class="sub rise">DevelUp 프론트엔드의 「타입과 값, 형 변환」 기본기 문제예요. 코드를 읽고 출력을 고르면 바로 해설이 나와요.</p>
@@ -421,6 +319,7 @@ console.log(b.n);</code></pre>
         <button class="opt" type="button" data-ok="1"><b>C</b><code>5, 9</code></button>
       </div>
       <div class="why" id="why" hidden aria-live="polite"><strong></strong><p><code>b = a</code>는 참조를 복사하므로 <code>a</code>와 <code>b</code>는 같은 객체를 가리켜요. 그래서 <code>b.n = 5</code>는 그 객체를 고쳐요. 다음 줄의 <code>b = { n: 9 }</code>는 <code>b</code>에 새 객체를 넣을 뿐이라 <code>a.n</code>은 5로 남고, <code>b.n</code>은 9예요.</p></div>
+      <a class="btn accent" id="quizNext" href="#apps">내 분야 앱에서 이어서 풀기</a>
       <details class="nojs-answer" id="nojs"><summary>정답 보기</summary><p>C. <code>5, 9</code></p></details>
     </div>
     <img class="qshot rise" style="--d:100ms" src="/assets/develup/js-quiz.jpg" width="506" height="1100" alt="DevelUp 프론트엔드 앱의 문제 풀이 화면: 같은 문제에서 5, 9를 골라 정답 해설이 나온 모습" loading="lazy">
@@ -441,6 +340,112 @@ console.log(b.n);</code></pre>
   </div>
 </section>
 
+<section id="apps" class="wrap" aria-labelledby="apps-h">
+  <h2 id="apps-h" class="rise">분야마다 앱이 하나씩</h2>
+  <p class="sub rise">준비하는 면접에 맞는 앱 하나를 골라 시작하세요. 모든 앱이 같은 방식으로 공부해요.</p>
+  <nav class="jump rise" aria-label="분야 고르기"><a class="btn sm ghost" href="#g-server">백엔드·서버</a><a class="btn sm ghost" href="#g-client">프론트엔드·앱·게임</a><a class="btn sm ghost" href="#g-ai">AI·시스템·임베디드</a><a class="btn sm ghost" href="#g-base">CS 기초·코딩테스트</a></nav>
+  <h3 class="grp" id="g-server">백엔드·서버</h3>
+  <ul class="apps">
+    <li class="rise"><article class="app">
+      <img class="icon" src="/assets/develup/icon-py.png" alt="" width="64" height="64">
+      <div><h4>DevelUp 백엔드</h4><p class="store">App Store 이름 「DevelUp 백엔드: Python 딥다이브」</p>
+        <p class="what">Python 객체 모델부터 asyncio, Django·FastAPI, DB, 배포와 운영까지</p>
+        <p class="nums">23개 주제 · 개념 카드 708장 · 문제 1,591개</p>
+        <p class="ver">v1.0.4 · 첫 출시 <time datetime="2026-12-03">2026-12-03</time></p></div>
+      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6840980829?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/backend/">자세히 보기</a></div>
+    </article></li>
+    <li class="rise"><article class="app">
+      <img class="icon" src="/assets/develup/icon-java.png" alt="" width="64" height="64">
+      <div><h4>DevelUp 서버</h4><p class="store">App Store 이름 「DevelUp 서버: Java 딥다이브」</p>
+        <p class="what">Java 언어와 JVM부터 Spring, JPA, 트랜잭션, 운영까지</p>
+        <p class="nums">28개 주제 · 개념 카드 758장 · 문제 1,611개</p>
+        <p class="ver">v1.0.2 · 첫 출시 <time datetime="2026-12-06">2026-12-06</time></p></div>
+      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6842347266?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/server/">자세히 보기</a></div>
+    </article></li>
+  </ul>
+  <h3 class="grp" id="g-client">프론트엔드·앱·게임</h3>
+  <ul class="apps">
+    <li class="rise"><article class="app">
+      <img class="icon" src="/assets/develup/icon-js.png" alt="" width="64" height="64">
+      <div><h4>DevelUp 프론트엔드</h4><p class="store">App Store 이름 「DevelUp 프론트엔드: JS 딥다이브」</p>
+        <p class="what">JavaScript 언어와 이벤트 루프부터 브라우저, React, 성능, 운영까지</p>
+        <p class="nums">28개 주제 · 개념 카드 758장 · 문제 2,097개</p>
+        <p class="ver">v1.0.2 · 첫 출시 <time datetime="2026-12-04">2026-12-04</time></p></div>
+      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6842736523?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/frontend/">자세히 보기</a></div>
+    </article></li>
+    <li class="rise"><article class="app">
+      <img class="icon" src="/assets/develup/icon-swift.png" alt="" width="64" height="64">
+      <div><h4>DevelUp 모바일</h4><p class="store">App Store 이름 「DevelUp 모바일: iOS 딥다이브」</p>
+        <p class="what">Swift 기본기부터 동시성, SwiftUI, 아키텍처, 배포까지</p>
+        <p class="nums">27개 주제 · 개념 카드 840장 · 문제 1,884개</p>
+        <p class="ver">v1.0.5 · 첫 출시 <time datetime="2026-11-30">2026-11-30</time></p></div>
+      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6839961903?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/ios/">자세히 보기</a></div>
+    </article></li>
+    <li class="rise"><article class="app">
+      <img class="icon" src="/assets/develup/icon-kotlin.png" alt="" width="64" height="64">
+      <div><h4>DevelUp 코틀린</h4><p class="store">App Store 이름 「DevelUp 모바일: Kotlin 딥다이브」</p>
+        <p class="what">Kotlin 널 안전성과 코루틴부터 Flow, Compose, 앱 아키텍처, 빌드와 출시까지</p>
+        <p class="nums">28개 주제 · 개념 카드 805장 · 문제 1,711개</p>
+        <p class="ver">v1.0.0 · 첫 출시 <time datetime="2026-12-18">2026-12-18</time></p></div>
+      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6847421824?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/kotlin/">자세히 보기</a></div>
+    </article></li>
+    <li class="rise"><article class="app">
+      <img class="icon" src="/assets/develup/icon-csharp.png" alt="" width="64" height="64">
+      <div><h4>DevelUp 클라이언트</h4><p class="store">App Store 이름 「DevelUp 클라이언트: C# 딥다이브」</p>
+        <p class="what">C# 값 형식과 GC부터 Unity 생명주기, 물리, 렌더링, 최적화, 네트워크 동기화까지</p>
+        <p class="nums">28개 주제 · 개념 카드 824장 · 문제 1,707개</p>
+        <p class="ver">v1.0.0 · 첫 출시 <time datetime="2026-12-17">2026-12-17</time></p></div>
+      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6846916444?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/client/">자세히 보기</a></div>
+    </article></li>
+  </ul>
+  <h3 class="grp" id="g-ai">AI·시스템·임베디드</h3>
+  <ul class="apps">
+    <li class="rise"><article class="app">
+      <img class="icon" src="/assets/develup/icon-llm.png" alt="" width="64" height="64">
+      <div><h4>DevelUp AI</h4><p class="store">App Store 이름 「DevelUp AI: LLM 딥다이브」</p>
+        <p class="what">LLM, 도구 호출, RAG, MCP, 평가와 운영까지</p>
+        <p class="nums">23개 주제 · 개념 카드 626장 · 문제 1,742개</p>
+        <p class="ver">v1.0.4 · 첫 출시 <time datetime="2026-12-01">2026-12-01</time></p></div>
+      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6841515546?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/llm/">자세히 보기</a></div>
+    </article></li>
+    <li class="rise"><article class="app">
+      <img class="icon" src="/assets/develup/icon-rust.png" alt="" width="64" height="64">
+      <div><h4>DevelUp 시스템</h4><p class="store">App Store 이름 「DevelUp 시스템: Rust 딥다이브」</p>
+        <p class="what">Rust 소유권과 수명부터 트레잇, unsafe, 원자 연산, async와 Tokio까지</p>
+        <p class="nums">27개 주제 · 개념 카드 808장 · 문제 1,662개</p>
+        <p class="ver">v1.0.0 · 첫 출시 <time datetime="2026-12-14">2026-12-14</time></p></div>
+      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6846869440?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/system/">자세히 보기</a></div>
+    </article></li>
+    <li class="rise"><article class="app">
+      <img class="icon" src="/assets/develup/icon-c.png" alt="" width="64" height="64">
+      <div><h4>DevelUp 임베디드</h4><p class="store">App Store 이름 「DevelUp 임베디드: C언어 딥다이브」</p>
+        <p class="what">C 포인터와 정의되지 않은 동작부터 volatile, 인터럽트, RTOS, 부트로더까지</p>
+        <p class="nums">27개 주제 · 개념 카드 792장 · 문제 1,654개</p>
+        <p class="ver">v1.0.0 · 첫 출시 <time datetime="2026-12-17">2026-12-17</time></p></div>
+      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6846905246?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/embedded/">자세히 보기</a></div>
+    </article></li>
+  </ul>
+  <h3 class="grp" id="g-base">CS 기초·코딩테스트</h3>
+  <ul class="apps">
+    <li class="rise"><article class="app">
+      <img class="icon" src="/assets/develup/icon-cs.png" alt="" width="64" height="64">
+      <div><h4>DevelUp 기본</h4><p class="store">App Store 이름 「DevelUp 기본: CS 딥다이브」</p>
+        <p class="what">컴퓨터 구조, 운영체제, 네트워크, DB, 자료구조부터 시스템 설계까지. 언어와 상관없는 CS 기초</p>
+        <p class="nums">36개 주제 · 개념 카드 912장 · 문제 2,418개</p>
+        <p class="ver">v1.0.1 · 첫 출시 <time datetime="2026-12-10">2026-12-10</time></p></div>
+      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6844862041?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/cs/">자세히 보기</a></div>
+    </article></li>
+    <li class="rise"><article class="app">
+      <img class="icon" src="/assets/develup/icon-ct.png" alt="" width="64" height="64">
+      <div><h4>DevelUp 코테</h4><p class="store">App Store 이름 「DevelUp 코테: 알고리즘 딥다이브」</p>
+        <p class="what">투 포인터, BFS·DFS, 동적 계획법까지 코딩테스트 패턴을 단계로 쪼개 풀어요. 코드는 지원하는 언어 중 고른 언어로</p>
+        <p class="nums">패턴 23개 · 개념 카드 358장 · 문항 1,615개</p>
+        <p class="ver">v1.0.0 · 첫 출시 <time datetime="2026-12-15">2026-12-15</time></p></div>
+      <div class="row"><a class="btn sm ghost" href="https://apps.apple.com/kr/app/id6841912177?pt=121575173&ct=web-ko&mt=8">App Store에서 받기</a><a class="btn sm ghost" href="/develup/codingtest/">자세히 보기</a></div>
+    </article></li>
+  </ul>
+</section>
+
 <section id="price" class="wrap" aria-labelledby="price-h">
   <div class="field">
     <h2 id="price-h" class="rise">무료로 시작하고, 프리미엄은 한 번만</h2>
@@ -454,13 +459,23 @@ console.log(b.n);</code></pre>
   </div>
 </section>
 
+<section id="next" class="wrap" aria-labelledby="next-h">
+  <h2 id="next-h" class="rise">앱도, 내용도 계속 늘어나요</h2>
+  <p class="sub rise">DevelUp은 한 번 내놓고 끝나는 앱이 아니에요. 분야별 앱을 하나씩 더하고, 이미 나온 앱의 카드와 문제도 계속 고치고 채워요.</p>
+  <ul class="soon rise">
+    <li><div><h3>더 많은 분야</h3><p>면접과 실무에서 자주 묻는 분야를 골라 앱을 하나씩 늘려 가요.</p></div><span class="st">준비 중</span></li>
+    <li><div><h3>Android 앱</h3><p>지금은 iPhone 앱이에요. Android에서도 같은 공부를 할 수 있도록 준비하고 있어요.</p></div><span class="st">출시 예정</span></li>
+  </ul>
+  <p class="upd rise"><span><b>꾸준히 업데이트해요.</b> 공식 문서가 바뀌면 카드와 해설을 맞추고, 오류 신고는 확인한 뒤 다음 업데이트에 반영해요.</span><span class="mono">마지막 업데이트 <time datetime="2026-12-19">2026-12-19</time></span></p>
+</section>
+
 <section id="faq" class="wrap" aria-labelledby="faq-h">
   <div class="faq-grid">
     <div><h2 id="faq-h" class="rise">자주 묻는 질문</h2><p class="sub rise">더 궁금한 점은 <a href="/develup/support.html">지원 페이지</a>에 있어요.</p></div>
     <div class="faq">
       <details class="rise"><summary>프리미엄은 구독인가요?</summary><p>아니요. 한 번 구매하면 계속 쓰는 상품이고 자동 결제가 없어요.</p></details>
       <details class="rise"><summary>로그인이나 인터넷이 필요한가요?</summary><p>필요 없어요. 계정이 없고, 모든 콘텐츠가 앱 안에 있어 오프라인에서도 공부할 수 있어요. 광고와 사용 분석은 인터넷에 연결되어 있을 때만 동작해요.</p></details>
-      <details class="rise"><summary>어떤 앱부터 받으면 되나요?</summary><p>준비하는 면접 분야의 앱 하나로 시작하세요. Python 백엔드는 DevelUp 백엔드, LLM·AI 에이전트는 DevelUp AI, Java·Spring은 DevelUp 서버, JavaScript·React는 DevelUp 프론트엔드, Swift·iOS는 DevelUp 모바일, 언어와 상관없는 CS 기초(운영체제·네트워크·DB·자료구조)는 DevelUp 기본, Rust는 DevelUp 시스템, C·임베디드 펌웨어는 DevelUp 임베디드, C#·Unity 게임 클라이언트는 DevelUp 클라이언트, Kotlin 앱 개발은 DevelUp 코틀린이에요. 코딩테스트 알고리즘은 DevelUp 코테에서 시험 볼 언어로 풀어요.</p></details>
+      <details class="rise"><summary>어떤 앱부터 받으면 되나요?</summary><p>준비하는 직무의 앱 하나를 먼저 고르세요. CS 기초가 급하면 DevelUp 기본, 코딩테스트가 급하면 DevelUp 코테부터 시작하세요. <a href="#apps">분야별 앱 보기</a></p></details>
       <details class="rise"><summary>기기를 바꾸면 학습 기록이 옮겨지나요?</summary><p>기록은 기기에만 저장돼요. 기기 백업(iCloud 백업 등)으로 새 기기를 복원하면 함께 옮겨지고, 새로 설치하면 처음부터 시작해요.</p></details>
       <details class="rise"><summary>AI가 코드를 써 주는데 기초를 꼭 공부해야 하나요?</summary><p>네. AI가 쓴 코드도 누군가는 읽고 맞는지 판단해야 해요. 경계값, 데이터 흐름, 메모리와 동시성 같은 기초를 알아야 그럴듯한 코드에서 틀린 줄을 찾을 수 있어요. DevelUp의 코드 읽기 문제와 개념 카드는 이 힘을 기르도록 만들었어요.</p></details>
       <details class="rise"><summary>앱은 계속 업데이트되나요?</summary><p>네. 카드와 문제를 계속 더하고 고쳐요. 공식 문서가 바뀌면 내용을 맞추고, 분야별 앱과 Android 앱도 차례로 늘려 갈 예정이에요.</p></details>
@@ -476,7 +491,7 @@ console.log(b.n);</code></pre>
   <nav class="flinks" aria-label="DevelUp 채널"><a class="btn sm ghost" href="https://www.youtube.com/@develupp" rel="me noopener" target="_blank">유튜브</a><a class="btn sm ghost" href="https://www.instagram.com/develup_deepdive/" rel="me noopener" target="_blank">인스타그램</a><a class="btn sm ghost" href="https://www.threads.com/@develup_deepdive" rel="me noopener" target="_blank">스레드</a><a class="btn sm ghost" href="https://velog.io/@powerhotdog" rel="me noopener" target="_blank">velog</a><a class="btn sm ghost" href="https://x.com/develupdeepdive" rel="me noopener" target="_blank">X</a></nav>
   <p class="big" aria-hidden="true">DevelUp<span>.</span></p>
   <p class="legal">DevelUp is a series of iPhone apps for developers preparing for interviews and day-to-day work, one app per field. Study offline with no account; free versions show ads and a one-time Premium purchase removes them. More fields and an Android version are on the way, and existing apps keep getting updated.</p>
-  <p class="legal">Swift는 Apple Inc.의, Python®은 Python Software Foundation의, Java와 JavaScript는 Oracle과 그 계열사의, Spring은 Broadcom과 그 계열사의, React는 Meta Platforms의, TypeScript와 .NET은 Microsoft 그룹 회사의, Unity는 Unity Technologies 또는 그 계열사의, Arm은 Arm Limited(또는 그 자회사)의, FreeRTOS는 Amazon Web Services의, Kotlin은 Kotlin Foundation의, Rust는 Rust Foundation의, Linux는 Linus Torvalds의 상표이며, DevelUp은 이들과 제휴하거나 후원받지 않았어요. © AppBoong · 마지막 업데이트: 2026-12-19</p>
+  <p class="legal">Swift는 Apple Inc.의, Python®은 Python Software Foundation의, Java와 JavaScript는 Oracle과 그 계열사의, Spring은 Broadcom과 그 계열사의, React는 Meta Platforms의, TypeScript와 .NET은 Microsoft 그룹 회사의, Unity는 Unity Technologies 또는 그 계열사의, Arm은 Arm Limited(또는 그 자회사)의, FreeRTOS는 Amazon Web Services의, Kotlin은 Kotlin Foundation의, Rust는 Rust Foundation의, Linux는 Linus Torvalds의 상표이며, DevelUp은 이들과 제휴하거나 후원받지 않았어요. © AppBoong · 마지막 업데이트: 2026-12-23</p>
 </footer>
 
 <script>
@@ -484,6 +499,7 @@ console.log(b.n);</code></pre>
   var box=document.getElementById('qbox');
   if(box){
     document.getElementById('nojs').hidden=true;
+    var next=document.getElementById('quizNext');next.hidden=true;
     var why=document.getElementById('why'),t=why.querySelector('strong');
     box.querySelectorAll('.opt').forEach(function(b){
       b.addEventListener('click',function(){
@@ -493,7 +509,7 @@ console.log(b.n);</code></pre>
         if(!ok)box.querySelector('.opt[data-ok="1"]').classList.add('right');
         why.className='why '+(ok?'ok':'no');
         t.textContent=ok?'정답이에요':'아쉬워요. 정답은 C예요';
-        why.hidden=false;
+        why.hidden=false;next.hidden=false;
       });
     });
   }

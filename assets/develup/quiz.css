@@ -1,0 +1,29 @@
+/* 앱 페이지의 약속 한 줄과 맛보기 문제 (2026-12-23). /develup/의 한 문제 풀기와 같은 모양. */
+:root{--ok:#1F7A45;--bad:#B42318}
+@media (prefers-color-scheme:dark){:root{--ok:#5BD38A;--bad:#FF7B6E}}
+.hero .promise{font-size:20px;line-height:1.45;font-weight:600;letter-spacing:-.01em;margin:16px 0 0}
+.hero .promise+.lead{margin-top:16px}
+.qbox{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;max-width:720px}
+.qmeta{font:13px/1.5 var(--mono);color:var(--faint);margin:0 0 8px}
+.qbox h3{font-size:20px;line-height:1.45;letter-spacing:-.01em;margin:0 0 16px}
+.qbox pre{margin:0 0 16px;background:var(--surface);border-radius:12px;padding:16px;overflow:auto}
+.qbox code{font:14px/1.65 var(--mono)}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 16px/1.45 var(--sans);text-align:left;word-break:keep-all;cursor:pointer;transition:border-color .15s ease-out,box-shadow .15s ease-out,transform .15s ease-out}
+.opt:hover{border-color:var(--faint)}.opt:active{transform:scale(.98)}
+.opt b{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);display:grid;place-items:center;font:500 13px var(--mono);color:var(--ink2);flex:none}
+.opt code{font-size:15px}
+.opt.right{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok)}
+.opt.wrong{border-color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad)}
+.why{margin-top:16px;padding:16px;border-radius:12px;background:var(--surface)}
+.why strong{display:block;margin-bottom:4px;font-weight:600}
+.why.ok strong{color:var(--ok)}.why.no strong{color:var(--bad)}
+.why p{margin:0;color:var(--ink2);font-size:16px}
+.qnext{margin-top:16px}.qnext[hidden]{display:none}
+.nojs-answer summary{cursor:pointer;color:var(--ink2);margin-top:16px}
+.nojs-answer p{margin:8px 0 0;color:var(--ink2)}
+.opt span,.why,.qbox h3{min-width:0;overflow-wrap:anywhere}
+/* 휴대폰: 코드 끝이 잘려 핵심이 안 보이지 않게 줄인다 */
+@media (max-width:520px){.qbox{padding:16px}.qbox pre{padding:12px;white-space:pre-wrap;overflow-wrap:anywhere}.qbox pre code{font-size:12.5px}}
+@media (min-width:960px){.qbox{padding:32px}}
+@media (prefers-reduced-motion:reduce){.opt{transition:none}}
