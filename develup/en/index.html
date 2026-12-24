@@ -239,8 +239,9 @@ console.log(<span class="kw">typeof</span> <span class="kw">class</span> {});</c
 (function(){
   var PT="121575173";
   var m=/[?&]from=([a-z0-9-]{1,30})(?:&|$)/.exec(location.search), from=m&&m[1];
+  var ct=from&&from.replace(/-\d{4}-\d{2}-\d{2}$/,'');
   document.querySelectorAll('a[href*="apps.apple.com/app/id"]').forEach(function(a){
-    if(PT)a.href+='?pt='+PT+'&ct='+(from||'web-en')+'&mt=8';
+    if(PT)a.href+='?pt='+PT+'&ct='+(ct||'web-en')+'&mt=8';
   });
   if(from)document.querySelectorAll('a[data-keep]').forEach(function(a){
     var p=a.getAttribute('href').split('#');a.href=p[0]+'?from='+from+(p[1]?'#'+p[1]:'');
