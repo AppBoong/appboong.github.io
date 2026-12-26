@@ -17,7 +17,7 @@
 <div lang-block="ko">
 <h1>Cambinet 개인정보처리방침</h1>
 <p class="muted">시행일: 2026년 12월 26일</p>
-<p>Cambinet(이하 "앱")은 Appboong(이하 "개발자")이 만든 앱입니다. 앱에는 계정, 광고, 다른 회사의 앱과 웹사이트를 넘나드는 추적이 없습니다. 찍은 사진은 개발자에게 보내지 않습니다. 앱을 개선하려고 사용 통계를 모으며, 이름이나 이메일처럼 누구인지 알 수 있는 정보는 앱에서 받지 않습니다.</p>
+<p>Cambinet(이하 "앱")은 Appboong(이하 "개발자")이 만든 앱입니다. 앱에는 계정, 광고, 다른 회사의 앱과 웹사이트를 넘나드는 추적이 없습니다. 찍은 사진은 개발자에게 보내지 않습니다. 앱을 개선하고 오류를 고치려고 사용 통계와 오류 기록을 모으며, 이름이나 이메일처럼 누구인지 알 수 있는 정보는 앱에서 받지 않습니다.</p>
 <h2>1. 기기에만 저장되는 정보</h2>
 <ul>
 <li><strong>사진:</strong> 앱에서 찍은 사진과 사용자가 고른 사진, 색을 입힌 결과, 찍은 날짜. 고르지 않은 사진에는 접근하지 않습니다. 불러온 사진에 위치 정보가 들어 있으면 저장한 결과에도 그대로 남으며, 앱이 그 위치를 읽어 쓰거나 보내지 않습니다.</li>
@@ -29,20 +29,27 @@
 <h2>3. 사용 통계</h2>
 <p>어떤 카메라가 쓰이고 체험한 뒤 구매로 이어지는지 알아 앱을 개선하려고 Google의 Firebase 애널리틱스를 씁니다. App Store에서 받은 앱에서만 모으며, 항목은 다음과 같습니다.</p>
 <ul>
-<li>앱에서 한 일: 사진을 찍은 횟수와 쓴 카메라, 체험을 시작하고 다 쓴 것, 구매 화면을 연 것과 연 곳</li>
-<li>구매: 시작과 결과, 상품, 가격, 통화, Apple의 거래 번호, 설치 후 지난 날 수, 산 카메라가 있는지, 구매 복원 결과</li>
-<li>자동으로 모이는 것: 앱 인스턴스 ID(앱을 설치할 때 만들어지는 무작위 값), 앱을 연 시각과 사용 시간, 기기 모델, OS와 앱의 버전, 언어, IP 주소에서 추정한 국가·도시 수준의 위치</li>
+<li>앱에서 한 일: 사진을 찍은 횟수와 쓴 카메라, 카메라를 꺼낸 것과 꺼낸 곳, 조작값과 날짜 표시를 썼는지, 촬영과 저장의 실패, 사진 불러오기와 카메라 비교를 쓴 것, 공유를 마친 것과 종류(받는 앱이나 사람은 모으지 않습니다), 카메라 권한에 답한 결과, 체험을 시작하고 다 쓴 것, 구매 화면을 연 것과 연 곳</li>
+<li>화면 비교 시험: 더 나은 화면을 찾으려고 사용자를 무작위로 나눠 다른 화면을 보여 줄 때가 있으며(Firebase Remote Config, A/B Testing), 어느 화면이 나왔는지</li>
+<li>구매: 시작과 결과, 상품, 가격, 통화, Apple의 거래 번호, 설치 후 지난 날 수, 산 카메라가 있는지와 그 수의 범위, 처음 고른 카메라, 구매 복원 결과</li>
+<li>자동으로 모이는 것: 앱 인스턴스 ID와 Firebase 설치 ID(앱을 설치할 때 만들어지는 무작위 값), 앱을 연 시각과 사용 시간, 기기 모델, OS와 앱의 버전, 언어, IP 주소에서 추정한 국가·도시 수준의 위치</li>
+</ul>
+<h3>오류 기록</h3>
+<p>앱이 갑자기 꺼지거나 촬영·저장·구매가 실패하는 원인을 찾으려고 Google의 Firebase Crashlytics를 씁니다. App Store와 TestFlight에서 받은 앱에서 모으며, 항목은 다음과 같습니다.</p>
+<ul>
+<li>꺼진 때와 그때의 코드 위치, 실패한 단계와 오류 번호, 직전에 한 일의 이름(예: 카메라 꺼냄)과 쓰던 카메라</li>
+<li>Crashlytics 설치 ID와 Firebase 설치 ID(앱을 설치할 때 만들어지는 무작위 값), 앱을 쓴 구간의 무작위 번호, 기기 모델, OS와 앱의 버전, 남은 메모리와 저장 공간, 화면 방향</li>
 </ul>
 <p>사진, 사진의 날짜와 위치는 보내지 않습니다. 광고 식별자(IDFA)와 공급업체 식별자(IDFV)를 모으지 않고, 이 정보를 광고에 쓰거나 팔지 않습니다. 참고: <a href="https://firebase.google.com/support/privacy">Firebase의 개인정보 보호 안내</a></p>
 <h2>4. 처리 위탁과 국외 이전</h2>
-<p>정보를 제3자에게 팔거나 제공하지 않습니다. 3번의 통계는 다음과 같이 맡겨 처리합니다.</p>
+<p>정보를 제3자에게 팔거나 제공하지 않습니다. 3번의 통계와 오류 기록은 다음과 같이 맡겨 처리합니다.</p>
 <ul>
 <li>받는 자: Google LLC(미국). 문의: <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>의 문의 경로</li>
 <li>이전 국가, 시기, 방법: 미국 등 Google 서버가 있는 나라, 앱을 쓰는 동안 암호화된 네트워크로 전송</li>
 <li>이전 항목: 3번에 적은 정보</li>
-<li>목적과 보유 기간: 사용 통계, 최대 14개월</li>
+<li>목적과 보유 기간: 사용 통계는 최대 14개월, 오류 기록은 90일</li>
 </ul>
-<p>국외 이전을 원하지 않으면 앱을 삭제해 전송을 멈출 수 있습니다. 앱 안에 통계만 따로 끄는 설정은 없습니다. 이미 모인 정보의 삭제는 아래 문의처로 요청할 수 있습니다.</p>
+<p>국외 이전을 원하지 않으면 앱을 삭제해 전송을 멈출 수 있습니다. 앱 안에 통계와 오류 기록만 따로 끄는 설정은 없습니다. 이미 모인 정보의 삭제는 아래 문의처로 요청할 수 있습니다.</p>
 <h2>5. 권한</h2>
 <ul>
 <li>카메라: 사진 촬영</li>
@@ -65,7 +72,7 @@
 <div lang-block="en">
 <h1>Cambinet Privacy Policy</h1>
 <p class="muted">Effective date: December 26, 2026</p>
-<p>Cambinet ("the app") is made by Appboong ("we"). The app has no accounts, no ads and no tracking across other companies' apps and websites. Your photos are never sent to us. We collect usage statistics to improve the app, and the app does not ask for information that says who you are, such as your name or email.</p>
+<p>Cambinet ("the app") is made by Appboong ("we"). The app has no accounts, no ads and no tracking across other companies' apps and websites. Your photos are never sent to us. We collect usage statistics and crash reports to improve and fix the app, and the app does not ask for information that says who you are, such as your name or email.</p>
 <h2>1. Information kept only on your device</h2>
 <ul>
 <li><strong>Photos:</strong> photos you take in the app or choose to import, the finished versions and the dates they were taken. The app cannot see photos you do not choose. If an imported photo contains location data, it stays in the finished copy. The app does not use or send that location.</li>
@@ -77,14 +84,21 @@
 <h2>3. Usage statistics</h2>
 <p>We use Google's Firebase Analytics to learn which cameras are used and whether trials lead to purchases. It runs only in the app installed from the App Store and collects:</p>
 <ul>
-<li>What you do in the app: how many photos are taken and with which camera, starting and finishing a trial, opening the purchase screen and from where</li>
-<li>Purchases: start and result, product, price, currency, Apple's transaction number, days since installation, whether you own a camera, and the result of restoring purchases</li>
-<li>Collected automatically: an app instance ID (a random value created when the app is installed), when and how long the app is used, device model, OS and app version, language, and approximate location at country or city level estimated from the IP address</li>
+<li>What you do in the app: how many photos are taken and with which camera, picking up a camera and from where, whether you changed its controls or used the date stamp, failed captures and saves, importing a photo and comparing cameras, completing a share and its type (not the app or person you share with), your answer to the camera permission, starting and finishing a trial, opening the purchase screen and from where</li>
+<li>Screen tests: we sometimes show different screens to randomly chosen groups to find the better one (Firebase Remote Config and A/B Testing), and record which one was shown</li>
+<li>Purchases: start and result, product, price, currency, Apple's transaction number, days since installation, whether you own a camera and roughly how many, the first camera you picked, and the result of restoring purchases</li>
+<li>Collected automatically: an app instance ID and a Firebase installation ID (random values created when the app is installed), when and how long the app is used, device model, OS and app version, language, and approximate location at country or city level estimated from the IP address</li>
+</ul>
+<h3>Crash and error reports</h3>
+<p>We use Google's Firebase Crashlytics to find out why the app quits unexpectedly or why taking, saving or buying fails. It runs in the app installed from the App Store or TestFlight and collects:</p>
+<ul>
+<li>When the app quit and where in the code, the step that failed and its error number, the names of your last actions (for example, picked up a camera) and the camera in use</li>
+<li>A Crashlytics installation ID and a Firebase installation ID (random values created when the app is installed), a random number for each period of use, device model, OS and app version, free memory and storage, and screen orientation</li>
 </ul>
 <p>Photos, their dates and their locations are not sent. We do not collect the advertising identifier (IDFA) or the vendor identifier (IDFV), and we do not use this information for advertising or sell it. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 <h2>4. Processing by Google and international transfer</h2>
-<p>We do not sell your information or give it to others for their own use. Google LLC (United States) processes the statistics in section 3 for us. They are sent over an encrypted connection while you use the app, to countries where Google operates servers, including the United States, and are kept for up to 14 months. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-<p>The app has no separate switch for statistics. To stop the transfer, delete the app. You can ask us to delete information already collected using the contact below.</p>
+<p>We do not sell your information or give it to others for their own use. Google LLC (United States) processes the statistics and error reports in section 3 for us. They are sent over an encrypted connection while you use the app, to countries where Google operates servers, including the United States. Statistics are kept for up to 14 months and error reports for 90 days. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>The app has no separate switch for statistics or error reports. To stop the transfer, delete the app. You can ask us to delete information already collected using the contact below.</p>
 <h2>5. Permissions</h2>
 <ul>
 <li>Camera: taking photos</li>
