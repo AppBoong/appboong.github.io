@@ -8,6 +8,9 @@ AppBoong 앱들이 함께 쓰는 정적 사이트. 서버 코드는 없다.
 - `.nojekyll`: `.well-known` 폴더를 게시하기 위해 필요하다.
 - `/assets/apps.css`·`apps.js`: 메인과 출시된 앱 소개 페이지(PenTrip·ParkShot·언더포켓)가 같이 쓰는 레이아웃(구성은 `/develup/`을 따름). 각 페이지는 `<style>`의 `:root`에 앱 색만 정한다. 스크린샷은 `/assets/<app>/shot-N.jpg`(App Store 스크린샷 600px).
 
+- `bin/update_versions.py`: App Store의 버전과 날짜를 메인, 앱 소개, `llms.txt`, `sitemap.xml`에 옮긴다. 앱을 출시할 때마다 돌린다(`--check`는 확인만). 새 앱은 스크립트의 `APPS`에도 추가한다.
+- `/assets/develup/from.js`: App Store 링크에 유입 표시(`pt`, `ct`)를 붙인다. 메인과 모든 앱 소개 페이지가 쓴다.
+
 새 앱 추가: `/<app>/` 폴더를 만들고, 두 인증 파일에 경로를 겹치지 않게 등록한 뒤 `index.html` 목록에 카드를 추가한다.
 
 | 앱 | 경로 | iOS appID | Android |

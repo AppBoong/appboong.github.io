@@ -35,18 +35,34 @@ a{text-underline-offset:3px}
 /* top bar */
 .bar .btn{min-height:40px;padding:0 16px;font-size:14px}
 
-/* hero */
-.hero{display:grid;gap:48px;padding-top:48px;padding-bottom:96px;align-items:center}
-.hero h1{font-size:clamp(44px,10vw,80px);line-height:1.08;letter-spacing:-.035em;font-weight:600;margin:0}
-.hero .lead{font-size:19px;line-height:1.65;color:var(--ink2);max-width:30em;margin:24px 0 0}
-.hero .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
-.hero .note{font:13px/1.6 var(--mono);color:var(--faint);margin:20px 0 0}
-@media (min-width:960px){.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;min-height:calc(100svh - 68px);padding-top:32px}}
+/* hero: 앱이 푸는 불편을 먼저 말하고, 그 앱의 실제 화면을 바로 아래에서 보여 준다 */
+.hero{display:block;min-height:0;padding-top:40px;padding-bottom:0}
+.hero h1{font-size:clamp(36px,6.2vw,76px);line-height:1.12;letter-spacing:-.035em;font-weight:600;margin:0}
+.intro{display:grid;gap:24px;margin-top:24px}
+.hero .lead{margin:0;max-width:32em}
+.hero .acts{margin-top:0}
+.hero .note{font:14px/1.6 var(--sans);margin:12px 0 0}
+.phones{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 16px;border-bottom:1px solid var(--line)}
+.phones a{display:flex;flex-direction:column;height:100%;text-decoration:none}
+.phones b{font-weight:600;font-size:17px}
+.phones a:hover b{text-decoration:underline}
+.phones span{color:var(--ink2);font-size:15px;line-height:1.45;margin:0 0 16px;text-wrap:balance}
+.phones img{width:100%;margin-top:auto;aspect-ratio:10/13;object-fit:cover;object-position:top;border:5px solid #151513;border-bottom:0;border-radius:28px 28px 0 0}
+@media (prefers-color-scheme:dark){.phones img{border-color:#3A3A36}}
+@media (min-width:880px){
+  .hero{padding-top:48px}
+  .intro{grid-template-columns:minmax(0,1fr) auto;gap:64px;align-items:end}
+  .phones{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:48px}
+  .phones img{aspect-ratio:10/17;border-width:6px;border-radius:38px 38px 0 0}
+}
 
 /* 작업노트 */
+/* 왼쪽은 약속, 오른쪽은 App Store 기록. 줄은 bin/update_versions.py가 다시 쓴다 */
+.worklog{display:grid;gap:32px}
+@media (min-width:880px){.worklog{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}}
 .log{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 24px 12px}
 .log header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;padding-bottom:12px}
-.log h2{font-size:16px;letter-spacing:0;margin:0}
+.log h3{font-size:16px;letter-spacing:0;margin:0}
 .log header p{margin:0;font:12px/1.5 var(--mono);color:var(--faint)}
 .log ol{list-style:none;margin:0;padding:0}
 .log li{display:grid;grid-template-columns:44px 20px minmax(0,1fr);align-items:center;gap:4px 12px;padding:12px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.4}
@@ -138,9 +154,10 @@ a{text-underline-offset:3px}
 /* 만든 사람 */
 .maker{max-width:36em}
 .maker p{font-size:19px;line-height:1.7;margin:20px 0 0}
-.maker .acts{margin-top:28px}
+.maker .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.maker .mail{font-size:16px;line-height:1.6;color:var(--ink2);margin-top:16px}
 
-footer{margin-top:120px}
+footer.wrap{margin-top:120px}
 footer .flinks{padding-top:40px;border-top:1px solid var(--line)}
 footer .big{font-weight:600;letter-spacing:-.05em}
 </style>
@@ -173,35 +190,30 @@ footer .big{font-weight:600;letter-spacing:-.05em}
 
 <main>
 <div class="wrap hero">
-  <div>
-    <h1 class="rise">작게 만들고,<br>오래 고쳐요</h1>
-    <p class="lead rise" style="--d:80ms">AppBoong은 한 사람이 만들고 App Store에서 직접 운영하는 iPhone 앱이에요. 여행지를 못 정할 때, 지하주차장에서 차를 찾을 때, 사진을 보여 주기 망설여질 때처럼 불편 하나에서 앱 하나를 시작해요. 내놓은 뒤에도 계속 고쳐요.</p>
-    <div class="acts rise" style="--d:160ms"><a class="btn accent" href="#apps">앱 보기</a><a class="btn ghost" href="#how">만드는 방식</a></div>
-    <p class="note rise" style="--d:200ms">지금은 iPhone 앱이에요 · Android 버전 출시 예정</p>
+  <h1 class="rise">여행지 뽑기부터 지하주차장까지,<br>불편 하나에 앱 하나</h1>
+  <div class="intro">
+    <p class="lead rise" style="--d:80ms">AppBoong은 한 사람이 만들고 App Store에서 직접 운영하는 iPhone 앱이에요. 불편 하나에서 앱 하나를 시작하고, 내놓은 뒤에도 계속 고쳐요.</p>
+    <div class="rise" style="--d:140ms">
+      <div class="acts"><a class="btn accent" href="#apps">앱 보기</a><a class="btn ghost" href="#how">만드는 방식</a></div>
+      <p class="note">지금은 iPhone 앱이에요. Android 버전 출시 예정</p>
+    </div>
   </div>
-  <section class="log rise" style="--d:120ms" aria-labelledby="log-h">
-    <header><h2 id="log-h">작업노트</h2><p>App Store 기준 · 2026-12-19</p></header>
-    <ol>
-      <li><time datetime="2026-12-18">12-18</time><img src="/assets/develup/icon-kotlin.png" alt="" width="20" height="20"><span><b>DevelUp 코틀린</b><i>1.0.0 첫 출시</i></span></li>
-      <li><time datetime="2026-12-17">12-17</time><img src="/assets/develup/icon-c.png" alt="" width="20" height="20"><span><b>DevelUp 임베디드·클라이언트</b><i>1.0.0 첫 출시</i></span></li>
-      <li><time datetime="2026-12-17">12-17</time><img src="/assets/parkshot-icon.png" alt="" width="20" height="20"><span><b>ParkShot</b><i>1.1.3 업데이트</i></span></li>
-      <li><time datetime="2026-12-17">12-17</time><img src="/assets/underpocket-icon.png" alt="" width="20" height="20"><span><b>언더포켓</b><i>1.1.1 업데이트</i></span></li>
-      <li><time datetime="2026-12-15">12-15</time><img src="/assets/pentrip-icon.png" alt="" width="20" height="20"><span><b>PenTrip</b><i>1.1.0 업데이트</i></span></li>
-      <li><time datetime="2026-12-15">12-15</time><img src="/assets/develup/icon-ct.png" alt="" width="20" height="20"><span><b>DevelUp 코테</b><i>1.0.0 첫 출시</i></span></li>
-      <li class="origin"><span class="gap" aria-hidden="true">⋮</span></li>
-      <li class="origin"><time datetime="2026-10-14">10-14</time><img src="/assets/pentrip-icon.png" alt="" width="20" height="20"><span><b>PenTrip</b><i>첫 앱 출시</i></span></li>
-    </ol>
-  </section>
+  <ul class="phones rise" style="--d:200ms">
+    <li><a href="/pentrip/"><b>PenTrip</b><span>여행지를 못 정할 때</span><img src="/assets/home/s-pentrip.jpg" width="457" height="777" alt="PenTrip: 지도에 던진 펜이 청주시에 꽂힌 화면"></a></li>
+    <li><a href="/parkshot/"><b>ParkShot</b><span>지하주차장에서 차를 찾을 때</span><img src="/assets/home/s-parkshot.jpg" width="520" height="884" alt="ParkShot: 지하 2층 37번 기둥 앞에 세운 차 사진과 기록"></a></li>
+    <li><a href="/underpocket/"><b>언더포켓</b><span>사진을 보여 주기 망설여질 때</span><img src="/assets/home/s-underpocket.jpg" width="520" height="884" alt="언더포켓: 평범한 메모장처럼 보이는 위장 화면"></a></li>
+    <li><a href="/develup/"><b>DevelUp</b><span>AI가 쓴 코드를 판단해야 할 때</span><img src="/assets/home/s-develup.jpg" width="520" height="884" alt="DevelUp: 코드를 읽고 출력을 고르는 문제와 해설"></a></li>
+  </ul>
 </div>
 
 <section id="apps" class="wrap sec" aria-labelledby="apps-h">
-  <h2 id="apps-h" class="rise">불편 하나에서 시작한 앱</h2>
+  <h2 id="apps-h" class="rise">지금 쓸 수 있는 앱</h2>
   <p class="sub rise">모두 무료로 시작하고, 계정 없이 써요. 앱마다 자세한 소개 페이지가 있어요.</p>
   <ul class="apps">
     <li><article class="app rise">
       <div>
         <div class="id"><img src="/assets/pentrip-icon.png" alt="" width="56" height="56"><div><h3>PenTrip</h3><p class="store">App Store 「PenTrip: 여행지 랜덤 뽑기」</p></div></div>
-        <p class="ver">v1.1.0 · 2026-12-15 업데이트 · 첫 출시 2026-10-14</p>
+        <p class="ver">v1.2.0 · 2026-12-26 업데이트 · 첫 출시 2026-10-14</p>
         <dl class="story">
           <dt>만든 이유</dt><dd class="why">어디 갈지 모를 때, 여행지를 고르는 순간을 친구들과 하는 게임으로 바꾸려고 만들었어요.</dd>
           <dt>하는 일</dt><dd class="what">움직이는 지도에 펜을 던져 여행지를 뽑아요. 최대 10명이 휴대폰 한 대로 돌아가며 던지고, 다녀온 곳은 정복지도와 도장으로 모여요.</dd>
@@ -213,7 +225,7 @@ footer .big{font-weight:600;letter-spacing:-.05em}
     <li><article class="app rise">
       <div>
         <div class="id"><img src="/assets/parkshot-icon.png" alt="" width="56" height="56"><div><h3>ParkShot</h3><p class="store">App Store 「파크샷 ParkShot: 내 차 찾기」</p></div></div>
-        <p class="ver">v1.1.3 · 2026-12-17 업데이트 · 첫 출시 2026-11-06</p>
+        <p class="ver">v1.1.4 · 2026-12-20 업데이트 · 첫 출시 2026-11-06</p>
         <dl class="story">
           <dt>만든 이유</dt><dd class="why">지하주차장에서는 GPS가 끊겨서 대부분의 앱이 차 위치를 잡지 못해요. 바로 그 자리에서 쓰려고 만들었어요.</dd>
           <dt>하는 일</dt><dd class="what">사진 한 장으로 위치와 층수, 돌아가는 길을 기억해요. 지하 층수는 기압계로 계산하고, 기둥 번호는 기기 안에서 읽어요.</dd>
@@ -237,7 +249,7 @@ footer .big{font-weight:600;letter-spacing:-.05em}
     <li><article class="app rise">
       <div>
         <div class="id"><img src="/assets/develup-icon.svg" alt="" width="56" height="56"><div><h3>DevelUp 시리즈</h3><p class="store">분야별 학습 앱 11개</p></div></div>
-        <p class="ver">앱 11개 · 2026-12-18 업데이트 · 첫 출시 2026-11-30</p>
+        <p class="ver">앱 11개 · 2026-12-26 업데이트 · 첫 출시 2026-11-30</p>
         <dl class="story">
           <dt>만든 이유</dt><dd class="why">AI가 코드를 빨리 써 줄수록, 개발자의 일은 읽고 판단하는 쪽으로 옮겨 가요. 그 판단력은 기초에서 나오니까, 기초를 하루 10분씩 다지는 앱을 만들었어요.</dd>
           <dt>하는 일</dt><dd class="what">분야마다 앱이 하나씩 있어요. 개념 카드와 코드 읽기 문제로 공부하고, 잊을 즈음 다시 꺼내 봐요. 로그인 없이 오프라인에서 써요.</dd>
@@ -246,17 +258,17 @@ footer .big{font-weight:600;letter-spacing:-.05em}
           <caption>분야별 앱 · 버전 · 첫 출시</caption>
           <thead><tr><th scope="col">앱</th><th scope="col" class="f">분야</th><th scope="col">버전</th><th scope="col">첫 출시</th></tr></thead>
           <tbody>
-            <tr><td><a href="/develup/backend/"><img src="/assets/develup/icon-py.png" alt="" width="24" height="24">백엔드</a></td><td class="f">Python</td><td class="v">1.0.4</td><td class="d">2026-12-03</td></tr>
-            <tr><td><a href="/develup/llm/"><img src="/assets/develup/icon-llm.png" alt="" width="24" height="24">LLM</a></td><td class="f">AI 에이전트</td><td class="v">1.0.4</td><td class="d">2026-12-01</td></tr>
-            <tr><td><a href="/develup/server/"><img src="/assets/develup/icon-java.png" alt="" width="24" height="24">서버</a></td><td class="f">Java·Spring</td><td class="v">1.0.2</td><td class="d">2026-12-06</td></tr>
-            <tr><td><a href="/develup/frontend/"><img src="/assets/develup/icon-js.png" alt="" width="24" height="24">프론트엔드</a></td><td class="f">JavaScript</td><td class="v">1.0.2</td><td class="d">2026-12-04</td></tr>
-            <tr><td><a href="/develup/ios/"><img src="/assets/develup/icon-swift.png" alt="" width="24" height="24">모바일</a></td><td class="f">Swift·iOS</td><td class="v">1.0.5</td><td class="d">2026-11-30</td></tr>
-            <tr><td><a href="/develup/cs/"><img src="/assets/develup/icon-cs.png" alt="" width="24" height="24">기본</a></td><td class="f">CS 기초</td><td class="v">1.0.1</td><td class="d">2026-12-10</td></tr>
-            <tr><td><a href="/develup/codingtest/"><img src="/assets/develup/icon-ct.png" alt="" width="24" height="24">코테</a></td><td class="f">알고리즘</td><td class="v">1.0.0</td><td class="d">2026-12-15</td></tr>
-            <tr><td><a href="/develup/system/"><img src="/assets/develup/icon-rust.png" alt="" width="24" height="24">시스템</a></td><td class="f">Rust</td><td class="v">1.0.0</td><td class="d">2026-12-14</td></tr>
-            <tr><td><a href="/develup/embedded/"><img src="/assets/develup/icon-c.png" alt="" width="24" height="24">임베디드</a></td><td class="f">C</td><td class="v">1.0.0</td><td class="d">2026-12-17</td></tr>
-            <tr><td><a href="/develup/client/"><img src="/assets/develup/icon-csharp.png" alt="" width="24" height="24">클라이언트</a></td><td class="f">C#·Unity</td><td class="v">1.0.0</td><td class="d">2026-12-17</td></tr>
-            <tr><td><a href="/develup/kotlin/"><img src="/assets/develup/icon-kotlin.png" alt="" width="24" height="24">코틀린</a></td><td class="f">Kotlin</td><td class="v">1.0.0</td><td class="d">2026-12-18</td></tr>
+            <tr><td><a href="/develup/backend/"><img src="/assets/develup/icon-py.png" alt="" width="24" height="24">백엔드</a></td><td class="f">Python</td><td class="v">1.0.7</td><td class="d">2026-12-03</td></tr>
+            <tr><td><a href="/develup/llm/"><img src="/assets/develup/icon-llm.png" alt="" width="24" height="24">LLM</a></td><td class="f">AI 에이전트</td><td class="v">1.0.6</td><td class="d">2026-12-01</td></tr>
+            <tr><td><a href="/develup/server/"><img src="/assets/develup/icon-java.png" alt="" width="24" height="24">서버</a></td><td class="f">Java·Spring</td><td class="v">1.0.5</td><td class="d">2026-12-06</td></tr>
+            <tr><td><a href="/develup/frontend/"><img src="/assets/develup/icon-js.png" alt="" width="24" height="24">프론트엔드</a></td><td class="f">JavaScript</td><td class="v">1.0.4</td><td class="d">2026-12-04</td></tr>
+            <tr><td><a href="/develup/ios/"><img src="/assets/develup/icon-swift.png" alt="" width="24" height="24">모바일</a></td><td class="f">Swift·iOS</td><td class="v">1.0.7</td><td class="d">2026-11-30</td></tr>
+            <tr><td><a href="/develup/cs/"><img src="/assets/develup/icon-cs.png" alt="" width="24" height="24">기본</a></td><td class="f">CS 기초</td><td class="v">1.0.3</td><td class="d">2026-12-10</td></tr>
+            <tr><td><a href="/develup/codingtest/"><img src="/assets/develup/icon-ct.png" alt="" width="24" height="24">코테</a></td><td class="f">알고리즘</td><td class="v">1.0.2</td><td class="d">2026-12-15</td></tr>
+            <tr><td><a href="/develup/system/"><img src="/assets/develup/icon-rust.png" alt="" width="24" height="24">시스템</a></td><td class="f">Rust</td><td class="v">1.0.2</td><td class="d">2026-12-14</td></tr>
+            <tr><td><a href="/develup/embedded/"><img src="/assets/develup/icon-c.png" alt="" width="24" height="24">임베디드</a></td><td class="f">C</td><td class="v">1.0.2</td><td class="d">2026-12-17</td></tr>
+            <tr><td><a href="/develup/client/"><img src="/assets/develup/icon-csharp.png" alt="" width="24" height="24">클라이언트</a></td><td class="f">C#·Unity</td><td class="v">1.0.2</td><td class="d">2026-12-17</td></tr>
+            <tr><td><a href="/develup/kotlin/"><img src="/assets/develup/icon-kotlin.png" alt="" width="24" height="24">코틀린</a></td><td class="f">Kotlin</td><td class="v">1.0.2</td><td class="d">2026-12-18</td></tr>
           </tbody>
         </table>
         <div class="acts"><a class="btn sm" href="/develup/">시리즈 소개 보기</a></div>
@@ -264,6 +276,28 @@ footer .big{font-weight:600;letter-spacing:-.05em}
       <figure class="shot"><img src="/assets/develup/js-card.jpg" width="506" height="1100" alt="DevelUp 프론트엔드: 도식과 함께 읽는 개념 카드 화면" loading="lazy"></figure>
     </article></li>
   </ul>
+</section>
+
+<section id="log" class="wrap sec" aria-labelledby="log-h">
+  <div class="worklog">
+    <div class="rise"><h2 id="log-h" class="h2">작게 만들고, 오래 고쳐요</h2><p class="sub">최근 App Store에 올라간 버전과 첫 출시를 적어요.</p></div>
+    <div class="log rise" style="--d:80ms">
+      <header><h3>작업노트</h3><p>App Store 기준 · 2026-12-27</p></header>
+      <ol>
+      <!-- log -->
+      <li><time datetime="2026-12-26">12-26</time><img src="/assets/pentrip-icon.png" alt="" width="20" height="20"><span><b>PenTrip</b><i>1.2.0 업데이트</i></span></li>
+      <li><time datetime="2026-12-26">12-26</time><img src="/assets/develup-icon.svg" alt="" width="20" height="20"><span><b>DevelUp 앱 7개</b><i>업데이트</i></span></li>
+      <li><time datetime="2026-12-25">12-25</time><img src="/assets/develup-icon.svg" alt="" width="20" height="20"><span><b>DevelUp 앱 4개</b><i>업데이트</i></span></li>
+      <li><time datetime="2026-12-20">12-20</time><img src="/assets/parkshot-icon.png" alt="" width="20" height="20"><span><b>ParkShot</b><i>1.1.4 업데이트</i></span></li>
+      <li><time datetime="2026-12-18">12-18</time><img src="/assets/develup/icon-kotlin.png" alt="" width="20" height="20"><span><b>DevelUp 코틀린</b><i>첫 출시</i></span></li>
+      <li><time datetime="2026-12-17">12-17</time><img src="/assets/underpocket-icon.png" alt="" width="20" height="20"><span><b>언더포켓</b><i>1.1.1 업데이트</i></span></li>
+      <li><time datetime="2026-12-17">12-17</time><img src="/assets/develup-icon.svg" alt="" width="20" height="20"><span><b>DevelUp 임베디드·클라이언트</b><i>첫 출시</i></span></li>
+      <!-- /log -->
+      <li class="origin"><span class="gap" aria-hidden="true">⋮</span></li>
+      <li class="origin"><time datetime="2026-10-14">10-14</time><img src="/assets/pentrip-icon.png" alt="" width="20" height="20"><span><b>PenTrip</b><i>첫 앱 출시</i></span></li>
+      </ol>
+    </div>
+  </div>
 </section>
 
 <section id="next" class="wrap sec" aria-labelledby="next-h">
@@ -329,8 +363,9 @@ footer .big{font-weight:600;letter-spacing:-.05em}
 <section id="maker" class="wrap sec" aria-labelledby="maker-h">
   <div class="maker rise">
     <h2 id="maker-h" class="h2">만든 사람</h2>
-    <p>iOS 개발자로 5년 일했어요. 지금은 혼자 앱을 기획하고, AI 워크플로우로 만들고, 숫자를 보고 다음 할 일을 정해요. 결과가 아직 작을 때도 무엇을 재고 왜 그렇게 정했는지 남겨요.</p>
-    <div class="acts"><a class="btn sm ghost" href="https://apps.apple.com/kr/developer/jaeyeol-lee/id1516136296">App Store 개발자 페이지</a></div>
+    <p>iOS 개발자로 5년 일했어요. 지금은 혼자 앱을 기획하고, AI 워크플로우로 만들고, 숫자를 보고 다음 할 일을 정해요.</p>
+    <p class="mail">앱 이야기나 함께할 일이 있으면 메일 주세요. waterload5000@gmail.com</p>
+    <div class="acts"><a class="btn sm" href="mailto:waterload5000@gmail.com?subject=AppBoong">메일 보내기</a><a class="btn sm ghost" href="https://apps.apple.com/kr/developer/jaeyeol-lee/id1516136296">App Store 개발자 페이지</a></div>
   </div>
 </section>
 </main>
@@ -339,7 +374,8 @@ footer .big{font-weight:600;letter-spacing:-.05em}
   <div class="flinks"><a class="btn sm ghost" href="/pentrip/support.html">PenTrip 지원</a><a class="btn sm ghost" href="/parkshot/support.html">ParkShot 지원</a><a class="btn sm ghost" href="/underpocket/support.html">언더포켓 지원</a><a class="btn sm ghost" href="/develup/support.html">DevelUp 지원</a></div>
   <p class="big" aria-hidden="true">AppBoong<span>.</span></p>
   <p class="legal">AppBoong makes iPhone apps and runs them on the App Store: PenTrip (pick your next trip by throwing a pen at a map), ParkShot (find your car with one photo, even underground), Underpocket (an encrypted photo vault behind a working disguise app) and the DevelUp series (developer interview and on-the-job study apps). None of them needs an account.</p>
-  <p class="legal">App Store와 iPhone은 Apple Inc.의 상표예요. © AppBoong · 마지막 업데이트: 2026-12-19</p>
+  <p class="legal">App Store와 iPhone은 Apple Inc.의 상표예요. © AppBoong · 마지막 업데이트: 2026-12-27</p>
 </footer>
 <script src="/assets/apps.js"></script>
+<script src="/assets/develup/from.js"></script>
 </body></html>
