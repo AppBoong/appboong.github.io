@@ -4,7 +4,7 @@
 .hero .promise{font-size:20px;line-height:1.45;font-weight:600;letter-spacing:-.01em;margin:16px 0 0}
 .hero .promise+.lead{margin-top:16px}
 .qbox{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;max-width:720px}
-.qmeta{font:13px/1.5 var(--mono);color:var(--faint);margin:0 0 8px}
+.qmeta{font:14px/1.5 var(--sans);color:var(--faint);margin:0 0 8px}
 .qbox h3{font-size:20px;line-height:1.45;letter-spacing:-.01em;margin:0 0 16px}
 .qbox pre{margin:0 0 16px;background:var(--surface);border-radius:12px;padding:16px;overflow:auto}
 .qbox code{font:14px/1.65 var(--mono)}

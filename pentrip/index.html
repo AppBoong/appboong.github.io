@@ -10,8 +10,11 @@
 <meta property="og:title" content="PenTrip — 지도에 펜을 던져 여행지를 뽑아요">
 <meta property="og:description" content="뽑은 곳, 다녀온 곳을 한 장의 지도로. 친구들과 펜 한 번 던져서 여행지를 정해요.">
 <meta property="og:url" content="https://appboong.github.io/pentrip/">
+<meta property="og:image" content="https://appboong.github.io/assets/og/pentrip.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://appboong.github.io/assets/pentrip/shot-1.jpg">
 <link rel="icon" href="/assets/pentrip-icon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/pentrip-icon.png">
 <link rel="stylesheet" href="/assets/apps.css">
@@ -19,6 +22,26 @@
 /* PenTrip: 공용 종이·잉크 톤 위에 앱의 색 하나만 accent로 둔다. */
 :root{--accent:#CC2F50;--onAccent:#FFFFFF}
 @media (prefers-color-scheme:dark){:root{--accent:#FF7A90;--onAccent:#0F0F0E}}
+/* 펜 던지기: 앱 화면처럼 하늘색 지도 위에서 논다. 색은 앱에서 가져왔고 어두운 화면에서도 그대로 둔다. */
+.throw[hidden]{display:none}
+.tbox{display:grid;gap:24px}
+.thead .sub{margin:0}
+.tmap{position:relative;background:#CDEBFF;border:3px solid #3B2A4A;border-radius:28px;padding:20px 20px 88px;overflow:hidden;color:#3B2A4A}
+.tmap svg{display:block;width:100%;max-height:560px;overflow:visible}
+.tmap path{stroke:#fff;stroke-width:1.5;stroke-linejoin:round}
+.tmap .hit{fill:#E8476A;stroke:#3B2A4A;stroke-width:5}
+.tpen{position:absolute;left:50%;bottom:24px;width:64px;height:76px;margin-left:-32px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;transform-origin:50% 100%}
+.tpen:active{cursor:grabbing}
+.tpen img{width:100%;height:100%;pointer-events:none}
+/* 결과 카드: 앱의 여행지 카드처럼 분홍 테두리 */
+.tout{position:absolute;right:16px;bottom:16px;min-width:112px;margin:0;padding:8px 14px 10px;background:#FFF3F0;border:3px solid #E8476A;border-radius:12px;transform:rotate(-4deg);visibility:hidden}
+.tout.done{visibility:visible}
+.tprov{display:block;font-size:14px;line-height:1.4}
+.tname{display:block;font-size:24px;line-height:1.25;font-weight:600;letter-spacing:-.02em;color:#B32447}
+.tend .acts{display:flex;flex-wrap:wrap;gap:8px}
+.throw .btn:disabled{opacity:.5;cursor:default}
+.throw .small{max-width:36em}
+@media (min-width:880px){.tbox{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 80px}.tmap{grid-row:1/3}.thead{grid-column:2;grid-row:1;align-self:end}.tend{grid-column:2;grid-row:2}.tname{font-size:32px}.tout{right:24px;bottom:24px}}
 </style>
 <script type="application/ld+json">
 {
@@ -36,13 +59,14 @@
   "publisher": {"@type": "Organization", "@id": "https://appboong.github.io/#org", "name": "AppBoong", "url": "https://appboong.github.io/"}
 }
 </script>
+<link rel="stylesheet" href="/assets/menu.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <header class="wrap bar">
   <a class="brand" href="/pentrip/" aria-label="PenTrip 홈"><img src="/assets/pentrip-icon.png" alt="" width="32" height="32">PenTrip</a>
   <a class="crumb" href="/">AppBoong</a>
-  <nav aria-label="페이지 안 이동"><a href="#how">이렇게 놀아요</a><a href="#features">기능</a><a href="#shots">화면</a><a href="#price">무료와 PRO</a><a href="#faq">자주 묻는 질문</a></nav>
+  <nav aria-label="페이지 안 이동"><a href="#throw">던져 보기</a><a href="#how">이렇게 놀아요</a><a href="#features">기능</a><a href="#shots">화면</a><a href="#price">무료와 PRO</a><a href="#faq">자주 묻는 질문</a></nav>
   <a class="btn sm" href="https://apps.apple.com/kr/app/id6818127558">App Store</a>
 </header>
 
@@ -56,8 +80,26 @@
     <p class="note rise" style="--d:220ms">iPhone · iOS 16.0 이상 · 무료 · PRO는 한 번 구매(구독 아님)</p>
     <p class="ver rise" style="--d:220ms">v1.2.0 · 2026-12-26 업데이트 · 첫 출시 2026-10-14</p>
   </div>
-  <figure class="shot rise" style="--d:120ms"><img src="/assets/pentrip/shot-1.jpg" width="598" height="1300" alt="PenTrip 화면: 친구들과 돌아가며 던진 펜이 대한민국 지도의 청주시에 꽂힌 모습" fetchpriority="high"></figure>
+  <figure class="shot device rise" style="--d:120ms"><img src="/assets/screens/pentrip.jpg" width="640" height="1216" alt="PenTrip 화면: 친구들과 돌아가며 던진 펜이 대한민국 지도의 청주시에 꽂힌 모습" fetchpriority="high"></figure>
 </div>
+
+<section id="throw" class="wrap throw" aria-labelledby="throw-h" hidden>
+  <div class="tbox">
+    <div class="thead">
+      <h2 id="throw-h">여기서 한 번 던져 보세요</h2>
+      <p class="sub">펜을 아래로 당겼다 놓으면 반대쪽으로 날아가요. 세게 당길수록 멀리 가요.</p>
+    </div>
+    <div class="tmap">
+      <svg viewBox="0 0 1204 1600" aria-hidden="true"></svg>
+      <p class="tout" aria-live="polite"><span class="tprov"></span><span class="tname"></span></p>
+      <div class="tpen" aria-hidden="true"><img src="/assets/pentrip/pen.svg" alt="" draggable="false"></div>
+    </div>
+    <div class="tend">
+      <div class="acts"><button class="btn accent tgo" type="button" disabled>아무 데나 던지기</button><a class="btn ghost" href="https://apps.apple.com/kr/app/id6818127558">앱에서 친구들과 던지기</a></div>
+      <p class="small">앱과 같은 시군구 228곳 지도예요. 던진 결과는 저장하지 않아요. 지도 자료: geoBoundaries, citypopulation.de(CC BY 3.0)를 가공</p>
+    </div>
+  </div>
+</section>
 
 <section class="wrap reason" aria-labelledby="reason-h">
   <h2 id="reason-h" class="rise">만든 이유</h2>
@@ -163,4 +205,6 @@
 </footer>
 <script src="/assets/apps.js"></script>
 <script src="/assets/develup/from.js"></script>
+<script src="/assets/pentrip/throw.js"></script>
+<script src="/assets/menu.js"></script>
 </body></html>

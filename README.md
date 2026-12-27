@@ -11,6 +11,9 @@ AppBoong 앱들이 함께 쓰는 정적 사이트. 서버 코드는 없다.
 - `bin/update_versions.py`: App Store의 버전과 날짜를 메인, 앱 소개, `llms.txt`, `sitemap.xml`에 옮긴다. 앱을 출시할 때마다 돌린다(`--check`는 확인만). 새 앱은 스크립트의 `APPS`에도 추가한다.
 - `/assets/develup/from.js`: App Store 링크에 유입 표시(`pt`, `ct`)를 붙인다. 메인과 모든 앱 소개 페이지가 쓴다.
 
+- `bin/og_images.py`: 링크를 공유할 때 나오는 1200×630 그림을 `assets/og/`에 만든다. 앱 이름, 한 줄 소개, `assets/screens/`의 화면을 바꾼 뒤 돌린다.
+- `/assets/menu.js`, `/assets/menu.css`: 휴대폰 메뉴. 머리말에 `nav`가 있는 페이지는 둘 다 넣는다.
+
 새 앱 추가: `/<app>/` 폴더를 만들고, 두 인증 파일에 경로를 겹치지 않게 등록한 뒤 `index.html` 목록에 카드를 추가한다.
 
 | 앱 | 경로 | iOS appID | Android |

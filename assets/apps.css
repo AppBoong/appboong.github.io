@@ -55,10 +55,13 @@ h1,h2,h3{font-weight:600}
 .hero .lead{font-size:19px;line-height:1.65;color:var(--ink2);max-width:30em;margin:24px 0 0}
 .hero .lead strong{font-weight:500;color:var(--ink)}
 .hero .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
-.hero .note{font:13px/1.7 var(--mono);color:var(--faint);margin:20px 0 0}
-.hero .ver{font:13px/1.7 var(--mono);color:var(--faint);font-variant-numeric:tabular-nums;margin:4px 0 0}
+.hero .note{font:14px/1.7 var(--sans);color:var(--faint);margin:20px 0 0}
+.hero .ver{word-spacing:-.25em;font:13px/1.7 var(--mono);color:var(--faint);font-variant-numeric:tabular-nums;margin:4px 0 0}
 .hero .shot{margin:0;justify-self:center;width:min(300px,72%)}
 .hero .shot img{width:100%;border-radius:20px;border:1px solid var(--line)}
+.hero .shot.device{border-bottom:1px solid var(--line)}
+.hero .shot.device img{border:6px solid #151513;border-bottom:0;border-radius:40px 40px 0 0}
+@media (prefers-color-scheme:dark){.hero .shot.device img{border-color:#3A3A36}}
 .stage{position:relative;background:var(--stage);border:1px solid var(--line);border-radius:20px;padding:48px 24px 0;overflow:hidden;min-height:440px;display:flex;justify-content:center;align-items:flex-end}
 .stage .shot{position:relative;width:min(280px,64%);border-radius:24px 24px 0 0;border:1px solid var(--line);border-bottom:0}
 .stage .shot.back{position:absolute;width:min(220px,46%);bottom:0;border-radius:20px 20px 0 0}
@@ -94,7 +97,7 @@ h2{font-size:clamp(30px,5vw,40px);line-height:1.2;letter-spacing:-.025em;margin:
 .split img{width:min(300px,72%);justify-self:center;border-radius:20px;border:1px solid var(--line)}
 .split ol{list-style:none;margin:0;padding:0;counter-reset:s}
 .split li{counter-increment:s;display:grid;grid-template-columns:32px minmax(0,1fr);gap:4px 12px;padding:20px 0;border-top:1px solid var(--line)}
-.split li::before{content:counter(s,decimal-leading-zero);grid-row:span 2;font:13px/1.9 var(--mono);color:var(--faint)}
+.split li::before{content:counter(s);grid-row:span 2;font:500 16px/1.65 var(--sans);color:var(--faint)}
 .split li h3{font-size:19px;line-height:1.4;margin:0}
 .split li p{margin:0;color:var(--ink2);font-size:16px}
 @media (min-width:960px){.split{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:80px}.split.flip{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}.split.flip img{order:2}}
@@ -126,7 +129,7 @@ h2{font-size:clamp(30px,5vw,40px);line-height:1.2;letter-spacing:-.025em;margin:
 .tablewrap{overflow-x:auto}
 .cmp:has(th:nth-child(3)){min-width:640px}
 .cmp th{width:auto}
-.cmp thead th{font:13px/1.5 var(--mono);color:var(--faint);font-weight:400;border-top:0;padding-bottom:8px}
+.cmp thead th{font:14px/1.5 var(--sans);color:var(--faint);font-weight:400;border-top:0;padding-bottom:8px}
 .cmp td:last-child:nth-child(n+3){color:var(--ink);font-weight:500}
 .small{font-size:14px;color:var(--faint);margin:16px 0 0}
 
@@ -162,7 +165,7 @@ h2{font-size:clamp(30px,5vw,40px);line-height:1.2;letter-spacing:-.025em;margin:
 @media (min-width:760px){.others{grid-template-columns:repeat(3,1fr);column-gap:32px}}
 
 /* footer */
-footer{margin-top:120px;padding:0 0 48px}
+footer.wrap{margin-top:120px;padding-bottom:48px}
 .big{font-size:clamp(56px,15vw,200px);font-weight:600;letter-spacing:-.05em;line-height:.9;margin:56px 0 32px;overflow-wrap:anywhere}
 .big span{color:var(--accent)}
 .flinks{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
@@ -208,5 +211,5 @@ footer>.flinks:first-child{padding-top:40px;border-top:1px solid var(--line)}
 .doc [lang-block]>h1:first-child{margin-top:0}
 
 /* 만든 이유 (앱 소개 페이지, 메인과 같은 문장) */
-.reason h2{font:13px/1.5 var(--mono);color:var(--faint);letter-spacing:0;margin:0 0 12px}
+.reason h2{font:15px/1.5 var(--sans);color:var(--faint);letter-spacing:0;margin:0 0 12px}
 .reason p{font-size:clamp(20px,2.4vw,26px);line-height:1.55;letter-spacing:-.01em;max-width:30em;margin:0}

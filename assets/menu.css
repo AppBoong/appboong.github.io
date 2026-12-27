@@ -1,0 +1,11 @@
+/* 좁은 화면의 메뉴. assets/menu.js가 머리말의 nav가 숨은 너비에서만 .fold를 붙인다. */
+.menu{display:none}
+.bar.fold{position:sticky;top:0;z-index:20;height:60px;gap:12px;background:var(--bg)}
+.bar.fold .menu{display:grid;place-items:center;order:3;width:44px;height:44px;margin-right:-10px;padding:0;border:0;border-radius:12px;background:transparent;color:inherit;cursor:pointer}
+.bar.fold .menu svg{width:24px;height:24px}
+.bar.fold>.crumb{display:none}
+.bar .in-menu{display:none}
+.bar.fold.open nav{display:grid;gap:0;position:absolute;top:60px;left:var(--m);right:var(--m);margin:0;padding:4px 20px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 40px rgba(0,0,0,.16);max-height:calc(100svh - 80px);overflow:auto}
+.bar.fold.open nav a{display:block;padding:12px 0;font-size:17px;color:var(--ink)}
+.bar.fold.open nav a+a{border-top:1px solid var(--line)}
+html:has(.bar.fold){scroll-padding-top:72px}
