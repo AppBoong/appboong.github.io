@@ -30,7 +30,7 @@ for _n, _t, _p, _i in [
     ("ios", "모바일", "Swift 기본기 위에<br>동시성과 SwiftUI", "swift"),
     ("kotlin", "코틀린", "널 안전성, 코루틴,<br>Compose를 차례로", "kotlin"),
     ("client", "클라이언트", "C#의 GC부터 Unity 렌더링과<br>네트워크 동기화까지", "csharp"),
-    ("llm", "LLM", "토큰 하나부터 도구 호출,<br>RAG, MCP까지", "llm"),
+    ("llm", "AI", "토큰 하나부터 도구 호출,<br>RAG, MCP까지", "llm"),
     ("system", "시스템", "소유권과 수명부터<br>푸는 Rust", "rust"),
     ("embedded", "임베디드", "포인터에서 인터럽트,<br>RTOS, 부트로더까지", "c"),
     ("cs", "기본", "어느 직군에서나 묻는<br>운영체제·네트워크·DB", "cs"),

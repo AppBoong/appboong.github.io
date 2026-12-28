@@ -2,6 +2,8 @@
 :root{--ok:#1F7A45;--bad:#B42318}
 @media (prefers-color-scheme:dark){:root{--ok:#5BD38A;--bad:#FF7B6E}}
 .hero .promise{font-size:20px;line-height:1.45;font-weight:600;letter-spacing:-.01em;margin:16px 0 0}
+.hero h1+.kicker{font-size:15px;line-height:1.5;color:var(--ink2);margin:14px 0 0}
+.hero .kicker+.promise{margin-top:4px}
 .hero .promise+.lead{margin-top:16px}
 .qbox{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;max-width:720px}
 .qmeta{font:14px/1.5 var(--sans);color:var(--faint);margin:0 0 8px}
