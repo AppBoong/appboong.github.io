@@ -22,6 +22,7 @@ APPS = {
     6818127558: ("PenTrip", "pentrip", "/assets/pentrip-icon.png"),
     6813750141: ("ParkShot", "parkshot", "/assets/parkshot-icon.png"),
     6841391355: ("언더포켓", "underpocket", "/assets/underpocket-icon.png"),
+    6852449288: ("캠비넷", "cambinet", "/assets/cambinet-icon.png"),
     6840980829: ("백엔드", "develup/backend", "/assets/develup/icon-py.png"),
     6841515546: ("LLM", "develup/llm", "/assets/develup/icon-llm.png"),
     6842347266: ("서버", "develup/server", "/assets/develup/icon-java.png"),

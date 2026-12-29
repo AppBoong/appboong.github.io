@@ -19,7 +19,7 @@
   });
   if(from)each('a[href^="/"]',function(a){
     var u;try{u=new URL(a.href)}catch(e){return}
-    if(!/^\/($|(develup|pentrip|parkshot|underpocket)\/)/.test(u.pathname)||/^\/develup\/en\/|\/(privacy|terms|support)\.html$|^\/pentrip\/c\//.test(u.pathname)||u.searchParams.has('from'))return;
+    if(!/^\/($|(develup|pentrip|parkshot|underpocket|cambinet)\/)/.test(u.pathname)||/^\/develup\/en\/|\/(privacy|terms|support)\.html$|^\/pentrip\/c\//.test(u.pathname)||u.searchParams.has('from'))return;
     u.searchParams.set('from',from);
     a.href=u.pathname+u.search+u.hash;
   });

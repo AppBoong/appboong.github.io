@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cambinet 캠비넷 — 디카·필름카메라 50대로 찍는 아이폰 카메라 앱</title>
+<meta name="description" content="캠비넷(Cambinet): 디카, 필름카메라, 즉석카메라, DSLR 50대를 한 대씩 꺼내 다이얼을 돌리고 필름을 감으며 찍는 아이폰 카메라 앱. 카메라마다 12장 무료 체험, 한 번 결제, 구독·광고·계정 없음. Retro camera app for iPhone with 50 cameras.">
+<link rel="canonical" href="https://appboong.github.io/cambinet/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F3EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F0F0E" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cambinet 캠비넷 — 그 시절 카메라 50대를 아이폰에">
+<meta property="og:description" content="디카, 필름카메라, 즉석카메라를 한 대씩 꺼내 다이얼을 돌리고 필름을 감으며 찍어요. 카메라마다 12장 먼저 찍어 보고, 마음에 드는 카메라만 한 번 결제해요.">
+<meta property="og:url" content="https://appboong.github.io/cambinet/">
+<meta property="og:image" content="https://appboong.github.io/assets/og/cambinet.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="/assets/cambinet-icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/cambinet-icon.png">
+<link rel="stylesheet" href="/assets/apps.css">
+<style>
+/* 캠비넷: 공용 종이·잉크 톤 위에 진열장의 가죽색 하나만 accent로 둔다.
+   앱이 가로 화면이라 화면 그림도 가로로 놓는다. 그림은 휴대폰 테두리까지 잘라 둔 것이라 모서리만 둥글게 한다. */
+:root{--accent:#8A4A1C;--onAccent:#FFFFFF}
+@media (prefers-color-scheme:dark){:root{--accent:#EBA567;--onAccent:#0F0F0E}}
+.hero .shot,.split .land{width:100%;margin:0}
+.hero .shot img,.split .land img{width:100%;border:0;border-radius:7%/15%;box-shadow:0 0 0 1px var(--line)}
+@media (min-width:960px){
+  .hero{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;min-height:0;padding-top:72px}
+  .hero h1{font-size:clamp(44px,4.4vw,60px)}
+  .hero .shot{width:100%}
+  .split,.split.flip{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}
+  .split.flip .land{order:2}
+}
+.split+.split{margin-top:72px}
+.shelf{margin:0 0 32px}
+.shelf img{width:100%;min-height:220px;object-fit:cover;border-radius:20px}
+.cap{font-size:14px;color:var(--faint);margin:12px 0 0}
+.strip img{width:min(400px,82vw)}
+@media (min-width:960px){.strip img{width:480px}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MobileApplication",
+   "@id": "https://appboong.github.io/cambinet/#app",
+   "name": "Cambinet",
+   "alternateName": [
+    "캠비넷",
+    "캠비넷: 그 시절 감성 디카 필름카메라",
+    "Cambinet: Film & Retro Camera"
+   ],
+   "description": "Cambinet is an iPhone camera app with a shelf of 50 original cameras: digicams, film, classic, instant and DSLR. Your iPhone becomes the back of the camera you pick, with its own dials, buttons and color. Every camera comes with 12 trial shots, and you pay once for each one you keep. No subscription, no ads, no account.",
+   "url": "https://appboong.github.io/cambinet/",
+   "installUrl": "https://apps.apple.com/kr/app/id6852449288",
+   "operatingSystem": "iOS 18.0 or later",
+   "applicationCategory": "MultimediaApplication",
+   "softwareVersion": "1.0.0",
+   "datePublished": "2026-12-29",
+   "inLanguage": [
+    "ko",
+    "en",
+    "ja",
+    "zh-Hans",
+    "zh-Hant",
+    "es",
+    "fr",
+    "de",
+    "pt-BR",
+    "it",
+    "ru",
+    "ar",
+    "el",
+    "hi",
+    "hr",
+    "hu",
+    "nl",
+    "th",
+    "vi"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "name": "Free download, 12 trial shots per camera",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://appboong.github.io/#org",
+    "name": "AppBoong",
+    "url": "https://appboong.github.io/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "구독인가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아니요. 카메라마다 한 번만 결제하면 계속 쓸 수 있어요. 구독과 광고가 없고, 체험이 끝나도 자동으로 결제되지 않아요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "무료로 어디까지 써 볼 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "앱은 무료로 받고, 카메라 50대를 한 대마다 12장씩 찍어 볼 수 있어요. 결제 정보를 먼저 넣지 않아도 돼요. 다 찍은 뒤에도 카메라는 계속 만져 볼 수 있고, 더 찍으려면 그 카메라를 사면 돼요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "카메라를 사지 않으면 찍은 사진은 어떻게 되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "그대로 남아요. 체험으로 찍은 사진도 언제든 보고, 사진 앱에 저장하고, 공유할 수 있어요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "이미 찍어 둔 사진에도 색을 입힐 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "네. 사진을 불러오면 카메라 50대의 색으로 비교할 수 있어요. 비교는 제한이 없고, 저장할 때만 고른 카메라의 체험이 한 장 줄어요. 산 카메라는 제한이 없어요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "찍은 사진이 어딘가로 전송되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아니요. 사진은 아이폰 안에만 있고 개발자에게 보내지 않아요. 앱을 고치는 데 쓰는 사용 통계와 오류 기록은 모으고, 카메라 메뉴의 \"사용 통계 보내기\"에서 끌 수 있어요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "휴대폰을 바꾸면 산 카메라는요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "같은 Apple 계정으로 로그인한 뒤 진열장 위쪽의 \"구매 복원\"을 누르면 다시 나와요."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="/assets/menu.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/cambinet/" aria-label="캠비넷 홈"><img src="/assets/cambinet-icon.png" alt="" width="32" height="32">캠비넷</a>
+  <a class="crumb" href="/">AppBoong</a>
+  <nav aria-label="페이지 안 이동"><a href="#cameras">카메라 50대</a><a href="#how">쓰는 법</a><a href="#price">체험과 구매</a><a href="#facts">사실 카드</a><a href="#faq">자주 묻는 질문</a></nav>
+  <a class="btn sm" href="https://apps.apple.com/kr/app/id6852449288">App Store</a>
+</header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <p class="eyebrow rise"><img src="/assets/cambinet-icon.png" alt="" width="44" height="44">캠비넷 Cambinet</p>
+    <h1 class="rise">그 시절 카메라<br><em>50대를 아이폰에</em></h1>
+    <p class="lead rise" style="--d:80ms"><strong>캠비넷은 카메라를 한 대씩 꺼내 찍는 아이폰 카메라 앱이에요.</strong> 진열장에서 디카나 필름카메라를 고르면 아이폰 화면이 그 카메라의 뒷면이 돼요. 다이얼을 돌리고, 셔터를 누르고, 필름을 감으며 찍어요.</p>
+    <div class="acts rise" style="--d:160ms"><a class="btn accent" href="https://apps.apple.com/kr/app/id6852449288">App Store에서 무료로 받기</a><a class="btn ghost" href="#cameras">어떤 카메라가 있나요?</a></div>
+    <p class="note rise" style="--d:220ms">iPhone · iOS 18.0 이상 · 19개 언어 · 카메라마다 12장 무료 체험 · 구독 없음</p>
+    <p class="ver rise" style="--d:220ms">v1.0.0 · 2026-12-29 업데이트 · 첫 출시 2026-12-29</p>
+  </div>
+  <figure class="shot rise" style="--d:120ms"><img src="/assets/cambinet/screen-1.jpg" width="1200" height="560" alt="캠비넷 촬영 화면: 아이폰 화면이 분홍색 디카의 뒷면으로 바뀌어 왼쪽에 사진, 오른쪽에 다이얼과 버튼이 있다" fetchpriority="high"></figure>
+</div>
+
+<section class="wrap reason" aria-labelledby="reason-h">
+  <h2 id="reason-h" class="rise">만든 이유</h2>
+  <p class="rise" style="--d:60ms">필터 카메라 앱은 많지만, 카메라를 직접 만지는 느낌과 그 카메라다운 사진을 함께 주는 앱은 드물었어요. 그래서 필터를 고르는 대신, 카메라를 한 대씩 꺼내 만지며 찍는 앱을 만들었어요.</p>
+</section>
+
+<section id="cameras" class="wrap" aria-labelledby="cam-h">
+  <h2 id="cam-h" class="rise">카메라 50대, 서로 다른 색</h2>
+  <p class="sub rise">생김새와 조작부, 사진의 색이 카메라마다 달라요.</p>
+  <figure class="shelf rise"><img src="/assets/cambinet/shelf.jpg" width="2000" height="857" alt="나무 진열장에 놓인 캠비넷의 디카, 필름카메라, 즉석카메라들" loading="lazy"><figcaption class="cap">카메라는 모두 직접 디자인했어요. 화면 속 사진은 색을 보여 주려고 만든 예시 그림이에요.</figcaption></figure>
+  <div class="tablewrap rise"><table class="facts">
+    <tr><th>디카 12대</th><td>2000년대 디카, 폴더폰, 캠코더, 방수 디카</td></tr>
+    <tr><th>필름 14대</th><td>일회용, 하프 프레임, 토이, 어안, 중형, 파노라마</td></tr>
+    <tr><th>클래식 11대</th><td>레인지파인더, 이안 반사식, 상자 카메라, 주름상자, 목제 대형카메라</td></tr>
+    <tr><th>즉석 6대</th><td>사진이 밀려 나와 천천히 떠올라요</td></tr>
+    <tr><th>DSLR 7대</th><td>초기 CCD의 두꺼운 색부터 적외선까지</td></tr>
+  </table></div>
+</section>
+
+<section id="how" class="wrap" aria-labelledby="how-h">
+  <div class="split">
+    <figure class="land rise"><img src="/assets/cambinet/screen-3.jpg" width="1200" height="560" alt="필름카메라 뒷면 화면: 뷰파인더, 필름 확인 창, 밝기 다이얼과 감기 레버" loading="lazy"></figure>
+    <div>
+      <h2 id="how-h" class="rise">다이얼을 돌리고<br>필름을 감아요</h2>
+      <ol>
+        <li class="rise"><h3>진열장에서 한 대 꺼내기</h3><p>한 대씩 넘겨 보거나 목록으로 펼쳐 골라요. 다시 켜면 마지막에 쓴 카메라가 바로 나와요.</p></li>
+        <li class="rise" style="--d:80ms"><h3>손으로 만지며 찍기</h3><p>다이얼과 셔터, 필름 감기에 진동과 소리가 함께 나요. 뷰파인더를 누르면 화면이 커져요.</p></li>
+        <li class="rise" style="--d:160ms"><h3>그 카메라답게 맞추기</h3><p>필름 종류, 증감, 빛샘, 화이트밸런스, ISO, 조리개처럼 카메라마다 어울리는 값을 조절해요. 처음에는 모두 자동이라 그냥 찍어도 돼요.</p></li>
+      </ol>
+    </div>
+  </div>
+  <div class="split flip">
+    <figure class="land rise"><img src="/assets/cambinet/screen-6.jpg" width="1000" height="467" alt="불러온 자전거 사진 한 장을 여러 필름카메라의 색으로 나란히 비교하는 화면" loading="lazy"></figure>
+    <div>
+      <h2 class="rise">찍어 둔 사진도<br>50대의 색으로</h2>
+      <p class="sub rise" style="margin-bottom:0">사진을 불러오면 모든 카메라의 색으로 나란히 비교해요. 마음에 드는 색을 골라 저장하고, 사진만 보내거나 카메라 화면에 담긴 모습으로 공유할 수 있어요.</p>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="wrap" aria-labelledby="feat-h">
+  <h2 id="feat-h" class="rise">찍을 때 필요한 것</h2>
+  <ul class="feats">
+    <li class="feat rise"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></div>
+      <h3>잠금 화면에서 바로</h3><p>잠금 화면, 제어 센터, 카메라 컨트롤에서 열어요.</p></li>
+    <li class="feat rise" style="--d:60ms"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+      <h3>날짜, 타이머, 격자</h3><p>사진 구석에 날짜를 찍고, 타이머와 격자로 구도를 맞춰요.</p></li>
+    <li class="feat rise"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M8 11l4 4 4-4M4 19h16"/></svg></div>
+      <h3>사진 앱에 자동 저장</h3><p>찍으면 사진 앱에 저장돼요. 메뉴에서 끄고 한 장씩 저장할 수도 있어요.</p></li>
+    <li class="feat rise" style="--d:60ms"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <h3>사진은 내 아이폰에만</h3><p>회원가입이 없고, 사진을 개발자에게 보내지 않아요.</p></li>
+  </ul>
+</section>
+
+<section id="price" class="wrap" aria-labelledby="price-h">
+  <div class="split">
+    <figure class="land rise"><img src="/assets/cambinet/screen-5.jpg" width="1000" height="467" alt="체험 12장을 필름처럼 펼친 화면과 '이 카메라 계속 쓰기' 버튼" loading="lazy"></figure>
+    <div>
+      <h2 id="price-h" class="rise">12장 먼저 찍어 보고,<br>마음에 들면 한 번만</h2>
+      <ol>
+        <li class="rise"><h3>카메라마다 체험 12장</h3><p>앱은 무료예요. 50대 모두 12장씩 찍어 볼 수 있고, 결제 정보를 먼저 묻지 않아요.</p></li>
+        <li class="rise" style="--d:80ms"><h3>마음에 드는 카메라만 구매</h3><p>한 대마다 한 번 결제하고 계속 써요. 구독과 자동 결제가 없어요. 가격은 앱의 구매 화면에 내 나라 통화로 나와요.</p></li>
+        <li class="rise" style="--d:160ms"><h3>사지 않아도 사진은 그대로</h3><p>체험으로 찍은 사진은 언제든 보고 저장하고 공유할 수 있어요.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="shots" class="wrap" aria-labelledby="shots-h">
+  <h2 id="shots-h" class="rise">앱 화면</h2>
+  <p class="sub rise">App Store에 올린 화면 그대로예요. 옆으로 넘겨 보세요.</p>
+  <div class="strip rise" tabindex="0" aria-label="캠비넷 화면 모음">
+    <img src="/assets/cambinet/shot-1.jpg" width="960" height="442" alt="그 시절 카메라 뒷면 그대로 찍어요" loading="lazy">
+    <img src="/assets/cambinet/shot-2.jpg" width="960" height="442" alt="디카부터 필름카메라까지 50대" loading="lazy">
+    <img src="/assets/cambinet/shot-3.jpg" width="960" height="442" alt="다이얼 돌리고 필름 감는 손맛" loading="lazy">
+    <img src="/assets/cambinet/shot-4.jpg" width="960" height="442" alt="카메라마다 다른 그 시절 색감" loading="lazy">
+    <img src="/assets/cambinet/shot-5.jpg" width="960" height="442" alt="카메라마다 12장 먼저 찍고 소장해요" loading="lazy">
+    <img src="/assets/cambinet/shot-6.jpg" width="960" height="442" alt="사진 한 장을 카메라 50대 색으로" loading="lazy">
+    <img src="/assets/cambinet/shot-7.jpg" width="960" height="442" alt="카메라마다 어울리는 설정" loading="lazy">
+  </div>
+</section>
+
+<section id="facts" class="wrap" aria-labelledby="facts-h">
+  <h2 id="facts-h" class="rise">사실 카드</h2>
+  <p class="sub rise">캠비넷이 하는 것과 하지 않는 것을 한 표로 정리했어요.</p>
+  <div class="tablewrap rise"><table class="facts">
+    <tr><th>플랫폼</th><td>iPhone, iOS 18 이상. 가로 화면으로 써요</td></tr>
+    <tr><th>카메라</th><td>50대(디카 12, 필름 14, 클래식 11, 즉석 6, DSLR 7)</td></tr>
+    <tr><th>촬영</th><td>사진. 동영상은 찍지 않아요</td></tr>
+    <tr><th>요금</th><td>앱은 무료, 카메라마다 체험 12장. 카메라별 1회 구매, 구독 없음</td></tr>
+    <tr><th>광고·계정</th><td>없음</td></tr>
+    <tr><th>사진</th><td>기기에만 저장. 개발자에게 보내지 않음</td></tr>
+    <tr><th>모으는 정보</th><td>사용 통계와 오류 기록(Firebase). 앱의 카메라 메뉴에서 끌 수 있고, 유럽경제지역·영국·스위스에서는 먼저 물어봐요. <a href="/cambinet/privacy.html">자세히</a></td></tr>
+    <tr><th>언어</th><td>19개</td></tr>
+  </table></div>
+</section>
+
+<section id="faq" class="wrap" aria-labelledby="faq-h">
+  <div class="faq-grid">
+    <div><h2 id="faq-h" class="rise">자주 묻는 질문</h2><p class="sub rise">더 궁금한 점은 <a href="/cambinet/support.html">지원 페이지</a>에 있어요.</p></div>
+    <div class="faq">
+      <details class="rise"><summary>구독인가요?</summary><p>아니요. 카메라마다 한 번만 결제하면 계속 쓸 수 있어요. 구독과 광고가 없고, 체험이 끝나도 자동으로 결제되지 않아요.</p></details>
+      <details class="rise"><summary>무료로 어디까지 써 볼 수 있나요?</summary><p>앱은 무료로 받고, 카메라 50대를 한 대마다 12장씩 찍어 볼 수 있어요. 결제 정보를 먼저 넣지 않아도 돼요. 다 찍은 뒤에도 카메라는 계속 만져 볼 수 있고, 더 찍으려면 그 카메라를 사면 돼요.</p></details>
+      <details class="rise"><summary>카메라를 사지 않으면 찍은 사진은 어떻게 되나요?</summary><p>그대로 남아요. 체험으로 찍은 사진도 언제든 보고, 사진 앱에 저장하고, 공유할 수 있어요.</p></details>
+      <details class="rise"><summary>이미 찍어 둔 사진에도 색을 입힐 수 있나요?</summary><p>네. 사진을 불러오면 카메라 50대의 색으로 비교할 수 있어요. 비교는 제한이 없고, 저장할 때만 고른 카메라의 체험이 한 장 줄어요. 산 카메라는 제한이 없어요.</p></details>
+      <details class="rise"><summary>찍은 사진이 어딘가로 전송되나요?</summary><p>아니요. 사진은 아이폰 안에만 있고 개발자에게 보내지 않아요. 앱을 고치는 데 쓰는 사용 통계와 오류 기록은 모으고, 카메라 메뉴의 "사용 통계 보내기"에서 끌 수 있어요.</p></details>
+      <details class="rise"><summary>휴대폰을 바꾸면 산 카메라는요?</summary><p>같은 Apple 계정으로 로그인한 뒤 진열장 위쪽의 "구매 복원"을 누르면 다시 나와요.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="en-h" lang="en">
+  <div class="en rise">
+    <h2 id="en-h">Cambinet in English</h2>
+    <p><strong>Cambinet is a shelf of 50 cameras for iPhone. Pick one up and your screen becomes the back of that camera, with its own dials, buttons and color.</strong></p>
+    <p>There are 12 digital, 14 film, 11 classic, 6 instant and 7 DSLR cameras, all original designs. Turn the dials, press the shutter and wind the film with haptics and sound, or import a photo and compare it on every camera.</p>
+    <p>The app is free and every camera comes with 12 trial shots. You pay once for each camera you keep. There is no subscription, no advertising and no account, and your photos are not sent to us. iPhone, iOS 18 or later, 19 languages.</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="more-h">
+  <h2 id="more-h" class="rise" style="font-size:clamp(24px,3vw,34px)">AppBoong의 다른 앱</h2>
+  <ul class="others">
+    <li class="rise"><a href="/pentrip/"><img src="/assets/pentrip-icon.png" alt="" width="48" height="48"><div><strong>PenTrip</strong><span>지도에 펜을 던져 여행지 뽑기</span></div></a></li>
+    <li class="rise" style="--d:60ms"><a href="/parkshot/"><img src="/assets/parkshot-icon.png" alt="" width="48" height="48"><div><strong>ParkShot</strong><span>사진 한 장으로 주차 위치·층수 기록</span></div></a></li>
+    <li class="rise" style="--d:120ms"><a href="/underpocket/"><img src="/assets/underpocket-icon.png" alt="" width="48" height="48"><div><strong>언더포켓</strong><span>위장 화면 뒤 암호화 사진 보관</span></div></a></li>
+    <li class="rise" style="--d:180ms"><a href="/develup/"><img src="/assets/develup-icon.svg" alt="" width="48" height="48"><div><strong>DevelUp</strong><span>개발자 면접·실무 학습 앱 시리즈</span></div></a></li>
+  </ul>
+</section>
+</main>
+
+<footer class="wrap">
+  <div class="flinks"><a class="btn sm ghost" href="/cambinet/support.html">지원 · Support</a><a class="btn sm ghost" href="/cambinet/privacy.html">개인정보처리방침 · Privacy</a><a class="btn sm ghost" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">이용약관 · Terms (Apple standard EULA)</a></div>
+  <p class="big" aria-hidden="true">Cambinet<span>.</span></p>
+  <p class="legal">캠비넷의 카메라는 직접 디자인한 것이고, 특정 카메라 회사와 제휴하거나 보증을 받지 않았어요. App Store와 iPhone은 Apple Inc.의 상표예요. © AppBoong · 마지막 업데이트 · Last updated: 2026-12-30</p>
+</footer>
+<script src="/assets/apps.js"></script>
+<script src="/assets/develup/from.js"></script>
+<script src="/assets/menu.js"></script>
+</body></html>
